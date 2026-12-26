@@ -1,0 +1,31 @@
+name: 数据更正或补充 · Correct or add data
+description: 改一条数据，或加一条有出处的数据
+labels: [data]
+body:
+  - type: input
+    id: row
+    attributes:
+      label: 表名和编号 · Table and identifier
+      placeholder: rules.csv, F1-0001
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: 现在写的是什么，应该是什么 · What it says now, and what it should say
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: 出处链接和许可 · Source link and licence
+      description: 论文请给 DOI。A DOI is best for papers.
+    validations:
+      required: true
+  - type: checkboxes
+    id: own
+    attributes:
+      label: 确认 · Confirm
+      options:
+        - label: 我读过这个出处，文字是我自己写的 · I have read the source and the wording is my own
+          required: true

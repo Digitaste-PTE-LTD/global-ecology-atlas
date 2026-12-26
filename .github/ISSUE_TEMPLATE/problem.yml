@@ -1,0 +1,14 @@
+name: 地图或代码问题 · Problem with the map or code
+description: 页面打不开、显示不对、脚本出错
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: 发生了什么，怎么重现 · What happened, and how to repeat it
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: 设备和浏览器 · Device and browser

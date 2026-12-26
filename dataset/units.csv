@@ -1,0 +1,1080 @@
+unit_id,realm,name_en,name_zh,biome_id,biome_en,biome_zh,biogeographic_realm_en,biogeographic_realm_zh,province_en,area_km2,centroid_lon,centroid_lat,source_id
+T000,T,Rock and Ice,岩石和冰,0,Rock and ice,岩石和冰,Not assigned,未划分,,14194354.5,29.1264,-72.6373,A-S001
+T001,T,Albertine Rift montane forests,艾伯丁裂谷山地森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Afrotropic,非洲热带界,,150498.0,29.3902,-2.4309,A-S001
+T002,T,Cameroon Highlands forests,喀麦隆高地森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Afrotropic,非洲热带界,,37879.7,11.0817,6.4658,A-S001
+T003,T,Central Congolian lowland forests,刚果中部低地森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Afrotropic,非洲热带界,,412881.7,21.7798,-1.341,A-S001
+T004,T,Comoros forests,科摩罗森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Afrotropic,非洲热带界,,2055.4,43.9454,-12.0617,A-S001
+T005,T,Congolian coastal forests,刚果沿海森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Afrotropic,非洲热带界,,188821.4,10.7939,-0.294,A-S001
+T006,T,Cross-Niger transition forests,克罗斯-尼日尔过渡林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Afrotropic,非洲热带界,,20628.7,7.4184,5.4557,A-S001
+T007,T,Cross-Sanaga-Bioko coastal forests,克罗斯-萨纳加-比奥科沿海森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Afrotropic,非洲热带界,,51839.6,9.348,5.129,A-S001
+T008,T,East African montane forests,东非山地森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Afrotropic,非洲热带界,,61483.2,35.8098,0.1474,A-S001
+T009,T,Eastern Arc forests,东部弧形山脉森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Afrotropic,非洲热带界,,11150.7,36.876,-7.0351,A-S001
+T010,T,Eastern Congolian swamp forests,刚果东部沼泽林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Afrotropic,非洲热带界,,92315.1,20.4803,-0.3114,A-S001
+T011,T,Eastern Guinean forests,几内亚东部森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Afrotropic,非洲热带界,,188894.0,-3.363,6.4013,A-S001
+T012,T,Ethiopian montane forests,埃塞俄比亚山地森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Afrotropic,非洲热带界,,67663.0,36.3429,7.7135,A-S001
+T013,T,Granitic Seychelles forests,塞舌尔花岗岩群岛森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Afrotropic,非洲热带界,,307.8,54.8061,-5.2713,A-S001
+T014,T,Guinean montane forests,几内亚山地森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Afrotropic,非洲热带界,,30923.5,-10.8798,10.0947,A-S001
+T015,T,Knysna-Amatole montane forests,克尼斯纳-阿马托拉山地森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Afrotropic,非洲热带界,,2067.6,23.2293,-33.9776,A-S001
+T016,T,Kwazulu Natal-Cape coastal forests,夸祖鲁-纳塔尔-开普沿海森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Afrotropic,非洲热带界,,10978.1,30.6596,-30.1893,A-S001
+T017,T,Madagascar humid forests,马达加斯加湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Afrotropic,非洲热带界,,111758.7,48.595,-18.88,A-S001
+T018,T,Madagascar subhumid forests,马达加斯加半湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Afrotropic,非洲热带界,,198972.0,47.1364,-19.0837,A-S001
+T019,T,Maputaland coastal forests and woodlands,马普塔兰沿海森林和疏林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Afrotropic,非洲热带界,,30144.5,32.5367,-26.3474,A-S001
+T020,T,Mascarene forests,马斯克林森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Afrotropic,非洲热带界,,4931.8,56.4575,-20.7748,A-S001
+T021,T,Mount Cameroon and Bioko montane forests,喀麦隆火山和比奥科岛山地森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Afrotropic,非洲热带界,,1141.1,9.1171,4.1383,A-S001
+T022,T,Niger Delta swamp forests,尼日尔三角洲沼泽林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Afrotropic,非洲热带界,,14343.2,6.387,5.1135,A-S001
+T023,T,Nigerian lowland forests,尼日利亚低地森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Afrotropic,非洲热带界,,67043.2,4.92,6.833,A-S001
+T024,T,Northeast Congolian lowland forests,刚果东北部低地森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Afrotropic,非洲热带界,,512303.9,25.1034,1.773,A-S001
+T025,T,Northern Swahili coastal forests,斯瓦希里北部沿海森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Afrotropic,非洲热带界,,143425.0,41.4274,-2.3033,A-S001
+T026,T,Northwest Congolian lowland forests,刚果西北部低地森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Afrotropic,非洲热带界,,432190.1,14.1552,1.7067,A-S001
+T027,T,"São Tomé, Príncipe, and Annobón forests",圣多美、普林西比和安诺本森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Afrotropic,非洲热带界,,1032.2,6.7298,0.4526,A-S001
+T028,T,Southern Swahili coastal forests and woodlands,斯瓦希里南部沿海森林和疏林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Afrotropic,非洲热带界,,149081.7,37.7251,-16.7397,A-S001
+T029,T,Western Congolian swamp forests,刚果西部沼泽林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Afrotropic,非洲热带界,,128060.0,18.0091,1.0754,A-S001
+T030,T,Western Guinean lowland forests,几内亚西部低地森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Afrotropic,非洲热带界,,204225.3,-9.4958,6.986,A-S001
+T031,T,Cape Verde Islands dry forests,佛得角群岛干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Afrotropic,非洲热带界,,4548.1,-23.9136,15.8826,A-S001
+T032,T,Madagascar dry deciduous forests,马达加斯加干燥落叶林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Afrotropic,非洲热带界,,151559.9,46.3711,-16.8952,A-S001
+T033,T,Zambezian evergreen dry forests,赞比西常绿干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Afrotropic,非洲热带界,,31576.9,24.0793,-13.3259,A-S001
+T034,T,Angolan mopane woodlands,安哥拉可乐豆木疏林,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Afrotropic,非洲热带界,,191639.3,14.9794,-18.4899,A-S001
+T035,T,Angolan scarp savanna and woodlands,安哥拉陡崖稀树草原和疏林,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Afrotropic,非洲热带界,,136167.9,14.1966,-9.214,A-S001
+T036,T,Angolan wet miombo woodlands,安哥拉湿润米翁博疏林,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Afrotropic,非洲热带界,,446900.1,17.6914,-11.6843,A-S001
+T037,T,Ascension scrub and grasslands,阿森松岛灌丛和草原,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Afrotropic,非洲热带界,,92.9,-14.3631,-7.9374,A-S001
+T038,T,Central bushveld,中部灌丛草原,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Afrotropic,非洲热带界,,155682.6,27.7555,-24.3191,A-S001
+T039,T,Central Zambezian wet miombo woodlands,赞比西中部湿润米翁博疏林,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Afrotropic,非洲热带界,,1017853.9,28.538,-10.0751,A-S001
+T040,T,Drakensberg Escarpment savanna and thicket,德拉肯斯山陡崖稀树草原和密灌丛,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Afrotropic,非洲热带界,,34968.4,29.5451,-30.6279,A-S001
+T041,T,Drakensberg grasslands,德拉肯斯山草原,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Afrotropic,非洲热带界,,114782.0,28.6859,-30.1591,A-S001
+T042,T,Dry miombo woodlands,干旱米翁博疏林,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Afrotropic,非洲热带界,,1185632.7,32.4457,-13.801,A-S001
+T043,T,East Sudanian savanna,东苏丹稀树草原,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Afrotropic,非洲热带界,,1055344.3,26.6212,8.4051,A-S001
+T044,T,Guinean forest-savanna,几内亚森林-稀树草原,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Afrotropic,非洲热带界,,670786.8,-1.4053,8.8647,A-S001
+T045,T,Horn of Africa xeric bushlands,非洲之角旱生灌木地,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Afrotropic,非洲热带界,,230522.0,47.3694,8.9769,A-S001
+T046,T,Itigi-Sumbu thicket,伊蒂吉-松布密灌丛,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Afrotropic,非洲热带界,,10997.4,32.687,-6.941,A-S001
+T047,T,Kalahari Acacia woodlands,卡拉哈里金合欢疏林,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Afrotropic,非洲热带界,,106410.9,20.3979,-20.2894,A-S001
+T048,T,Limpopo lowveld,林波波低地草原,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Afrotropic,非洲热带界,,82032.9,31.7411,-25.309,A-S001
+T049,T,Mandara Plateau woodlands,曼达拉高原疏林,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Afrotropic,非洲热带界,,7478.5,13.7001,10.5151,A-S001
+T050,T,Masai xeric grasslands and shrublands,马赛旱生草原和灌丛,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Afrotropic,非洲热带界,,74478.1,37.2689,3.124,A-S001
+T051,T,Northern Acacia-Commiphora bushlands and thickets,北部金合欢-没药树灌木地和密灌丛,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Afrotropic,非洲热带界,,364813.4,37.5545,0.1936,A-S001
+T052,T,Northern Congolian Forest-Savanna,刚果北部森林-稀树草原,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Afrotropic,非洲热带界,,703011.5,22.0385,5.4981,A-S001
+T053,T,Sahelian Acacia savanna,萨赫勒金合欢稀树草原,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Afrotropic,非洲热带界,,3668662.2,14.502,15.2438,A-S001
+T054,T,Serengeti volcanic grasslands,塞伦盖蒂火山草原,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Afrotropic,非洲热带界,,124.9,36.8514,-2.814,A-S001
+T055,T,Somali Acacia-Commiphora bushlands and thickets,索马里金合欢-没药树灌木地和密灌丛,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Afrotropic,非洲热带界,,751454.9,42.5893,5.0127,A-S001
+T056,T,"South Arabian fog woodlands, shrublands, and dune",阿拉伯南部雾林、灌丛和沙丘,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Afrotropic,非洲热带界,,19474.0,50.6972,15.5227,A-S001
+T057,T,Southern Acacia-Commiphora bushlands and thickets,南部金合欢-没药树灌木地和密灌丛,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Afrotropic,非洲热带界,,233878.1,35.4151,-4.2629,A-S001
+T058,T,Southern Congolian forest-savanna,刚果南部森林-稀树草原,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Afrotropic,非洲热带界,,565812.3,21.9312,-5.7197,A-S001
+T059,T,Southwest Arabian montane woodlands and grasslands,阿拉伯西南部山地疏林和草原,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Afrotropic,非洲热带界,,28289.9,43.1112,16.7737,A-S001
+T060,T,St. Helena scrub and woodlands,圣赫勒拿灌丛和疏林,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Afrotropic,非洲热带界,,130.0,-5.7168,-15.9604,A-S001
+T061,T,Victoria Basin forest-savanna,维多利亚盆地森林-稀树草原,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Afrotropic,非洲热带界,,165923.4,32.102,-0.0724,A-S001
+T062,T,West Sudanian savanna,西苏丹稀树草原,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Afrotropic,非洲热带界,,1632968.1,-0.9124,11.8422,A-S001
+T063,T,Western Congolian forest-savanna,刚果西部森林-稀树草原,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Afrotropic,非洲热带界,,373918.9,15.0684,-5.0496,A-S001
+T064,T,Zambezian Baikiaea woodlands,赞比西拜基木疏林,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Afrotropic,非洲热带界,,358545.8,20.5834,-17.2689,A-S001
+T065,T,Zambezian mopane woodlands,赞比西可乐豆木疏林,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Afrotropic,非洲热带界,,387595.6,29.6695,-19.2263,A-S001
+T066,T,Zambezian-Limpopo mixed woodlands,赞比西-林波波混交疏林,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Afrotropic,非洲热带界,,182434.5,31.0668,-18.1916,A-S001
+T067,T,Amsterdam-Saint Paul Islands temperate grasslands,阿姆斯特丹岛-圣保罗岛温带草原,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Afrotropic,非洲热带界,,69.2,77.5331,-37.9633,A-S001
+T068,T,Tristan Da Cunha-Gough Islands shrub and grasslands,特里斯坦-达库尼亚-戈夫岛灌丛和草原,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Afrotropic,非洲热带界,,167.4,-11.3365,-38.4986,A-S001
+T069,T,East African halophytics,东非盐生植被,9,Flooded Grasslands & Savannas,泛滥草原和稀树草原,Afrotropic,非洲热带界,,3775.2,36.2481,-3.6857,A-S001
+T070,T,Etosha Pan halophytics,埃托沙盐沼盐生植被,9,Flooded Grasslands & Savannas,泛滥草原和稀树草原,Afrotropic,非洲热带界,,7690.9,16.1573,-18.8311,A-S001
+T071,T,Inner Niger Delta flooded savanna,尼日尔河内陆三角洲泛滥稀树草原,9,Flooded Grasslands & Savannas,泛滥草原和稀树草原,Afrotropic,非洲热带界,,45868.1,-3.6453,15.4961,A-S001
+T072,T,Lake Chad flooded savanna,乍得湖泛滥稀树草原,9,Flooded Grasslands & Savannas,泛滥草原和稀树草原,Afrotropic,非洲热带界,,31987.7,13.7568,13.2043,A-S001
+T073,T,Makgadikgadi halophytics,马卡迪卡迪盐生植被,9,Flooded Grasslands & Savannas,泛滥草原和稀树草原,Afrotropic,非洲热带界,,17592.6,25.3283,-20.7558,A-S001
+T074,T,Sudd flooded grasslands,苏德泛滥草原,9,Flooded Grasslands & Savannas,泛滥草原和稀树草原,Afrotropic,非洲热带界,,188112.5,31.592,7.8225,A-S001
+T075,T,Zambezian coastal flooded savanna,赞比西沿海泛滥稀树草原,9,Flooded Grasslands & Savannas,泛滥草原和稀树草原,Afrotropic,非洲热带界,,19368.9,35.7297,-18.6874,A-S001
+T076,T,Zambezian flooded grasslands,赞比西泛滥草原,9,Flooded Grasslands & Savannas,泛滥草原和稀树草原,Afrotropic,非洲热带界,,201935.8,25.9435,-12.8054,A-S001
+T077,T,Angolan montane forest-grassland,安哥拉山地森林-草原,10,Montane Grasslands & Shrublands,山地草原和灌丛,Afrotropic,非洲热带界,,17253.9,15.0905,-12.5591,A-S001
+T078,T,East African montane moorlands,东非山地高沼地,10,Montane Grasslands & Shrublands,山地草原和灌丛,Afrotropic,非洲热带界,,3088.8,36.3747,-0.4668,A-S001
+T079,T,Ethiopian montane grasslands and woodlands,埃塞俄比亚山地草原和疏林,10,Montane Grasslands & Shrublands,山地草原和灌丛,Afrotropic,非洲热带界,,221146.8,38.6158,10.6462,A-S001
+T080,T,Ethiopian montane moorlands,埃塞俄比亚山地高沼地,10,Montane Grasslands & Shrublands,山地草原和灌丛,Afrotropic,非洲热带界,,15631.1,39.021,9.7643,A-S001
+T081,T,Highveld grasslands,海维尔德草原,10,Montane Grasslands & Shrublands,山地草原和灌丛,Afrotropic,非洲热带界,,241637.8,27.7507,-27.7725,A-S001
+T082,T,Jos Plateau forest-grassland,乔斯高原森林-草原,10,Montane Grasslands & Shrublands,山地草原和灌丛,Afrotropic,非洲热带界,,13281.3,9.0788,9.7412,A-S001
+T083,T,Madagascar ericoid thickets,马达加斯加欧石南型密灌丛,10,Montane Grasslands & Shrublands,山地草原和灌丛,Afrotropic,非洲热带界,,1273.5,47.8231,-17.6864,A-S001
+T084,T,Mulanje Montane forest-grassland,姆兰杰山地森林-草原,10,Montane Grasslands & Shrublands,山地草原和灌丛,Afrotropic,非洲热带界,,940.4,35.4617,-15.6821,A-S001
+T085,T,Nyanga-Chimanimani Montane forest-grassland,尼扬加-奇马尼马尼山地森林-草原,10,Montane Grasslands & Shrublands,山地草原和灌丛,Afrotropic,非洲热带界,,7705.4,32.715,-18.9591,A-S001
+T086,T,Rwenzori-Virunga montane moorlands,鲁文佐里-维龙加山地高沼地,10,Montane Grasslands & Shrublands,山地草原和灌丛,Afrotropic,非洲热带界,,516.2,29.7706,-0.2353,A-S001
+T087,T,Southern Rift Montane forest-grassland,南部裂谷山地森林-草原,10,Montane Grasslands & Shrublands,山地草原和灌丛,Afrotropic,非洲热带界,,22270.4,34.0438,-9.8533,A-S001
+T088,T,Albany thickets,奥尔巴尼密灌丛,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Afrotropic,非洲热带界,,36717.8,25.6527,-33.0852,A-S001
+T089,T,Fynbos shrubland,凡波斯灌丛,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Afrotropic,非洲热带界,,53666.9,20.8146,-33.4449,A-S001
+T090,T,Renosterveld shrubland,雷诺斯特费尔德灌丛,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Afrotropic,非洲热带界,,28364.1,20.2285,-33.3405,A-S001
+T091,T,Aldabra Island xeric scrub,阿尔达布拉岛旱生灌丛,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Afrotropic,非洲热带界,,159.1,46.3674,-9.3984,A-S001
+T092,T,Djibouti xeric shrublands,吉布提旱生灌丛,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Afrotropic,非洲热带界,,236721.0,40.952,11.9474,A-S001
+T093,T,Eritrean coastal desert,厄立特里亚沿海沙漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Afrotropic,非洲热带界,,4575.6,42.7802,12.835,A-S001
+T094,T,Gariep Karoo,加里普卡鲁,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Afrotropic,非洲热带界,,251666.1,19.0927,-27.6584,A-S001
+T095,T,Hobyo grasslands and shrublands,霍比奥草原和灌丛,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Afrotropic,非洲热带界,,13389.2,47.7148,4.5455,A-S001
+T096,T,Ile Europa and Bassas da India xeric scrub,欧罗巴岛和印度礁旱生灌丛,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Afrotropic,非洲热带界,,21.6,40.3549,-22.3391,A-S001
+T097,T,Kalahari xeric savanna,卡拉哈里旱生稀树草原,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Afrotropic,非洲热带界,,685551.2,21.8122,-23.9669,A-S001
+T098,T,Kaokoveld desert,考科费尔德沙漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Afrotropic,非洲热带界,,33157.8,12.5168,-17.9849,A-S001
+T099,T,Madagascar spiny thickets,马达加斯加多刺密灌丛,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Afrotropic,非洲热带界,,43294.1,44.8514,-24.3034,A-S001
+T100,T,Madagascar succulent woodlands,马达加斯加多肉植物疏林,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Afrotropic,非洲热带界,,79496.2,44.8106,-22.4767,A-S001
+T101,T,Nama Karoo shrublands,纳马卡鲁灌丛,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Afrotropic,非洲热带界,,161740.2,23.413,-31.2884,A-S001
+T102,T,Namaqualand-Richtersveld steppe,纳马夸兰-里希特斯费尔德草原,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Afrotropic,非洲热带界,,52849.2,17.1333,-29.0707,A-S001
+T103,T,Namib Desert,纳米布沙漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Afrotropic,非洲热带界,,79230.7,15.0984,-23.9543,A-S001
+T104,T,Namibian savanna woodlands,纳米比亚稀树草原疏林,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Afrotropic,非洲热带界,,102792.5,14.1925,-19.1727,A-S001
+T105,T,Socotra Island xeric shrublands,索科特拉岛旱生灌丛,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Afrotropic,非洲热带界,,3803.1,53.7997,12.4925,A-S001
+T106,T,Somali montane xeric woodlands,索马里山地旱生疏林,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Afrotropic,非洲热带界,,63603.4,49.2788,10.3696,A-S001
+T107,T,Southwest Arabian coastal xeric shrublands,阿拉伯西南部沿海旱生灌丛,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Afrotropic,非洲热带界,,41303.1,44.7005,14.709,A-S001
+T108,T,Southwest Arabian Escarpment shrublands and woodlands,阿拉伯西南陡崖灌丛和疏林,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Afrotropic,非洲热带界,,100312.7,42.7555,17.4487,A-S001
+T109,T,Southwest Arabian highland xeric scrub,阿拉伯西南部高地旱生灌丛,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Afrotropic,非洲热带界,,32522.7,44.4389,15.5346,A-S001
+T110,T,Succulent Karoo xeric shrublands,多肉植物卡鲁旱生灌丛,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Afrotropic,非洲热带界,,57022.5,20.1548,-32.1145,A-S001
+T111,T,Central African mangroves,中非红树林,14,Mangroves,红树林,Afrotropic,非洲热带界,,30787.0,7.126,3.4065,A-S001
+T112,T,East African mangroves,东非红树林,14,Mangroves,红树林,Afrotropic,非洲热带界,,2194.8,40.2387,-5.0504,A-S001
+T113,T,Guinean mangroves,几内亚红树林,14,Mangroves,红树林,Afrotropic,非洲热带界,,23420.5,-14.0108,10.2035,A-S001
+T114,T,Madagascar mangroves,马达加斯加红树林,14,Mangroves,红树林,Afrotropic,非洲热带界,,5187.0,45.222,-17.1272,A-S001
+T115,T,Red Sea mangroves,红海红树林,14,Mangroves,红树林,Afrotropic,非洲热带界,,1158.7,45.7498,11.5227,A-S001
+T116,T,Southern Africa mangroves,南部非洲红树林,14,Mangroves,红树林,Afrotropic,非洲热带界,,992.4,31.6899,-28.8378,A-S001
+T117,T,Adelie Land tundra,阿黛利地苔原,11,Tundra,苔原,Antarctica,南极界,,177.6,151.256,-68.5767,A-S001
+T118,T,Central South Antarctic Peninsula tundra,南极半岛中南部苔原,11,Tundra,苔原,Antarctica,南极界,,4959.9,-67.1214,-70.4061,A-S001
+T119,T,Dronning Maud Land tundra,毛德皇后地苔原,11,Tundra,苔原,Antarctica,南极界,,5500.3,14.0991,-72.3699,A-S001
+T120,T,East Antarctic tundra,东南极苔原,11,Tundra,苔原,Antarctica,南极界,,1085.7,91.0972,-67.9107,A-S001
+T121,T,Ellsworth Land tundra,埃尔斯沃思地苔原,11,Tundra,苔原,Antarctica,南极界,,219.6,-98.3281,-73.4465,A-S001
+T122,T,Ellsworth Mountains tundra,埃尔斯沃思山脉苔原,11,Tundra,苔原,Antarctica,南极界,,2964.6,-84.8259,-78.8601,A-S001
+T123,T,Enderby Land tundra,恩德比地苔原,11,Tundra,苔原,Antarctica,南极界,,2151.9,50.1366,-67.6575,A-S001
+T124,T,Marie Byrd Land tundra,玛丽·伯德地苔原,11,Tundra,苔原,Antarctica,南极界,,1157.9,-134.6997,-76.5591,A-S001
+T125,T,North Victoria Land tundra,北维多利亚地苔原,11,Tundra,苔原,Antarctica,南极界,,9522.7,164.8811,-72.7218,A-S001
+T126,T,Northeast Antarctic Peninsula tundra,南极半岛东北部苔原,11,Tundra,苔原,Antarctica,南极界,,1142.1,-58.4749,-64.1276,A-S001
+T127,T,Northwest Antarctic Peninsula tundra,南极半岛西北部苔原,11,Tundra,苔原,Antarctica,南极界,,5081.1,-62.6408,-65.3542,A-S001
+T128,T,Prince Charles Mountains tundra,查尔斯王子山脉苔原,11,Tundra,苔原,Antarctica,南极界,,6032.0,66.5207,-72.1815,A-S001
+T129,T,Scotia Sea Islands tundra,斯科舍海诸岛苔原,11,Tundra,苔原,Antarctica,南极界,,8154.5,-45.3768,-58.9571,A-S001
+T130,T,South Antarctic Peninsula tundra,南极半岛南部苔原,11,Tundra,苔原,Antarctica,南极界,,2990.2,-64.3633,-74.1051,A-S001
+T131,T,South Orkney Islands tundra,南奥克尼群岛苔原,11,Tundra,苔原,Antarctica,南极界,,148.4,-45.2936,-60.6702,A-S001
+T132,T,South Victoria Land tundra,南维多利亚地苔原,11,Tundra,苔原,Antarctica,南极界,,10368.4,162.0918,-77.7078,A-S001
+T133,T,Southern Indian Ocean Islands tundra,南印度洋诸岛苔原,11,Tundra,苔原,Antarctica,南极界,,8179.2,67.5938,-49.482,A-S001
+T134,T,Transantarctic Mountains tundra,横贯南极山脉苔原,11,Tundra,苔原,Antarctica,南极界,,19347.3,-177.3783,-85.828,A-S001
+T135,T,Admiralty Islands lowland rain forests,阿德默勒尔蒂群岛低地雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Australasia,澳新界,,2098.5,146.9378,-2.0979,A-S001
+T136,T,Banda Sea Islands moist deciduous forests,班达海诸岛湿润落叶林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Australasia,澳新界,,7495.7,130.9286,-7.3467,A-S001
+T137,T,Biak-Numfoor rain forests,比亚克-农福尔雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Australasia,澳新界,,2809.6,135.812,-0.9491,A-S001
+T138,T,Buru rain forests,布鲁岛雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Australasia,澳新界,,8585.8,126.6388,-3.4307,A-S001
+T139,T,Central Range Papuan montane rain forests,巴布亚中央山脉山地雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Australasia,澳新界,,171229.6,141.3555,-5.0308,A-S001
+T140,T,Halmahera rain forests,哈马黑拉雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Australasia,澳新界,,26744.5,127.9601,0.5701,A-S001
+T141,T,Huon Peninsula montane rain forests,休恩半岛山地雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Australasia,澳新界,,16449.6,146.7523,-6.1107,A-S001
+T142,T,Lord Howe Island subtropical forests,豪勋爵岛亚热带森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Australasia,澳新界,,14.4,159.0779,-31.5565,A-S001
+T143,T,Louisiade Archipelago rain forests,路易西亚德群岛雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Australasia,澳新界,,1607.6,153.1112,-11.2173,A-S001
+T144,T,New Britain-New Ireland lowland rain forests,新不列颠-新爱尔兰低地雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Australasia,澳新界,,34915.6,150.577,-5.0112,A-S001
+T145,T,New Britain-New Ireland montane rain forests,新不列颠-新爱尔兰山地雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Australasia,澳新界,,12081.2,151.2633,-5.1778,A-S001
+T146,T,New Caledonia rain forests,新喀里多尼亚雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Australasia,澳新界,,14522.8,165.8295,-21.2955,A-S001
+T147,T,Norfolk Island subtropical forests,诺福克岛亚热带森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Australasia,澳新界,,41.6,167.9533,-29.0345,A-S001
+T148,T,Northern New Guinea lowland rain and freshwater swamp forests,新几内亚北部低地雨林和淡水沼泽林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Australasia,澳新界,,134636.2,141.3353,-3.6334,A-S001
+T149,T,Northern New Guinea montane rain forests,新几内亚北部山地雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Australasia,澳新界,,23183.7,139.8077,-2.9333,A-S001
+T150,T,Queensland tropical rain forests,昆士兰热带雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Australasia,澳新界,,34533.1,147.148,-19.2148,A-S001
+T151,T,Seram rain forests,塞兰岛雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Australasia,澳新界,,19275.9,129.3693,-3.2431,A-S001
+T152,T,Solomon Islands rain forests,所罗门群岛雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Australasia,澳新界,,35699.7,158.3266,-8.1495,A-S001
+T153,T,Southeast Papuan rain forests,巴布亚东南部雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Australasia,澳新界,,77034.3,147.8279,-8.8297,A-S001
+T154,T,Southern New Guinea freshwater swamp forests,新几内亚南部淡水沼泽林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Australasia,澳新界,,99492.7,140.1421,-6.7192,A-S001
+T155,T,Southern New Guinea lowland rain forests,新几内亚南部低地雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Australasia,澳新界,,122337.8,140.8124,-6.3684,A-S001
+T156,T,Sulawesi lowland rain forests,苏拉威西低地雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Australasia,澳新界,,115810.5,121.7738,-2.1576,A-S001
+T157,T,Sulawesi montane rain forests,苏拉威西山地雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Australasia,澳新界,,75471.7,120.7949,-2.0395,A-S001
+T158,T,Trobriand Islands rain forests,特罗布里恩群岛雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Australasia,澳新界,,4179.6,151.167,-9.4344,A-S001
+T159,T,Vanuatu rain forests,瓦努阿图雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Australasia,澳新界,,13155.6,167.6002,-15.8846,A-S001
+T160,T,Vogelkop montane rain forests,鸟头半岛山地雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Australasia,澳新界,,21850.7,133.1485,-1.2731,A-S001
+T161,T,Vogelkop-Aru lowland rain forests,鸟头半岛-阿鲁低地雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Australasia,澳新界,,77059.7,133.3496,-2.7994,A-S001
+T162,T,Yapen rain forests,亚彭岛雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Australasia,澳新界,,2406.7,136.1783,-1.7451,A-S001
+T163,T,Lesser Sundas deciduous forests,小巽他群岛落叶林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Australasia,澳新界,,39280.9,119.6756,-8.5797,A-S001
+T164,T,New Caledonia dry forests,新喀里多尼亚干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Australasia,澳新界,,4408.3,165.2623,-21.3441,A-S001
+T165,T,Sumba deciduous forests,松巴岛落叶林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Australasia,澳新界,,10720.7,119.9493,-9.7605,A-S001
+T166,T,Timor and Wetar deciduous forests,帝汶和韦塔岛落叶林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Australasia,澳新界,,33382.0,125.0804,-9.2079,A-S001
+T167,T,Chatham Island temperate forests,查塔姆岛温带森林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Australasia,澳新界,,805.9,-176.4862,-43.9376,A-S001
+T168,T,Eastern Australian temperate forests,澳大利亚东部温带森林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Australasia,澳新界,,295112.6,150.7887,-31.3303,A-S001
+T169,T,Fiordland temperate forests,峡湾地温带森林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Australasia,澳新界,,11053.5,167.3405,-45.3929,A-S001
+T170,T,Nelson Coast temperate forests,纳尔逊海岸温带森林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Australasia,澳新界,,14596.8,172.1168,-41.6643,A-S001
+T171,T,New Zealand North Island temperate forests,新西兰北岛温带森林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Australasia,澳新界,,84500.4,176.1026,-39.2342,A-S001
+T172,T,New Zealand South Island temperate forests,新西兰南岛温带森林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Australasia,澳新界,,11714.1,168.4289,-46.1725,A-S001
+T173,T,Northland temperate kauri forests,新西兰北地温带贝壳杉林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Australasia,澳新界,,29938.6,174.6389,-36.5881,A-S001
+T174,T,Rakiura Island temperate forests,拉基乌拉岛温带森林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Australasia,澳新界,,1695.0,167.89,-46.9876,A-S001
+T175,T,Richmond temperate forests,里士满温带森林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Australasia,澳新界,,13216.1,173.3926,-41.5979,A-S001
+T176,T,Southeast Australia temperate forests,澳大利亚东南部温带森林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Australasia,澳新界,,188725.4,146.4485,-35.9969,A-S001
+T177,T,Tasmanian Central Highland forests,塔斯马尼亚中央高地森林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Australasia,澳新界,,11832.9,146.6427,-41.8363,A-S001
+T178,T,Tasmanian temperate forests,塔斯马尼亚温带森林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Australasia,澳新界,,23268.6,147.6166,-41.7131,A-S001
+T179,T,Tasmanian temperate rain forests,塔斯马尼亚温带雨林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Australasia,澳新界,,33709.8,145.8711,-42.0658,A-S001
+T180,T,Westland temperate forests,韦斯特兰温带森林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Australasia,澳新界,,5286.5,169.7141,-43.569,A-S001
+T181,T,Arnhem Land tropical savanna,阿纳姆地热带稀树草原,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Australasia,澳新界,,158096.5,133.2989,-12.9623,A-S001
+T182,T,Brigalow tropical savanna,布里加洛热带稀树草原,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Australasia,澳新界,,408943.1,148.9962,-25.3427,A-S001
+T183,T,Cape York Peninsula tropical savanna,约克角半岛热带稀树草原,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Australasia,澳新界,,122564.6,143.0026,-13.9966,A-S001
+T184,T,Carpentaria tropical savanna,卡奔塔利亚热带稀树草原,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Australasia,澳新界,,366014.5,139.2393,-17.4716,A-S001
+T185,T,Einasleigh upland savanna,艾纳斯利高地稀树草原,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Australasia,澳新界,,116257.3,144.7961,-18.5945,A-S001
+T186,T,Kimberly tropical savanna,金伯利热带稀树草原,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Australasia,澳新界,,338500.0,126.7048,-16.4296,A-S001
+T187,T,Mitchell Grass Downs,米切尔草丘原,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Australasia,澳新界,,471881.1,141.2048,-21.5585,A-S001
+T188,T,Trans Fly savanna and grasslands,跨弗莱河稀树草原和草原,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Australasia,澳新界,,26618.2,141.4212,-8.6292,A-S001
+T189,T,Victoria Plains tropical savanna,维多利亚平原热带稀树草原,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Australasia,澳新界,,223982.5,130.845,-17.202,A-S001
+T190,T,Canterbury-Otago tussock grasslands,坎特伯雷-奥塔哥丛生草草原,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Australasia,澳新界,,53593.9,170.7009,-44.5955,A-S001
+T191,T,Eastern Australia mulga shrublands,澳大利亚东部无脉相思灌丛,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Australasia,澳新界,,251883.3,145.1872,-27.8668,A-S001
+T192,T,Southeast Australia temperate savanna,澳大利亚东南部温带稀树草原,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Australasia,澳新界,,277895.9,146.1308,-32.3656,A-S001
+T193,T,Australian Alps montane grasslands,澳大利亚阿尔卑斯山地草原,10,Montane Grasslands & Shrublands,山地草原和灌丛,Australasia,澳新界,,12329.8,147.7381,-36.6577,A-S001
+T194,T,New Zealand South Island montane grasslands,新西兰南岛山地草原,10,Montane Grasslands & Shrublands,山地草原和灌丛,Australasia,澳新界,,40006.4,170.4673,-43.6762,A-S001
+T195,T,Papuan Central Range sub-alpine grasslands,巴布亚中央山脉亚高山草原,10,Montane Grasslands & Shrublands,山地草原和灌丛,Australasia,澳新界,,15502.7,140.4877,-4.8197,A-S001
+T196,T,Antipodes Subantarctic Islands tundra,安蒂波德斯亚南极群岛苔原,11,Tundra,苔原,Australasia,澳新界,,877.7,167.0218,-51.5085,A-S001
+T197,T,Coolgardie woodlands,库尔加迪疏林,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Australasia,澳新界,,129122.0,121.4276,-31.3696,A-S001
+T198,T,Esperance mallee,埃斯佩兰斯马利桉灌丛,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Australasia,澳新界,,103188.9,120.5904,-33.2743,A-S001
+T199,T,Eyre and York mallee,艾尔和约克马利桉灌丛,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Australasia,澳新界,,61204.1,135.9785,-33.4822,A-S001
+T200,T,Flinders-Lofty montane woodlands,弗林德斯-洛夫蒂山地疏林,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Australasia,澳新界,,66157.6,138.9094,-32.1497,A-S001
+T201,T,Hampton mallee and woodlands,汉普顿马利桉灌丛和疏林,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Australasia,澳新界,,10882.0,127.5753,-31.941,A-S001
+T202,T,Jarrah-Karri forest and shrublands,赤桉-卡里桉森林和灌丛,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Australasia,澳新界,,8447.7,116.222,-34.5794,A-S001
+T203,T,Murray-Darling woodlands and mallee,墨累-达令疏林和马利桉灌丛,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Australasia,澳新界,,207707.6,141.9305,-34.3396,A-S001
+T204,T,Naracoorte woodlands,纳拉库特疏林,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Australasia,澳新界,,24582.2,140.398,-36.8992,A-S001
+T205,T,Southwest Australia savanna,澳大利亚西南部稀树草原,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Australasia,澳新界,,177468.4,116.627,-29.9227,A-S001
+T206,T,Southwest Australia woodlands,澳大利亚西南部疏林,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Australasia,澳新界,,60348.7,116.3373,-32.9531,A-S001
+T207,T,Carnarvon xeric shrublands,卡那封旱生灌丛,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Australasia,澳新界,,84301.7,114.5702,-24.3057,A-S001
+T208,T,Central Ranges xeric scrub,澳大利亚中部山地旱生灌丛,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Australasia,澳新界,,287406.4,131.9683,-24.5263,A-S001
+T209,T,Gibson desert,吉布森沙漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Australasia,澳新界,,156294.9,125.9595,-24.3377,A-S001
+T210,T,Great Sandy-Tanami desert,大沙-塔纳米沙漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Australasia,澳新界,,823778.4,128.0851,-21.3748,A-S001
+T211,T,Great Victoria desert,大维多利亚沙漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Australasia,澳新界,,422465.8,128.578,-28.4175,A-S001
+T212,T,Nullarbor Plains xeric shrublands,纳拉伯平原旱生灌丛,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Australasia,澳新界,,197227.8,127.7627,-30.7021,A-S001
+T213,T,Pilbara shrublands,皮尔巴拉灌丛,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Australasia,澳新界,,178231.3,118.5479,-21.9053,A-S001
+T214,T,Simpson desert,辛普森沙漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Australasia,澳新界,,583937.2,139.3998,-26.2368,A-S001
+T215,T,Tirari-Sturt stony desert,蒂拉里-斯特尔特石质荒漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Australasia,澳新界,,308046.8,137.0198,-30.0461,A-S001
+T216,T,Western Australian Mulga shrublands,西澳大利亚无脉相思灌丛,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Australasia,澳新界,,461958.0,119.2221,-26.5713,A-S001
+T217,T,New Guinea mangroves,新几内亚红树林,14,Mangroves,红树林,Australasia,澳新界,,26699.5,138.0537,-5.0911,A-S001
+T218,T,Andaman Islands rain forests,安达曼群岛雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,5695.6,92.7829,12.2888,A-S001
+T219,T,Borneo lowland rain forests,婆罗洲低地雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,425582.5,114.1178,0.9952,A-S001
+T220,T,Borneo montane rain forests,婆罗洲山地雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,118801.9,115.1164,2.3057,A-S001
+T221,T,Borneo peat swamp forests,婆罗洲泥炭沼泽林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,67171.5,113.0469,0.3627,A-S001
+T222,T,Brahmaputra Valley semi-evergreen forests,布拉马普特拉河谷半常绿林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,56612.7,93.1735,26.8426,A-S001
+T223,T,Cardamom Mountains rain forests,豆蔻山脉雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,44074.3,103.1301,12.1328,A-S001
+T224,T,Chao Phraya freshwater swamp forests,湄南河淡水沼泽林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,38858.3,100.4042,14.6782,A-S001
+T225,T,Chao Phraya lowland moist deciduous forests,湄南河低地湿润落叶林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,20337.1,100.284,13.4563,A-S001
+T226,T,Chin Hills-Arakan Yoma montane forests,钦丘陵-若开山脉山地森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,29616.8,93.741,21.8712,A-S001
+T227,T,Christmas and Cocos Islands tropical forests,圣诞岛和科科斯群岛热带森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,134.0,104.519,-10.6882,A-S001
+T228,T,East Deccan moist deciduous forests,德干东部湿润落叶林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,340170.8,82.0285,20.4842,A-S001
+T229,T,Eastern Java-Bali montane rain forests,爪哇东部-巴厘山地雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,15829.3,113.1743,-8.0306,A-S001
+T230,T,Eastern Java-Bali rain forests,爪哇东部-巴厘雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,53666.3,112.2914,-7.5665,A-S001
+T231,T,Greater Negros-Panay rain forests,大内格罗斯-班乃雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,34855.9,122.9486,10.7716,A-S001
+T232,T,Hainan Island monsoon rain forests,海南岛季风雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,15488.8,109.5879,19.1576,A-S001
+T233,T,Himalayan subtropical broadleaf forests,喜马拉雅亚热带阔叶林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,38124.7,84.8024,27.6566,A-S001
+T234,T,Irrawaddy freshwater swamp forests,伊洛瓦底淡水沼泽林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,15106.8,95.5306,16.8166,A-S001
+T235,T,Irrawaddy moist deciduous forests,伊洛瓦底湿润落叶林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,137910.4,95.5922,21.2099,A-S001
+T236,T,Jian Nan subtropical evergreen forests,江南亚热带常绿林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,662291.5,114.0512,25.9828,A-S001
+T237,T,Kayah-Karen montane rain forests,克耶-克伦山地雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,119158.2,98.3047,18.2442,A-S001
+T238,T,Lower Gangetic Plains moist deciduous forests,恒河下游平原湿润落叶林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,253508.6,88.2668,24.6419,A-S001
+T239,T,Luang Prabang montane rain forests,琅勃拉邦山地雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,71585.0,102.2236,18.5254,A-S001
+T240,T,Luzon montane rain forests,吕宋山地雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,8272.8,121.3337,16.3806,A-S001
+T241,T,Luzon rain forests,吕宋雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,94876.8,121.5418,15.7484,A-S001
+T242,T,Malabar Coast moist forests,马拉巴尔海岸湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,35330.6,75.1476,12.9982,A-S001
+T243,T,Maldives-Lakshadweep-Chagos Archipelago tropical moist forests,马尔代夫-拉克沙群岛-查戈斯群岛热带湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,542.1,94.6213,8.2254,A-S001
+T244,T,Meghalaya subtropical forests,梅加拉亚亚热带森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,41629.3,91.9544,25.7237,A-S001
+T245,T,Mentawai Islands rain forests,明打威群岛雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,6469.6,99.5202,-2.0809,A-S001
+T246,T,Mindanao montane rain forests,棉兰老山地雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,18120.2,125.0959,7.5624,A-S001
+T247,T,Mindanao-Eastern Visayas rain forests,棉兰老-东米沙鄢雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,104666.6,124.7583,8.5535,A-S001
+T248,T,Mindoro rain forests,民都洛雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,10079.0,121.0703,12.9377,A-S001
+T249,T,Mizoram-Manipur-Kachin rain forests,米佐拉姆-曼尼普尔-克钦雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,135245.3,94.2598,23.8778,A-S001
+T250,T,Myanmar coastal rain forests,缅甸沿海雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,66332.3,95.8632,17.3325,A-S001
+T251,T,Nansei Islands subtropical evergreen forests,南西诸岛亚热带常绿林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,4063.6,128.24,27.497,A-S001
+T252,T,Nicobar Islands rain forests,尼科巴群岛雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,1688.3,93.593,7.5079,A-S001
+T253,T,North Western Ghats moist deciduous forests,西高止山北部湿润落叶林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,48043.6,74.1262,17.2636,A-S001
+T254,T,North Western Ghats montane rain forests,西高止山北部山地雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,30824.7,74.5944,15.2477,A-S001
+T255,T,Northern Annamites rain forests,长山山脉北部雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,47052.6,105.3739,17.7329,A-S001
+T256,T,Northern Indochina subtropical forests,中南半岛北部亚热带森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,435869.4,100.7363,22.1602,A-S001
+T257,T,Northern Khorat Plateau moist deciduous forests,呵叻高原北部湿润落叶林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,16794.3,103.1418,17.9459,A-S001
+T258,T,Northern Thailand-Laos moist deciduous forests,泰国北部-老挝湿润落叶林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,42010.1,100.7362,18.5211,A-S001
+T259,T,Northern Triangle subtropical forests,北部三角区亚热带森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,53773.7,97.1735,26.3268,A-S001
+T260,T,Northern Vietnam lowland rain forests,越南北部低地雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,22521.9,106.1668,18.3103,A-S001
+T261,T,Orissa semi-evergreen forests,奥里萨半常绿林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,22227.6,85.7913,20.2559,A-S001
+T262,T,Palawan rain forests,巴拉望雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,14278.4,118.7322,9.9708,A-S001
+T263,T,Peninsular Malaysian montane rain forests,马来半岛山地雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,17097.5,101.6338,4.8462,A-S001
+T264,T,Peninsular Malaysian peat swamp forests,马来半岛泥炭沼泽林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,3610.1,102.7025,3.1943,A-S001
+T265,T,Peninsular Malaysian rain forests,马来半岛雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,124944.1,102.3094,3.9332,A-S001
+T266,T,Red River freshwater swamp forests,红河淡水沼泽林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,10724.1,105.9921,20.8336,A-S001
+T267,T,South China Sea Islands,南海诸岛,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,30.5,113.9088,13.5899,A-S001
+T268,T,South China-Vietnam subtropical evergreen forests,华南-越南亚热带常绿林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,223723.6,109.6292,22.2115,A-S001
+T269,T,South Taiwan monsoon rain forests,台湾南部季风雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,2570.1,120.6844,22.3888,A-S001
+T270,T,South Western Ghats moist deciduous forests,西高止山南部湿润落叶林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,23675.7,76.8151,10.7554,A-S001
+T271,T,South Western Ghats montane rain forests,西高止山南部山地雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,22545.0,76.4629,10.9066,A-S001
+T272,T,Southern Annamites montane rain forests,长山山脉南部山地雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,46313.5,107.6931,14.14,A-S001
+T273,T,Southwest Borneo freshwater swamp forests,婆罗洲西南部淡水沼泽林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,36602.9,112.9189,-1.7874,A-S001
+T274,T,Sri Lanka lowland rain forests,斯里兰卡低地雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,12500.1,80.3909,6.7766,A-S001
+T275,T,Sri Lanka montane rain forests,斯里兰卡山地雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,3065.7,80.8125,6.9786,A-S001
+T276,T,Sulu Archipelago rain forests,苏禄群岛雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,2326.0,120.5824,5.5962,A-S001
+T277,T,Sumatran freshwater swamp forests,苏门答腊淡水沼泽林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,17994.6,102.3714,-0.4284,A-S001
+T278,T,Sumatran lowland rain forests,苏门答腊低地雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,258288.4,101.3376,-0.629,A-S001
+T279,T,Sumatran montane rain forests,苏门答腊山地雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,72617.8,99.973,0.3867,A-S001
+T280,T,Sumatran peat swamp forests,苏门答腊泥炭沼泽林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,87120.5,103.2183,-0.7533,A-S001
+T281,T,Sundaland heath forests,巽他古陆石南林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,76205.3,113.7714,-0.888,A-S001
+T282,T,Sundarbans freshwater swamp forests,孙德尔本斯淡水沼泽林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,14524.7,89.1792,22.7276,A-S001
+T283,T,Taiwan subtropical evergreen forests,台湾亚热带常绿林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,33322.4,120.9816,23.8466,A-S001
+T284,T,Tenasserim-South Thailand semi-evergreen rain forests,丹那沙林-泰国南部半常绿雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,96929.7,99.2313,10.3374,A-S001
+T285,T,Tonle Sap freshwater swamp forests,洞里萨淡水沼泽林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,25925.7,104.9135,11.6217,A-S001
+T286,T,Tonle Sap-Mekong peat swamp forests,洞里萨-湄公河泥炭沼泽林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,29262.5,105.2753,10.9132,A-S001
+T287,T,Upper Gangetic Plains moist deciduous forests,恒河上游平原湿润落叶林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,262642.7,80.1651,27.0154,A-S001
+T288,T,Western Java montane rain forests,爪哇西部山地雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,26170.8,108.2265,-7.0903,A-S001
+T289,T,Western Java rain forests,爪哇西部雨林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Indomalayan,东洋界,,41480.9,107.8787,-6.9174,A-S001
+T290,T,Central Deccan Plateau dry deciduous forests,德干高原中部干燥落叶林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Indomalayan,东洋界,,239408.9,78.4104,18.7722,A-S001
+T291,T,Central Indochina dry forests,中南半岛中部干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Indomalayan,东洋界,,318937.1,103.327,15.4606,A-S001
+T292,T,Chhota-Nagpur dry deciduous forests,焦达讷格布尔干燥落叶林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Indomalayan,东洋界,,122133.9,85.4471,23.6179,A-S001
+T293,T,East Deccan dry-evergreen forests,德干东部干燥常绿林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Indomalayan,东洋界,,25432.0,79.6687,11.8938,A-S001
+T294,T,Irrawaddy dry forests,伊洛瓦底干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Indomalayan,东洋界,,34987.1,95.506,20.7099,A-S001
+T295,T,Khathiar-Gir dry deciduous forests,卡提阿瓦-吉尔干燥落叶林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Indomalayan,东洋界,,266386.0,75.2276,24.4604,A-S001
+T296,T,Narmada Valley dry deciduous forests,讷尔默达河谷干燥落叶林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Indomalayan,东洋界,,169458.0,77.9138,22.7294,A-S001
+T297,T,North Deccan dry deciduous forests,德干北部干燥落叶林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Indomalayan,东洋界,,58154.1,83.2895,20.4775,A-S001
+T298,T,South Deccan Plateau dry deciduous forests,德干高原南部干燥落叶林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Indomalayan,东洋界,,81925.4,77.6881,11.6925,A-S001
+T299,T,Southeast Indochina dry evergreen forests,中南半岛东南部干燥常绿林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Indomalayan,东洋界,,123784.1,106.1756,13.1957,A-S001
+T300,T,Southern Vietnam lowland dry forests,越南南部低地干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Indomalayan,东洋界,,34904.9,108.568,13.5174,A-S001
+T301,T,Sri Lanka dry-zone dry evergreen forests,斯里兰卡干燥区干燥常绿林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Indomalayan,东洋界,,48212.8,80.8071,7.7836,A-S001
+T302,T,Himalayan subtropical pine forests,喜马拉雅亚热带松林,3,Tropical & Subtropical Coniferous Forests,热带和亚热带针叶林,Indomalayan,东洋界,,76125.4,78.8895,30.7038,A-S001
+T303,T,Luzon tropical pine forests,吕宋热带松林,3,Tropical & Subtropical Coniferous Forests,热带和亚热带针叶林,Indomalayan,东洋界,,7052.5,120.9337,16.9801,A-S001
+T304,T,Northeast India-Myanmar pine forests,印度东北部-缅甸松林,3,Tropical & Subtropical Coniferous Forests,热带和亚热带针叶林,Indomalayan,东洋界,,9685.5,94.5448,25.4674,A-S001
+T305,T,Sumatran tropical pine forests,苏门答腊热带松林,3,Tropical & Subtropical Coniferous Forests,热带和亚热带针叶林,Indomalayan,东洋界,,2748.0,98.3308,2.4232,A-S001
+T306,T,Eastern Himalayan broadleaf forests,喜马拉雅东部阔叶林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Indomalayan,东洋界,,82915.8,92.0932,27.6693,A-S001
+T307,T,Northern Triangle temperate forests,北部三角区温带森林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Indomalayan,东洋界,,10708.5,97.0666,27.3087,A-S001
+T308,T,Western Himalayan broadleaf forests,喜马拉雅西部阔叶林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Indomalayan,东洋界,,55824.9,76.8069,32.3219,A-S001
+T309,T,Eastern Himalayan subalpine conifer forests,喜马拉雅东部亚高山针叶林,5,Temperate Conifer Forests,温带针叶林,Indomalayan,东洋界,,27435.9,91.2021,27.9471,A-S001
+T310,T,Western Himalayan subalpine conifer forests,喜马拉雅西部亚高山针叶林,5,Temperate Conifer Forests,温带针叶林,Indomalayan,东洋界,,39650.1,76.7366,32.3605,A-S001
+T311,T,Terai-Duar savanna and grasslands,特莱-杜阿尔稀树草原和草原,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Indomalayan,东洋界,,34523.9,84.436,27.533,A-S001
+T312,T,Rann of Kutch seasonal salt marsh,卡奇沼泽地季节性盐沼,9,Flooded Grasslands & Savannas,泛滥草原和稀树草原,Indomalayan,东洋界,,27838.7,69.9722,23.8423,A-S001
+T313,T,Kinabalu montane alpine meadows,基纳巴卢山地高山草甸,10,Montane Grasslands & Shrublands,山地草原和灌丛,Indomalayan,东洋界,,597.0,116.6111,6.1044,A-S001
+T314,T,Aravalli west thorn scrub forests,阿拉瓦利西部刺灌丛林,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Indomalayan,东洋界,,487534.5,71.8609,27.6993,A-S001
+T315,T,Deccan thorn scrub forests,德干刺灌丛林,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Indomalayan,东洋界,,339068.2,76.8202,15.8554,A-S001
+T316,T,Godavari-Krishna mangroves,戈达瓦里-克里希纳红树林,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Indomalayan,东洋界,,6979.8,82.2979,16.4448,A-S001
+T317,T,Indus Valley desert,印度河谷沙漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Indomalayan,东洋界,,19479.4,71.5069,31.2672,A-S001
+T318,T,Thar desert,塔尔沙漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Indomalayan,东洋界,,238253.9,71.9453,27.2984,A-S001
+T319,T,Indochina mangroves,中南半岛红树林,14,Mangroves,红树林,Indomalayan,东洋界,,26762.2,104.2538,10.7435,A-S001
+T320,T,Indus River Delta-Arabian Sea mangroves,印度河三角洲-阿拉伯海红树林,14,Mangroves,红树林,Indomalayan,东洋界,,5990.2,68.8529,23.3664,A-S001
+T321,T,Myanmar Coast mangroves,缅甸海岸红树林,14,Mangroves,红树林,Indomalayan,东洋界,,21237.9,96.057,14.9799,A-S001
+T322,T,Sunda Shelf mangroves,巽他陆架红树林,14,Mangroves,红树林,Indomalayan,东洋界,,37279.8,110.5894,0.8422,A-S001
+T323,T,Sundarbans mangroves,孙德尔本斯红树林,14,Mangroves,红树林,Indomalayan,东洋界,,20382.9,89.6933,22.193,A-S001
+T324,T,Sonoran-Sinaloan subtropical dry forest,索诺拉-锡那罗亚亚热带干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Nearctic,新北界,,50902.5,-109.5809,27.9627,A-S001
+T325,T,Bermuda subtropical conifer forests,百慕大亚热带针叶林,3,Tropical & Subtropical Coniferous Forests,热带和亚热带针叶林,Nearctic,新北界,,39.4,-64.7564,32.3114,A-S001
+T326,T,Sierra Madre Occidental pine-oak forests,西马德雷山脉松栎林,3,Tropical & Subtropical Coniferous Forests,热带和亚热带针叶林,Nearctic,新北界,,216444.7,-106.5539,26.328,A-S001
+T327,T,Sierra Madre Oriental pine-oak forests,东马德雷山脉松栎林,3,Tropical & Subtropical Coniferous Forests,热带和亚热带针叶林,Nearctic,新北界,,65192.1,-100.8097,25.0962,A-S001
+T328,T,Allegheny Highlands forests,阿勒格尼高地森林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Nearctic,新北界,,73237.7,-76.7944,41.9945,A-S001
+T329,T,Appalachian mixed mesophytic forests,阿巴拉契亚中生混交林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Nearctic,新北界,,181485.3,-82.3043,38.115,A-S001
+T330,T,Appalachian Piedmont forests,阿巴拉契亚山麓森林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Nearctic,新北界,,166117.5,-81.497,35.087,A-S001
+T331,T,Appalachian-Blue Ridge forests,阿巴拉契亚-蓝岭森林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Nearctic,新北界,,163311.4,-81.0052,37.3161,A-S001
+T332,T,East Central Texas forests,得克萨斯中东部森林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Nearctic,新北界,,55752.7,-96.6261,30.8828,A-S001
+T333,T,Eastern Canadian Forest-Boreal transition,加拿大东部森林-北方过渡带,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Nearctic,新北界,,318860.4,-77.5242,46.9792,A-S001
+T334,T,Eastern Great Lakes lowland forests,五大湖东部低地森林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Nearctic,新北界,,129943.2,-76.6372,44.493,A-S001
+T335,T,Gulf of St. Lawrence lowland forests,圣劳伦斯湾低地森林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Nearctic,新北界,,36257.1,-65.0121,46.4875,A-S001
+T336,T,Interior Plateau US Hardwood Forests,美国内陆高原阔叶林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Nearctic,新北界,,123527.2,-86.2263,37.0027,A-S001
+T337,T,Mississippi lowland forests,密西西比低地森林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Nearctic,新北界,,116119.5,-90.8713,33.1307,A-S001
+T338,T,New England-Acadian forests,新英格兰-阿卡迪亚森林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Nearctic,新北界,,334382.4,-68.8773,45.4568,A-S001
+T339,T,Northeast US Coastal forests,美国东北部沿海森林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Nearctic,新北界,,73432.6,-74.0022,41.0777,A-S001
+T340,T,Ozark Highlands mixed forests,欧扎克高地混交林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Nearctic,新北界,,106391.0,-92.4148,37.1574,A-S001
+T341,T,Ozark Mountain forests,欧扎克山地森林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Nearctic,新北界,,69494.7,-94.0012,35.0467,A-S001
+T342,T,Southern Great Lakes forests,五大湖南部森林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Nearctic,新北界,,227944.6,-83.792,41.4283,A-S001
+T343,T,Upper Midwest US forest-savanna transition,美国中西部北部森林-稀树草原过渡带,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Nearctic,新北界,,136416.8,-91.6726,44.6399,A-S001
+T344,T,Western Great Lakes forests,五大湖西部森林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Nearctic,新北界,,290090.7,-90.7788,47.1284,A-S001
+T345,T,Alberta-British Columbia foothills forests,艾伯塔-不列颠哥伦比亚山麓森林,5,Temperate Conifer Forests,温带针叶林,Nearctic,新北界,,121629.4,-117.9331,55.0304,A-S001
+T346,T,Arizona Mountains forests,亚利桑那山地森林,5,Temperate Conifer Forests,温带针叶林,Nearctic,新北界,,110909.7,-109.595,34.2246,A-S001
+T347,T,Atlantic coastal pine barrens,大西洋沿海松林荒原,5,Temperate Conifer Forests,温带针叶林,Nearctic,新北界,,14307.6,-73.801,40.2431,A-S001
+T348,T,Blue Mountains forests,蓝山森林,5,Temperate Conifer Forests,温带针叶林,Nearctic,新北界,,70911.5,-118.6101,44.8006,A-S001
+T349,T,British Columbia coastal conifer forests,不列颠哥伦比亚沿海针叶林,5,Temperate Conifer Forests,温带针叶林,Nearctic,新北界,,110920.4,-126.3803,52.2689,A-S001
+T350,T,Central British Columbia Mountain forests,不列颠哥伦比亚中部山地森林,5,Temperate Conifer Forests,温带针叶林,Nearctic,新北界,,140059.8,-124.734,55.3809,A-S001
+T351,T,Central Pacific Northwest coastal forests,太平洋西北地区中部沿海森林,5,Temperate Conifer Forests,温带针叶林,Nearctic,新北界,,77510.3,-125.4087,48.2504,A-S001
+T352,T,Central-Southern Cascades Forests,喀斯喀特山脉中南部森林,5,Temperate Conifer Forests,温带针叶林,Nearctic,新北界,,58854.0,-122.0253,43.9051,A-S001
+T353,T,Colorado Rockies forests,科罗拉多落基山森林,5,Temperate Conifer Forests,温带针叶林,Nearctic,新北界,,145701.6,-106.3814,38.7267,A-S001
+T354,T,Eastern Cascades forests,喀斯喀特山脉东部森林,5,Temperate Conifer Forests,温带针叶林,Nearctic,新北界,,53257.2,-121.1921,43.022,A-S001
+T355,T,Fraser Plateau and Basin conifer forests,弗雷泽高原和盆地针叶林,5,Temperate Conifer Forests,温带针叶林,Nearctic,新北界,,104685.4,-124.2431,52.6914,A-S001
+T356,T,Great Basin montane forests,大盆地山地森林,5,Temperate Conifer Forests,温带针叶林,Nearctic,新北界,,8900.7,-116.4688,39.1522,A-S001
+T357,T,Klamath-Siskiyou forests,克拉马斯-锡斯基尤森林,5,Temperate Conifer Forests,温带针叶林,Nearctic,新北界,,48358.2,-123.2005,41.3561,A-S001
+T358,T,North Cascades conifer forests,北喀斯喀特针叶林,5,Temperate Conifer Forests,温带针叶林,Nearctic,新北界,,35270.1,-120.9219,48.4188,A-S001
+T359,T,Northern California coastal forests,加利福尼亚北部沿海森林,5,Temperate Conifer Forests,温带针叶林,Nearctic,新北界,,13593.3,-123.5421,39.6411,A-S001
+T360,T,Northern Pacific Alaskan coastal forests,北太平洋阿拉斯加沿海森林,5,Temperate Conifer Forests,温带针叶林,Nearctic,新北界,,64303.2,-136.6012,57.6724,A-S001
+T361,T,Northern Rockies conifer forests,落基山北部针叶林,5,Temperate Conifer Forests,温带针叶林,Nearctic,新北界,,284264.1,-117.1374,50.1748,A-S001
+T362,T,Okanogan dry forests,奥卡诺根干燥林,5,Temperate Conifer Forests,温带针叶林,Nearctic,新北界,,52635.9,-120.5394,50.3614,A-S001
+T363,T,Piney Woods,派尼松林,5,Temperate Conifer Forests,温带针叶林,Nearctic,新北界,,152131.9,-93.8143,32.2325,A-S001
+T364,T,Puget lowland forests,皮吉特低地森林,5,Temperate Conifer Forests,温带针叶林,Nearctic,新北界,,36180.9,-123.4821,48.5226,A-S001
+T365,T,Queen Charlotte Islands conifer forests,夏洛特皇后群岛针叶林,5,Temperate Conifer Forests,温带针叶林,Nearctic,新北界,,10240.9,-132.1933,53.3564,A-S001
+T366,T,Sierra Nevada forests,内华达山脉森林,5,Temperate Conifer Forests,温带针叶林,Nearctic,新北界,,53102.7,-119.6589,37.9573,A-S001
+T367,T,South Central Rockies forests,落基山中南部森林,5,Temperate Conifer Forests,温带针叶林,Nearctic,新北界,,176757.0,-111.8041,44.7703,A-S001
+T368,T,Wasatch and Uinta montane forests,沃萨奇和尤因塔山地森林,5,Temperate Conifer Forests,温带针叶林,Nearctic,新北界,,45693.4,-111.5255,39.7151,A-S001
+T369,T,Alaska Peninsula montane taiga,阿拉斯加半岛山地泰加林,6,Boreal Forests/Taiga,北方森林/泰加林,Nearctic,新北界,,48876.8,-156.969,57.0881,A-S001
+T370,T,Central Canadian Shield forests,加拿大地盾中部森林,6,Boreal Forests/Taiga,北方森林/泰加林,Nearctic,新北界,,271655.2,-78.7978,49.7767,A-S001
+T371,T,Cook Inlet taiga,库克湾泰加林,6,Boreal Forests/Taiga,北方森林/泰加林,Nearctic,新北界,,28042.0,-150.8057,61.4236,A-S001
+T372,T,Copper Plateau taiga,科珀高原泰加林,6,Boreal Forests/Taiga,北方森林/泰加林,Nearctic,新北界,,17257.2,-145.329,62.1621,A-S001
+T373,T,Eastern Canadian forests,加拿大东部森林,6,Boreal Forests/Taiga,北方森林/泰加林,Nearctic,新北界,,465731.8,-63.5835,50.5094,A-S001
+T374,T,Eastern Canadian Shield taiga,加拿大地盾东部泰加林,6,Boreal Forests/Taiga,北方森林/泰加林,Nearctic,新北界,,757986.6,-68.6671,54.9466,A-S001
+T375,T,Interior Alaska-Yukon lowland taiga,阿拉斯加-育空内陆低地泰加林,6,Boreal Forests/Taiga,北方森林/泰加林,Nearctic,新北界,,426276.7,-153.0972,64.5269,A-S001
+T376,T,Mid-Canada Boreal Plains forests,加拿大中部北方平原森林,6,Boreal Forests/Taiga,北方森林/泰加林,Nearctic,新北界,,569718.8,-108.6021,54.6129,A-S001
+T377,T,Midwest Canadian Shield forests,加拿大地盾中西部森林,6,Boreal Forests/Taiga,北方森林/泰加林,Nearctic,新北界,,757041.2,-96.43,53.9944,A-S001
+T378,T,Muskwa-Slave Lake taiga,马斯夸-大奴湖泰加林,6,Boreal Forests/Taiga,北方森林/泰加林,Nearctic,新北界,,298906.8,-118.4674,59.8383,A-S001
+T379,T,Northern Canadian Shield taiga,加拿大地盾北部泰加林,6,Boreal Forests/Taiga,北方森林/泰加林,Nearctic,新北界,,632840.6,-105.4075,61.2607,A-S001
+T380,T,Northern Cordillera forests,北科迪勒拉森林,6,Boreal Forests/Taiga,北方森林/泰加林,Nearctic,新北界,,169391.3,-129.0274,58.3928,A-S001
+T381,T,Northwest Territories taiga,西北地区泰加林,6,Boreal Forests/Taiga,北方森林/泰加林,Nearctic,新北界,,334351.9,-124.1818,65.2462,A-S001
+T382,T,Southern Hudson Bay taiga,哈得孙湾南部泰加林,6,Boreal Forests/Taiga,北方森林/泰加林,Nearctic,新北界,,373301.6,-85.6922,53.6745,A-S001
+T383,T,Watson Highlands taiga,沃森高地泰加林,6,Boreal Forests/Taiga,北方森林/泰加林,Nearctic,新北界,,239103.2,-132.7195,61.442,A-S001
+T384,T,Western Gulf coastal grasslands,墨西哥湾西部沿海草原,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Nearctic,新北界,,90734.9,-96.2112,28.1226,A-S001
+T385,T,California Central Valley grasslands,加利福尼亚中央谷地草原,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Nearctic,新北界,,46490.2,-120.5608,37.2895,A-S001
+T386,T,Canadian Aspen forests and parklands,加拿大山杨森林和疏林草地,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Nearctic,新北界,,327663.3,-103.0764,49.1815,A-S001
+T387,T,Central US forest-grasslands transition,美国中部森林-草原过渡带,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Nearctic,新北界,,228324.0,-88.9961,40.1596,A-S001
+T388,T,Central Tallgrass prairie,中部高草普列里草原,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Nearctic,新北界,,342466.6,-94.3673,41.0844,A-S001
+T389,T,Central-Southern US mixed grasslands,美国中南部混合草原,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Nearctic,新北界,,274962.6,-98.8304,37.3382,A-S001
+T390,T,Cross-Timbers savanna-woodland,克罗斯廷伯斯稀树草原-疏林,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Nearctic,新北界,,88188.2,-97.5191,33.5405,A-S001
+T391,T,Edwards Plateau savanna,爱德华兹高原稀树草原,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Nearctic,新北界,,74963.9,-99.9253,30.5973,A-S001
+T392,T,Flint Hills tallgrass prairie,弗林特丘陵高草普列里草原,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Nearctic,新北界,,27932.3,-96.563,38.1997,A-S001
+T393,T,Mid-Atlantic US coastal savannas,美国中大西洋沿海稀树草原,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Nearctic,新北界,,78476.2,-77.6136,35.6546,A-S001
+T394,T,Montana Valley and Foothill grasslands,蒙大拿河谷和山麓草原,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Nearctic,新北界,,100079.0,-111.708,46.5901,A-S001
+T395,T,Nebraska Sand Hills mixed grasslands,内布拉斯加沙丘混合草原,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Nearctic,新北界,,59123.0,-100.7897,42.0643,A-S001
+T396,T,Northern Shortgrass prairie,北部矮草普列里草原,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Nearctic,新北界,,719348.3,-105.7608,47.4316,A-S001
+T397,T,Northern Tallgrass prairie,北部高草普列里草原,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Nearctic,新北界,,82919.0,-97.4535,48.7702,A-S001
+T398,T,Palouse prairie,帕卢斯普列里草原,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Nearctic,新北界,,83923.3,-119.0968,46.6504,A-S001
+T399,T,Southeast US conifer savannas,美国东南部针叶稀树草原,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Nearctic,新北界,,521305.4,-84.8185,32.0855,A-S001
+T400,T,Southeast US mixed woodlands and savannas,美国东南部混交疏林和稀树草原,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Nearctic,新北界,,27.7,-80.3781,27.7002,A-S001
+T401,T,Texas blackland prairies,得克萨斯黑土普列里草原,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Nearctic,新北界,,43382.0,-96.884,31.5616,A-S001
+T402,T,Western shortgrass prairie,西部矮草普列里草原,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Nearctic,新北界,,487149.1,-102.7362,36.7232,A-S001
+T403,T,Willamette Valley oak savanna,威拉米特河谷栎树稀树草原,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Nearctic,新北界,,14884.7,-122.9804,44.8716,A-S001
+T404,T,Ahklun and Kilbuck Upland Tundra,阿克伦和基尔巴克高地苔原,11,Tundra,苔原,Nearctic,新北界,,50824.4,-159.9452,60.0608,A-S001
+T405,T,Alaska-St. Elias Range tundra,阿拉斯加-圣伊莱亚斯山脉苔原,11,Tundra,苔原,Nearctic,新北界,,165302.5,-147.1138,62.0169,A-S001
+T406,T,Aleutian Islands tundra,阿留申群岛苔原,11,Tundra,苔原,Nearctic,新北界,,12279.3,-173.4362,53.0456,A-S001
+T407,T,Arctic coastal tundra,北极沿海苔原,11,Tundra,苔原,Nearctic,新北界,,50042.1,-155.1141,70.3241,A-S001
+T408,T,Arctic foothills tundra,北极山麓苔原,11,Tundra,苔原,Nearctic,新北界,,130337.3,-155.377,69.0184,A-S001
+T409,T,Beringia lowland tundra,白令陆桥低地苔原,11,Tundra,苔原,Nearctic,新北界,,153512.7,-160.887,60.8903,A-S001
+T410,T,Beringia upland tundra,白令陆桥高地苔原,11,Tundra,苔原,Nearctic,新北界,,47228.5,-164.1325,65.3461,A-S001
+T411,T,Brooks-British Range tundra,布鲁克斯-不列颠山脉苔原,11,Tundra,苔原,Nearctic,新北界,,160609.8,-149.0903,68.2047,A-S001
+T412,T,Canadian High Arctic tundra,加拿大高北极苔原,11,Tundra,苔原,Nearctic,新北界,,649700.1,-84.4004,75.6265,A-S001
+T413,T,Canadian Low Arctic tundra,加拿大低北极苔原,11,Tundra,苔原,Nearctic,新北界,,840832.6,-99.821,65.4395,A-S001
+T414,T,Canadian Middle Arctic Tundra,加拿大中北极苔原,11,Tundra,苔原,Nearctic,新北界,,985867.1,-91.2011,68.9249,A-S001
+T415,T,Davis Highlands tundra,戴维斯高地苔原,11,Tundra,苔原,Nearctic,新北界,,98543.2,-68.6504,69.1715,A-S001
+T416,T,Interior Yukon-Alaska alpine tundra,育空-阿拉斯加内陆高山苔原,11,Tundra,苔原,Nearctic,新北界,,153586.8,-145.0218,64.8281,A-S001
+T417,T,Kalaallit Nunaat Arctic steppe,格陵兰北极草原,11,Tundra,苔原,Nearctic,新北界,,329027.1,-38.5712,69.5024,A-S001
+T418,T,Kalaallit Nunaat High Arctic tundra,格陵兰高北极苔原,11,Tundra,苔原,Nearctic,新北界,,149284.4,-41.0616,81.4662,A-S001
+T419,T,Ogilvie-MacKenzie alpine tundra,奥吉尔维-麦肯齐高山苔原,11,Tundra,苔原,Nearctic,新北界,,302982.7,-132.1885,64.3035,A-S001
+T420,T,Pacific Coastal Mountain icefields and tundra,太平洋海岸山地冰原和苔原,11,Tundra,苔原,Nearctic,新北界,,106663.5,-139.255,59.4079,A-S001
+T421,T,Torngat Mountain tundra,托恩盖特山苔原,11,Tundra,苔原,Nearctic,新北界,,32767.2,-64.0588,58.6775,A-S001
+T422,T,California coastal sage and chaparral,加利福尼亚沿海鼠尾草灌丛和查帕拉尔灌丛,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Nearctic,新北界,,32877.6,-117.2321,32.9657,A-S001
+T423,T,California interior chaparral and woodlands,加利福尼亚内陆查帕拉尔灌丛和疏林,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Nearctic,新北界,,71970.9,-121.1632,37.3913,A-S001
+T424,T,California montane chaparral and woodlands,加利福尼亚山地查帕拉尔灌丛和疏林,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Nearctic,新北界,,19839.8,-117.569,33.7169,A-S001
+T425,T,Santa Lucia Montane Chaparral & Woodlands,圣卢西亚山地查帕拉尔灌丛和疏林,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Nearctic,新北界,,4707.8,-121.357,36.0667,A-S001
+T426,T,Baja California desert,下加利福尼亚沙漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Nearctic,新北界,,77590.4,-113.5661,27.7804,A-S001
+T427,T,Central Mexican matorral,墨西哥中部马托拉尔灌丛,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Nearctic,新北界,,59194.8,-101.2087,21.409,A-S001
+T428,T,Chihuahuan desert,奇瓦瓦沙漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Nearctic,新北界,,501896.7,-105.2067,29.5816,A-S001
+T429,T,Colorado Plateau shrublands,科罗拉多高原灌丛,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Nearctic,新北界,,283434.8,-109.6226,37.0172,A-S001
+T430,T,Great Basin shrub steppe,大盆地灌丛草原,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Nearctic,新北界,,300877.7,-115.8,39.4709,A-S001
+T431,T,Gulf of California xeric scrub,加利福尼亚湾旱生灌丛,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Nearctic,新北界,,23536.7,-112.016,26.5956,A-S001
+T432,T,Meseta Central matorral,墨西哥中央高原马托拉尔灌丛,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Nearctic,新北界,,124975.1,-101.8356,23.7288,A-S001
+T433,T,Mojave desert,莫哈韦沙漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Nearctic,新北界,,127338.1,-115.904,35.6861,A-S001
+T434,T,Snake-Columbia shrub steppe,斯内克-哥伦比亚灌丛草原,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Nearctic,新北界,,193188.2,-116.3933,42.6541,A-S001
+T435,T,Sonoran desert,索诺拉沙漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Nearctic,新北界,,224486.3,-112.98,31.8785,A-S001
+T436,T,Tamaulipan matorral,塔毛利帕斯马托拉尔灌丛,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Nearctic,新北界,,16236.8,-99.4963,25.083,A-S001
+T437,T,Tamaulipan mezquital,塔毛利帕斯牧豆树灌丛,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Nearctic,新北界,,125090.6,-99.6921,27.4796,A-S001
+T438,T,Wyoming Basin shrub steppe,怀俄明盆地灌丛草原,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Nearctic,新北界,,132682.4,-108.3933,42.4094,A-S001
+T439,T,Alto Paraná Atlantic forests,上巴拉那大西洋森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,482878.8,-51.8287,-23.4268,A-S001
+T440,T,Araucaria moist forests,南洋杉湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,215673.2,-51.2199,-26.3984,A-S001
+T441,T,Atlantic Coast restingas,大西洋沿岸雷斯廷加海岸林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,7850.3,-44.0483,-22.4428,A-S001
+T442,T,Bahia coastal forests,巴伊亚沿海森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,109305.1,-39.9224,-16.7165,A-S001
+T443,T,Bahia interior forests,巴伊亚内陆森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,229241.3,-41.9944,-18.2314,A-S001
+T444,T,Bolivian Yungas,玻利维亚永加斯山地林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,90229.2,-67.0789,-15.7096,A-S001
+T445,T,Caatinga Enclaves moist forests,卡廷加飞地湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,4776.3,-40.092,-4.203,A-S001
+T446,T,Caqueta moist forests,卡克塔湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,183358.3,-71.9904,0.749,A-S001
+T447,T,Catatumbo moist forests,卡塔通博湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,22752.8,-72.2214,9.0604,A-S001
+T448,T,Cauca Valley montane forests,考卡河谷山地森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,31915.3,-75.9615,4.8796,A-S001
+T449,T,Cayos Miskitos-San Andrés and Providencia moist forests,米斯基托群礁-圣安德烈斯和普罗维登西亚湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,94.8,-82.152,13.3625,A-S001
+T450,T,Central American Atlantic moist forests,中美洲大西洋湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,89449.9,-85.6635,14.3304,A-S001
+T451,T,Central American montane forests,中美洲山地森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,13251.1,-89.0587,14.6965,A-S001
+T452,T,Chiapas montane forests,恰帕斯山地森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,5758.9,-92.1697,16.8638,A-S001
+T453,T,Chimalapas montane forests,奇马拉帕斯山地森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,2076.7,-94.1093,16.6897,A-S001
+T454,T,Chocó-Darién moist forests,乔科-达连湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,73305.1,-77.347,5.7632,A-S001
+T455,T,Cocos Island moist forests,科科斯岛湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,24.8,-87.0615,5.53,A-S001
+T456,T,Cordillera La Costa montane forests,委内瑞拉海岸山脉山地森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,14281.6,-66.3116,10.2421,A-S001
+T457,T,Cordillera Oriental montane forests,东科迪勒拉山地森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,67577.1,-73.3798,5.9529,A-S001
+T458,T,Costa Rican seasonal moist forests,哥斯达黎加季节性湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,10653.5,-85.0475,10.4258,A-S001
+T459,T,Cuban moist forests,古巴湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,21339.3,-78.0296,21.267,A-S001
+T460,T,Eastern Cordillera Real montane forests,东雷亚尔山脉山地森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,102062.4,-78.4824,-2.751,A-S001
+T461,T,Eastern Panamanian montane forests,巴拿马东部山地森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,3031.2,-77.8451,8.0259,A-S001
+T462,T,Fernando de Noronha-Atol das Rocas moist forests,费尔南多-迪诺罗尼亚-罗卡斯环礁湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,18.8,-32.4322,-3.8583,A-S001
+T463,T,Guianan freshwater swamp forests,圭亚那淡水沼泽林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,7690.3,-55.7401,5.7071,A-S001
+T464,T,Guianan Highlands moist forests,圭亚那高地湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,145961.2,-63.0809,4.2589,A-S001
+T465,T,Guianan lowland moist forests,圭亚那低地湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,476153.1,-56.431,4.2591,A-S001
+T466,T,Guianan piedmont moist forests,圭亚那山麓湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,229835.8,-64.0545,4.1026,A-S001
+T467,T,Gurupa várzea,古鲁帕瓦尔泽亚洪泛林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,9881.0,-53.5227,-1.9741,A-S001
+T468,T,Hispaniolan moist forests,伊斯帕尼奥拉湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,45813.5,-71.0862,18.9434,A-S001
+T469,T,Iquitos várzea,伊基托斯瓦尔泽亚洪泛林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,114506.4,-73.4163,-6.227,A-S001
+T470,T,Isthmian-Atlantic moist forests,地峡-大西洋湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,58358.9,-82.481,10.1951,A-S001
+T471,T,Isthmian-Pacific moist forests,地峡-太平洋湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,29176.0,-82.0251,8.4115,A-S001
+T472,T,Jamaican moist forests,牙买加湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,8269.6,-77.2843,18.189,A-S001
+T473,T,Japurá-Solimões-Negro moist forests,雅普拉-索利蒙伊斯-内格罗湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,268444.4,-65.4531,-0.9554,A-S001
+T474,T,Juruá-Purus moist forests,茹鲁阿-普鲁斯湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,241492.8,-66.5506,-5.3582,A-S001
+T475,T,Leeward Islands moist forests,背风群岛湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,986.5,-62.2139,16.5721,A-S001
+T476,T,Madeira-Tapajós moist forests,马代拉-塔帕若斯湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,716681.9,-60.3393,-8.8443,A-S001
+T477,T,Magdalena Valley montane forests,马格达莱纳河谷山地森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,104598.3,-74.5034,5.5383,A-S001
+T478,T,Magdalena-Urabá moist forests,马格达莱纳-乌拉瓦湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,76440.0,-74.8956,8.2575,A-S001
+T479,T,Marañón dry forests,马拉尼翁干燥林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,11322.3,-78.298,-6.3575,A-S001
+T480,T,Marajó várzea,马拉若瓦尔泽亚洪泛林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,88305.0,-50.3504,-0.3277,A-S001
+T481,T,Mato Grosso tropical dry forests,马托格罗索热带干燥林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,412313.9,-53.4683,-10.2065,A-S001
+T482,T,Monte Alegre várzea,蒙蒂阿莱格里瓦尔泽亚洪泛林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,66506.1,-60.6686,-4.3853,A-S001
+T483,T,Napo moist forests,纳波湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,250590.9,-75.8201,-1.9781,A-S001
+T484,T,Negro-Branco moist forests,内格罗-布朗库湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,200931.9,-67.5707,2.2486,A-S001
+T485,T,Northeast Brazil restingas,巴西东北部雷斯廷加海岸林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,10010.9,-42.4346,-2.8152,A-S001
+T486,T,Northwest Andean montane forests,安第斯西北部山地森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,80806.1,-77.605,2.2002,A-S001
+T487,T,Oaxacan montane forests,瓦哈卡山地森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,7576.9,-96.5588,18.3191,A-S001
+T488,T,Orinoco Delta swamp forests,奥里诺科三角洲沼泽林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,28028.2,-61.1746,8.8264,A-S001
+T489,T,Pantanos de Centla,森特拉沼泽,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,17152.9,-92.3192,18.0902,A-S001
+T490,T,Pantepui forests & shrublands,潘特普伊森林和灌丛,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,50675.2,-64.2943,4.7734,A-S001
+T491,T,Pernambuco coastal forests,伯南布哥沿海森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,17501.7,-35.6366,-8.8062,A-S001
+T492,T,Pernambuco interior forests,伯南布哥内陆森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,22597.1,-36.1691,-8.8978,A-S001
+T493,T,Peruvian Yungas,秘鲁永加斯山地林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,185961.9,-74.8822,-10.7058,A-S001
+T494,T,Petén-Veracruz moist forests,佩滕-韦拉克鲁斯湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,148595.4,-91.9817,17.2231,A-S001
+T495,T,Puerto Rican moist forests,波多黎各湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,7504.1,-66.4659,18.2553,A-S001
+T496,T,Purus várzea,普鲁斯瓦尔泽亚洪泛林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,176760.3,-67.3838,-4.1013,A-S001
+T497,T,Purus-Madeira moist forests,普鲁斯-马代拉湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,173261.4,-63.5224,-6.8516,A-S001
+T498,T,Rio Negro campinarana,内格罗河坎皮纳拉纳白沙林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,95986.1,-65.2543,0.8607,A-S001
+T499,T,Santa Marta montane forests,圣玛尔塔山地森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,4765.5,-73.6548,10.7954,A-S001
+T500,T,Serra do Mar coastal forests,马尔山脉沿海森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,104609.5,-46.7793,-24.5701,A-S001
+T501,T,Sierra de los Tuxtlas,洛斯图斯特拉斯山,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,3890.2,-94.9605,18.3302,A-S001
+T502,T,Sierra Madre de Chiapas moist forests,恰帕斯马德雷山脉湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,11217.9,-91.9582,14.9588,A-S001
+T503,T,Solimões-Japurá moist forests,索利蒙伊斯-雅普拉湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,166931.2,-71.2572,-2.1964,A-S001
+T504,T,Southern Andean Yungas,安第斯南部永加斯山地林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,75150.0,-64.6567,-23.2498,A-S001
+T505,T,Southwest Amazon moist forests,亚马孙西南部湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,746652.7,-70.2473,-9.5497,A-S001
+T506,T,Talamancan montane forests,塔拉曼卡山地森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,16274.4,-82.9666,9.2983,A-S001
+T507,T,Tapajós-Xingu moist forests,塔帕若斯-欣古湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,335099.3,-54.4286,-5.8945,A-S001
+T508,T,Tocantins/Pindare moist forests,托坎廷斯-平达雷湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,192765.9,-47.438,-3.01,A-S001
+T509,T,Trindade-Martin Vaz Islands tropical forests,特林达迪-马丁瓦斯群岛热带森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,9.3,-30.2627,-20.4982,A-S001
+T510,T,Trinidad and Tobago moist forest,特立尼达和多巴哥湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,4722.0,-61.2439,10.4603,A-S001
+T511,T,Uatumã-Trombetas moist forests,瓦图芒-特龙贝塔斯湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,470048.4,-56.9134,-0.3182,A-S001
+T512,T,Ucayali moist forests,乌卡亚利湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,114443.0,-75.9686,-7.5199,A-S001
+T513,T,Venezuelan Andes montane forests,委内瑞拉安第斯山地森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,29268.9,-70.8401,8.7795,A-S001
+T514,T,Veracruz moist forests,韦拉克鲁斯湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,68946.4,-98.2898,21.9755,A-S001
+T515,T,Veracruz montane forests,韦拉克鲁斯山地森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,4942.5,-98.4029,20.6116,A-S001
+T516,T,Western Ecuador moist forests,厄瓜多尔西部湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,33954.3,-79.5005,-0.3552,A-S001
+T517,T,Windward Islands moist forests,向风群岛湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,2013.6,-61.1968,14.3589,A-S001
+T518,T,Xingu-Tocantins-Araguaia moist forests,欣古-托坎廷斯-阿拉瓜亚湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,265072.0,-50.8627,-5.5688,A-S001
+T519,T,Yucatán moist forests,尤卡坦湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Neotropic,新热带界,,69482.0,-89.0262,19.176,A-S001
+T520,T,Apure-Villavicencio dry forests,阿普雷-比亚维森西奥干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Neotropic,新热带界,,68245.5,-70.9996,7.0076,A-S001
+T521,T,Bajío dry forests,巴希奥干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Neotropic,新热带界,,37383.6,-102.0614,20.4607,A-S001
+T522,T,Balsas dry forests,巴尔萨斯干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Neotropic,新热带界,,62246.6,-100.1528,18.4623,A-S001
+T523,T,Bolivian montane dry forests,玻利维亚山地干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Neotropic,新热带界,,72779.6,-65.4059,-18.8507,A-S001
+T524,T,Brazilian Atlantic dry forests,巴西大西洋干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Neotropic,新热带界,,114660.0,-43.2739,-12.4322,A-S001
+T525,T,Caatinga,卡廷加旱生灌丛,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Neotropic,新热带界,,731320.2,-39.8543,-8.6169,A-S001
+T526,T,Cauca Valley dry forests,考卡河谷干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Neotropic,新热带界,,7312.8,-76.0528,4.7629,A-S001
+T527,T,Central American dry forests,中美洲干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Neotropic,新热带界,,67773.1,-87.4752,13.2695,A-S001
+T528,T,Chiapas Depression dry forests,恰帕斯洼地干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Neotropic,新热带界,,13973.6,-92.7954,16.255,A-S001
+T529,T,Chiquitano dry forests,奇基塔诺干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Neotropic,新热带界,,229766.7,-60.5095,-16.0994,A-S001
+T530,T,Cuban dry forests,古巴干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Neotropic,新热带界,,65744.6,-78.861,21.6571,A-S001
+T531,T,Ecuadorian dry forests,厄瓜多尔干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Neotropic,新热带界,,21187.1,-80.2332,-1.36,A-S001
+T532,T,Hispaniolan dry forests,伊斯帕尼奥拉干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Neotropic,新热带界,,15445.9,-71.7763,18.8783,A-S001
+T533,T,Islas Revillagigedo dry forests,雷维亚希赫多群岛干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Neotropic,新热带界,,213.4,-111.4161,18.7772,A-S001
+T534,T,Jalisco dry forests,哈利斯科干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Neotropic,新热带界,,26050.2,-104.2271,19.5689,A-S001
+T535,T,Jamaican dry forests,牙买加干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Neotropic,新热带界,,2309.5,-77.4178,18.0429,A-S001
+T536,T,Lara-Falcón dry forests,拉腊-法尔孔干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Neotropic,新热带界,,16869.9,-69.1874,10.9097,A-S001
+T537,T,Lesser Antillean dry forests,小安的列斯干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Neotropic,新热带界,,636.6,-61.3496,14.5238,A-S001
+T538,T,Magdalena Valley dry forests,马格达莱纳河谷干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Neotropic,新热带界,,19548.7,-75.0664,3.8682,A-S001
+T539,T,Maracaibo dry forests,马拉开波干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Neotropic,新热带界,,30084.6,-71.42,10.0576,A-S001
+T540,T,Maranhão Babaçu forests,马拉尼昂巴巴苏棕榈森林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Neotropic,新热带界,,141635.1,-43.7302,-4.2931,A-S001
+T541,T,Panamanian dry forests,巴拿马干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Neotropic,新热带界,,5087.4,-80.2902,8.1611,A-S001
+T542,T,Patía valley dry forests,帕蒂亚河谷干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Neotropic,新热带界,,2260.6,-77.1909,1.8906,A-S001
+T543,T,Puerto Rican dry forests,波多黎各干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Neotropic,新热带界,,1271.3,-66.5324,18.0335,A-S001
+T544,T,Sierra de la Laguna dry forests,拉古纳山脉干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Neotropic,新热带界,,3975.0,-109.9015,23.5611,A-S001
+T545,T,Sinaloan dry forests,锡那罗亚干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Neotropic,新热带界,,77362.3,-106.5755,24.2541,A-S001
+T546,T,Sinú Valley dry forests,锡努河谷干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Neotropic,新热带界,,24879.3,-74.0584,10.0888,A-S001
+T547,T,Southern Pacific dry forests,太平洋南部沿岸干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Neotropic,新热带界,,42281.7,-97.4637,16.6302,A-S001
+T548,T,Trinidad and Tobago dry forest,特立尼达和多巴哥干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Neotropic,新热带界,,270.4,-61.4776,10.6245,A-S001
+T549,T,Tumbes-Piura dry forests,通贝斯-皮乌拉干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Neotropic,新热带界,,41100.2,-80.1862,-5.1721,A-S001
+T550,T,Veracruz dry forests,韦拉克鲁斯干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Neotropic,新热带界,,6615.7,-96.4207,19.0553,A-S001
+T551,T,Yucatán dry forests,尤卡坦干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Neotropic,新热带界,,49623.2,-89.2185,20.4485,A-S001
+T552,T,Bahamian pineyards,巴哈马松林,3,Tropical & Subtropical Coniferous Forests,热带和亚热带针叶林,Neotropic,新热带界,,6869.8,-76.2463,24.1901,A-S001
+T553,T,Central American pine-oak forests,中美洲松栎林,3,Tropical & Subtropical Coniferous Forests,热带和亚热带针叶林,Neotropic,新热带界,,110941.5,-88.9267,14.7241,A-S001
+T554,T,Cuban pine forests,古巴松林,3,Tropical & Subtropical Coniferous Forests,热带和亚热带针叶林,Neotropic,新热带界,,6404.7,-81.882,21.963,A-S001
+T555,T,Hispaniolan pine forests,伊斯帕尼奥拉松林,3,Tropical & Subtropical Coniferous Forests,热带和亚热带针叶林,Neotropic,新热带界,,11560.0,-71.3834,18.8475,A-S001
+T556,T,Sierra de la Laguna pine-oak forests,拉古纳山脉松栎林,3,Tropical & Subtropical Coniferous Forests,热带和亚热带针叶林,Neotropic,新热带界,,1061.1,-109.93,23.4463,A-S001
+T557,T,Sierra Madre de Oaxaca pine-oak forests,瓦哈卡马德雷山脉松栎林,3,Tropical & Subtropical Coniferous Forests,热带和亚热带针叶林,Neotropic,新热带界,,14298.3,-96.2745,17.2941,A-S001
+T558,T,Sierra Madre del Sur pine-oak forests,南马德雷山脉松栎林,3,Tropical & Subtropical Coniferous Forests,热带和亚热带针叶林,Neotropic,新热带界,,60973.5,-98.9186,17.377,A-S001
+T559,T,Trans-Mexican Volcanic Belt pine-oak forests,墨西哥横断火山带松栎林,3,Tropical & Subtropical Coniferous Forests,热带和亚热带针叶林,Neotropic,新热带界,,92025.5,-101.1487,19.8343,A-S001
+T560,T,Juan Fernández Islands temperate forests,胡安·费尔南德斯群岛温带森林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Neotropic,新热带界,,145.9,-79.551,-33.6762,A-S001
+T561,T,Magellanic subpolar forests,麦哲伦亚极地森林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Neotropic,新热带界,,164642.0,-72.1307,-51.4441,A-S001
+T562,T,San Félix-San Ambrosio Islands temperate forests,圣费利克斯岛-圣安布罗西奥岛温带森林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Neotropic,新热带界,,6.5,-79.9627,-26.3245,A-S001
+T563,T,Valdivian temperate forests,瓦尔迪维亚温带森林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Neotropic,新热带界,,248398.0,-72.2918,-40.6005,A-S001
+T564,T,Belizian pine savannas,伯利兹松树稀树草原,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Neotropic,新热带界,,2822.0,-88.565,17.2118,A-S001
+T565,T,Beni savanna,贝尼稀树草原,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Neotropic,新热带界,,125589.1,-65.4839,-13.6727,A-S001
+T566,T,Campos Rupestres montane savanna,坎普斯鲁佩斯特雷斯岩原山地稀树草原,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Neotropic,新热带界,,26313.0,-43.8245,-19.0329,A-S001
+T567,T,Cerrado,塞拉多稀树草原,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Neotropic,新热带界,,1910037.9,-49.7516,-14.9144,A-S001
+T568,T,Clipperton Island shrub and grasslands,克利珀顿岛灌丛和草原,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Neotropic,新热带界,,28.8,-109.2213,10.3011,A-S001
+T569,T,Dry Chaco,干查科,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Neotropic,新热带界,,786789.5,-62.6856,-24.9274,A-S001
+T570,T,Guianan savanna,圭亚那稀树草原,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Neotropic,新热带界,,104496.1,-59.0816,3.1094,A-S001
+T571,T,Humid Chaco,湿查科,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Neotropic,新热带界,,291590.2,-58.6675,-26.1844,A-S001
+T572,T,Llanos,亚诺斯草原,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Neotropic,新热带界,,375786.5,-68.1495,6.7105,A-S001
+T573,T,Miskito pine forests,米斯基托松林,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Neotropic,新热带界,,18853.8,-83.9125,14.406,A-S001
+T574,T,Uruguayan savanna,乌拉圭稀树草原,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Neotropic,新热带界,,352496.3,-54.9581,-31.5077,A-S001
+T575,T,Espinal,埃斯皮纳尔刺林,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Neotropic,新热带界,,298734.7,-62.8987,-34.112,A-S001
+T576,T,Humid Pampas,湿润潘帕斯草原,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Neotropic,新热带界,,398554.5,-60.7952,-35.4345,A-S001
+T577,T,Low Monte,低蒙特荒漠,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Neotropic,新热带界,,353639.7,-67.0393,-38.1126,A-S001
+T578,T,Patagonian steppe,巴塔哥尼亚草原,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Neotropic,新热带界,,576598.8,-69.2532,-45.1925,A-S001
+T579,T,Cuban wetlands,古巴湿地,9,Flooded Grasslands & Savannas,泛滥草原和稀树草原,Neotropic,新热带界,,5646.5,-80.5935,22.1349,A-S001
+T580,T,Enriquillo wetlands,恩里基约湿地,9,Flooded Grasslands & Savannas,泛滥草原和稀树草原,Neotropic,新热带界,,628.4,-71.5218,18.4838,A-S001
+T581,T,Everglades flooded grasslands,大沼泽地泛滥草原,9,Flooded Grasslands & Savannas,泛滥草原和稀树草原,Neotropic,新热带界,,19807.9,-80.7612,26.1809,A-S001
+T582,T,Guayaquil flooded grasslands,瓜亚基尔泛滥草原,9,Flooded Grasslands & Savannas,泛滥草原和稀树草原,Neotropic,新热带界,,2923.9,-79.6501,-2.081,A-S001
+T583,T,Orinoco wetlands,奥里诺科湿地,9,Flooded Grasslands & Savannas,泛滥草原和稀树草原,Neotropic,新热带界,,5988.4,-62.2907,9.4871,A-S001
+T584,T,Pantanal,潘塔纳尔湿地,9,Flooded Grasslands & Savannas,泛滥草原和稀树草原,Neotropic,新热带界,,170501.3,-57.2095,-18.0469,A-S001
+T585,T,Paraná flooded savanna,巴拉那泛滥稀树草原,9,Flooded Grasslands & Savannas,泛滥草原和稀树草原,Neotropic,新热带界,,37099.3,-59.5376,-31.0147,A-S001
+T586,T,Southern Cone Mesopotamian savanna,南锥体两河地区稀树草原,9,Flooded Grasslands & Savannas,泛滥草原和稀树草原,Neotropic,新热带界,,26866.6,-56.6315,-28.6211,A-S001
+T587,T,Central Andean dry puna,安第斯中部干普纳高原草地,10,Montane Grasslands & Shrublands,山地草原和灌丛,Neotropic,新热带界,,254929.1,-67.9013,-21.1684,A-S001
+T588,T,Central Andean puna,安第斯中部普纳高原草地,10,Montane Grasslands & Shrublands,山地草原和灌丛,Neotropic,新热带界,,211478.0,-68.1787,-20.5337,A-S001
+T589,T,Central Andean wet puna,安第斯中部湿普纳高原草地,10,Montane Grasslands & Shrublands,山地草原和灌丛,Neotropic,新热带界,,116873.7,-72.5337,-13.4759,A-S001
+T590,T,Cordillera Central páramo,中科迪勒拉帕拉莫高山草甸,10,Montane Grasslands & Shrublands,山地草原和灌丛,Neotropic,新热带界,,12119.7,-77.9256,-7.4981,A-S001
+T591,T,Cordillera de Merida páramo,梅里达山脉帕拉莫高山草甸,10,Montane Grasslands & Shrublands,山地草原和灌丛,Neotropic,新热带界,,2797.6,-70.9401,8.752,A-S001
+T592,T,High Monte,高蒙特荒漠,10,Montane Grasslands & Shrublands,山地草原和灌丛,Neotropic,新热带界,,116569.4,-67.5811,-28.9425,A-S001
+T593,T,Northern Andean páramo,安第斯北部帕拉莫高山草甸,10,Montane Grasslands & Shrublands,山地草原和灌丛,Neotropic,新热带界,,29810.5,-76.4439,1.6465,A-S001
+T594,T,Santa Marta páramo,圣玛尔塔帕拉莫高山草甸,10,Montane Grasslands & Shrublands,山地草原和灌丛,Neotropic,新热带界,,1238.7,-73.663,10.8186,A-S001
+T595,T,Southern Andean steppe,安第斯南部草原,10,Montane Grasslands & Shrublands,山地草原和灌丛,Neotropic,新热带界,,124778.6,-69.3458,-30.5516,A-S001
+T596,T,Chilean Matorral,智利马托拉尔灌丛,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Neotropic,新热带界,,148380.9,-70.9904,-31.1389,A-S001
+T597,T,Araya and Paria xeric scrub,阿拉亚和帕里亚旱生灌丛,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Neotropic,新热带界,,5260.2,-63.4821,10.6211,A-S001
+T598,T,Atacama desert,阿塔卡马沙漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Neotropic,新热带界,,104903.5,-69.6262,-22.2859,A-S001
+T599,T,Caribbean shrublands,加勒比灌丛,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Neotropic,新热带界,,3118.0,-62.7168,15.3457,A-S001
+T600,T,Cuban cactus scrub,古巴仙人掌灌丛,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Neotropic,新热带界,,3255.7,-77.2297,20.863,A-S001
+T601,T,Galápagos Islands xeric scrub,加拉帕戈斯群岛旱生灌丛,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Neotropic,新热带界,,7978.2,-90.8987,-0.5472,A-S001
+T602,T,Guajira-Barranquilla xeric scrub,瓜希拉-巴兰基亚旱生灌丛,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Neotropic,新热带界,,31477.4,-73.1099,11.0606,A-S001
+T603,T,La Costa xeric shrublands,拉科斯塔旱生灌丛,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Neotropic,新热带界,,68181.5,-66.1582,9.7243,A-S001
+T604,T,Malpelo Island xeric scrub,马尔佩洛岛旱生灌丛,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Neotropic,新热带界,,7.7,-81.5967,3.9763,A-S001
+T605,T,Motagua Valley thornscrub,莫塔瓜河谷刺灌丛,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Neotropic,新热带界,,2328.4,-89.708,14.9789,A-S001
+T606,T,Paraguaná xeric scrub,帕拉瓜纳旱生灌丛,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Neotropic,新热带界,,15909.2,-70.0877,10.8356,A-S001
+T607,T,San Lucan xeric scrub,圣卢卡斯旱生灌丛,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Neotropic,新热带界,,3867.2,-109.9453,23.5969,A-S001
+T608,T,Sechura desert,塞丘拉沙漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Neotropic,新热带界,,184213.3,-75.1226,-13.2159,A-S001
+T609,T,St. Peter and St. Paul Rocks,圣彼得和圣保罗岩礁,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Neotropic,新热带界,,6.0,-29.3096,0.9121,A-S001
+T610,T,Tehuacán Valley matorral,特瓦坎河谷马托拉尔灌丛,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Neotropic,新热带界,,9861.8,-97.6094,18.8202,A-S001
+T611,T,Amazon-Orinoco-Southern Caribbean mangroves,亚马孙-奥里诺科-南加勒比红树林,14,Mangroves,红树林,Neotropic,新热带界,,40894.4,-55.9634,4.5678,A-S001
+T612,T,Bahamian-Antillean mangroves,巴哈马-安的列斯红树林,14,Mangroves,红树林,Neotropic,新热带界,,21906.6,-77.7455,22.8108,A-S001
+T613,T,Mesoamerican Gulf-Caribbean mangroves,中美洲海湾-加勒比红树林,14,Mangroves,红树林,Neotropic,新热带界,,26658.3,-88.9748,18.1889,A-S001
+T614,T,Northern Mesoamerican Pacific mangroves,中美洲太平洋北部红树林,14,Mangroves,红树林,Neotropic,新热带界,,8174.2,-107.0791,23.3825,A-S001
+T615,T,South American Pacific mangroves,南美洲太平洋红树林,14,Mangroves,红树林,Neotropic,新热带界,,13460.9,-78.9335,1.997,A-S001
+T616,T,Southern Atlantic Brazilian mangroves,巴西大西洋南部红树林,14,Mangroves,红树林,Neotropic,新热带界,,10025.3,-40.4678,-16.515,A-S001
+T617,T,Southern Mesoamerican Pacific mangroves,中美洲太平洋南部红树林,14,Mangroves,红树林,Neotropic,新热带界,,7826.6,-88.2346,12.6191,A-S001
+T618,T,Carolines tropical moist forests,加罗林群岛热带湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Oceania,大洋洲界,,577.8,157.8865,6.6637,A-S001
+T619,T,Central Polynesian tropical moist forests,波利尼西亚中部热带湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Oceania,大洋洲界,,611.9,-157.8766,0.7463,A-S001
+T620,T,Cook Islands tropical moist forests,库克群岛热带湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Oceania,大洋洲界,,212.0,-158.6961,-20.72,A-S001
+T621,T,Eastern Micronesia tropical moist forests,密克罗尼西亚东部热带湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Oceania,大洋洲界,,530.2,172.0259,3.7224,A-S001
+T622,T,Fiji tropical moist forests,斐济热带湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Oceania,大洋洲界,,11571.8,178.7881,-17.4634,A-S001
+T623,T,Hawai'i tropical moist forests,夏威夷热带湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Oceania,大洋洲界,,6717.5,-156.4149,20.4299,A-S001
+T624,T,Kermadec Islands subtropical moist forests,克马德克群岛亚热带湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Oceania,大洋洲界,,33.7,-177.9709,-29.3567,A-S001
+T625,T,Marquesas tropical moist forests,马克萨斯群岛热带湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Oceania,大洋洲界,,1074.2,-139.5713,-9.3648,A-S001
+T626,T,Ogasawara subtropical moist forests,小笠原亚热带湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Oceania,大洋洲界,,96.2,142.0845,26.2744,A-S001
+T627,T,Palau tropical moist forests,帕劳热带湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Oceania,大洋洲界,,459.7,134.5192,7.4254,A-S001
+T628,T,Rapa Nui and Sala y Gómez subtropical forests,拉帕努伊岛和萨拉-戈麦斯岛亚热带森林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Oceania,大洋洲界,,178.0,-109.3571,-27.123,A-S001
+T629,T,Samoan tropical moist forests,萨摩亚热带湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Oceania,大洋洲界,,3082.5,-172.0483,-13.7744,A-S001
+T630,T,Society Islands tropical moist forests,社会群岛热带湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Oceania,大洋洲界,,1620.5,-149.9762,-17.4184,A-S001
+T631,T,Tongan tropical moist forests,汤加热带湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Oceania,大洋洲界,,937.8,-173.4246,-19.6301,A-S001
+T632,T,Tuamotu tropical moist forests,土阿莫土热带湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Oceania,大洋洲界,,943.1,-142.1512,-17.7314,A-S001
+T633,T,Tubuai tropical moist forests,土布艾热带湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Oceania,大洋洲界,,141.6,-148.5833,-24.4,A-S001
+T634,T,Western Polynesian tropical moist forests,波利尼西亚西部热带湿润林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Oceania,大洋洲界,,92.7,-175.2609,-5.2629,A-S001
+T635,T,Fiji tropical dry forests,斐济热带干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Oceania,大洋洲界,,6889.8,178.2017,-17.3236,A-S001
+T636,T,Hawai'i tropical dry forests,夏威夷热带干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Oceania,大洋洲界,,6614.4,-156.2824,20.1261,A-S001
+T637,T,Marianas tropical dry forests,马里亚纳群岛热带干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Oceania,大洋洲界,,1032.1,145.1538,14.5059,A-S001
+T638,T,Yap tropical dry forests,雅浦热带干燥林,2,Tropical & Subtropical Dry Broadleaf Forests,热带和亚热带干燥阔叶林,Oceania,大洋洲界,,101.5,138.1986,9.5454,A-S001
+T639,T,Hawai'i tropical high shrublands,夏威夷热带高地灌丛,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Oceania,大洋洲界,,1847.6,-155.6554,19.6136,A-S001
+T640,T,Hawai'i tropical low shrublands,夏威夷热带低地灌丛,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Oceania,大洋洲界,,1517.5,-157.0036,20.7371,A-S001
+T641,T,Northwest Hawai'i scrub,夏威夷西北灌丛,7,"Tropical & Subtropical Grasslands, Savannas & Shrublands",热带和亚热带草原、稀树草原和灌丛,Oceania,大洋洲界,,14.7,-172.5951,26.441,A-S001
+T642,T,Guizhou Plateau broadleaf and mixed forests,贵州高原阔叶林和混交林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Palearctic,古北界,,269131.9,107.9098,28.1212,A-S001
+T643,T,Yunnan Plateau subtropical evergreen forests,云南高原亚热带常绿林,1,Tropical & Subtropical Moist Broadleaf Forests,热带和亚热带湿润阔叶林,Palearctic,古北界,,239854.5,103.0464,25.4209,A-S001
+T644,T,Appenine deciduous montane forests,亚平宁落叶山地林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,16147.2,12.6387,42.8672,A-S001
+T645,T,Azores temperate mixed forests,亚速尔群岛温带混交林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,2616.9,-27.3184,38.3707,A-S001
+T646,T,Balkan mixed forests,巴尔干混交林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,224767.9,23.8249,42.9709,A-S001
+T647,T,Baltic mixed forests,波罗的海混交林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,114576.4,13.6989,54.4736,A-S001
+T648,T,Cantabrian mixed forests,坎塔布里亚混交林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,96265.7,-5.1751,42.9646,A-S001
+T649,T,Caspian Hyrcanian mixed forests,里海希尔卡尼亚混交林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,55131.8,51.3737,37.2963,A-S001
+T650,T,Caucasus mixed forests,高加索混交林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,170538.2,44.2727,41.8996,A-S001
+T651,T,Celtic broadleaf forests,凯尔特阔叶林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,210026.9,-4.1764,53.5778,A-S001
+T652,T,Central Anatolian steppe and woodlands,安纳托利亚中部草原和疏林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,101492.6,33.838,38.76,A-S001
+T653,T,Central China Loess Plateau mixed forests,中国中部黄土高原混交林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,359866.8,113.4209,38.1955,A-S001
+T654,T,Central European mixed forests,中欧混交林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,733978.2,23.6191,51.3163,A-S001
+T655,T,Central Korean deciduous forests,朝鲜半岛中部落叶林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,104601.7,127.4878,37.1488,A-S001
+T656,T,Changbai Mountains mixed forests,长白山混交林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,93437.5,127.5711,41.7805,A-S001
+T657,T,Changjiang Plain evergreen forests,长江平原常绿林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,437582.2,116.3719,30.6386,A-S001
+T658,T,Crimean Submediterranean forest complex,克里米亚亚地中海森林复合体,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,30214.6,38.2212,44.6013,A-S001
+T659,T,Daba Mountains evergreen forests,大巴山常绿林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,168169.6,108.6212,31.6849,A-S001
+T660,T,Dinaric Mountains mixed forests,迪纳拉山脉混交林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,58285.5,17.3766,44.0587,A-S001
+T661,T,East European forest steppe,东欧森林草原,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,730128.4,42.2287,52.7781,A-S001
+T662,T,Eastern Anatolian deciduous forests,安纳托利亚东部落叶林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,81627.5,38.9855,38.6985,A-S001
+T663,T,English Lowlands beech forests,英格兰低地山毛榉林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,45769.9,-0.8527,51.5054,A-S001
+T664,T,European Atlantic mixed forests,欧洲大西洋混交林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,386558.2,3.2933,49.5845,A-S001
+T665,T,Euxine-Colchic broadleaf forests,黑海-科尔基斯阔叶林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,74512.6,35.0397,41.1432,A-S001
+T666,T,Hokkaido deciduous forests,北海道落叶林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,38145.5,142.9805,44.1867,A-S001
+T667,T,Huang He Plain mixed forests,黄河平原混交林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,434240.2,115.9821,35.6863,A-S001
+T668,T,Madeira evergreen forests,马德拉常绿林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,814.2,-16.9422,32.7582,A-S001
+T669,T,Manchurian mixed forests,中国东北混交林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,505286.7,127.8342,46.0647,A-S001
+T670,T,Nihonkai evergreen forests,日本海侧常绿林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,21637.2,135.9597,36.3052,A-S001
+T671,T,Nihonkai montane deciduous forests,日本海侧山地落叶林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,82360.0,139.2598,38.4111,A-S001
+T672,T,North Atlantic moist mixed forests,北大西洋湿润混交林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,38697.5,-6.9148,55.972,A-S001
+T673,T,Northeast China Plain deciduous forests,东北平原落叶林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,232909.3,124.0791,43.6976,A-S001
+T674,T,Pannonian mixed forests,潘诺尼亚混交林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,307716.4,19.6077,46.7202,A-S001
+T675,T,Po Basin mixed forests,波河盆地混交林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,42460.9,10.7189,45.2038,A-S001
+T676,T,Pyrenees conifer and mixed forests,比利牛斯针叶林和混交林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,25930.1,0.6506,42.6905,A-S001
+T677,T,Qin Ling Mountains deciduous forests,秦岭落叶林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,123278.4,108.498,33.5361,A-S001
+T678,T,Rodope montane mixed forests,罗多彼山地混交林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,31685.3,24.2973,42.2235,A-S001
+T679,T,Sarmatic mixed forests,萨尔马提亚混交林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,850317.2,32.0759,57.0228,A-S001
+T680,T,Sichuan Basin evergreen broadleaf forests,四川盆地常绿阔叶林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,98008.8,105.1958,30.1875,A-S001
+T681,T,Southern Korea evergreen forests,朝鲜半岛南部常绿林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,14724.5,127.519,34.7478,A-S001
+T682,T,Taiheiyo evergreen forests,太平洋侧常绿林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,138266.1,134.6065,34.3569,A-S001
+T683,T,Taiheiyo montane deciduous forests,太平洋侧山地落叶林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,41912.9,138.3942,36.1607,A-S001
+T684,T,Tarim Basin deciduous forests and steppe,塔里木盆地落叶林和草原,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,54532.6,83.1851,40.1173,A-S001
+T685,T,Ussuri broadleaf and mixed forests,乌苏里阔叶林和混交林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,197953.6,135.1865,46.627,A-S001
+T686,T,Western European broadleaf forests,西欧阔叶林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,493836.3,8.1364,48.2918,A-S001
+T687,T,Western Siberian hemiboreal forests,西西伯利亚半北方森林,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,224488.3,77.0227,56.0313,A-S001
+T688,T,Zagros Mountains forest steppe,扎格罗斯山脉森林草原,4,Temperate Broadleaf & Mixed Forests,温带阔叶林和混交林,Palearctic,古北界,,397568.9,49.3514,33.0274,A-S001
+T689,T,Alps conifer and mixed forests,阿尔卑斯针叶林和混交林,5,Temperate Conifer Forests,温带针叶林,Palearctic,古北界,,149870.8,10.5701,46.3988,A-S001
+T690,T,Altai montane forest and forest steppe,阿尔泰山地森林和森林草原,5,Temperate Conifer Forests,温带针叶林,Palearctic,古北界,,142875.1,90.3023,48.2188,A-S001
+T691,T,Caledon conifer forests,喀里多尼亚针叶林,5,Temperate Conifer Forests,温带针叶林,Palearctic,古北界,,22112.4,-4.2054,57.1711,A-S001
+T692,T,Carpathian montane forests,喀尔巴阡山地森林,5,Temperate Conifer Forests,温带针叶林,Palearctic,古北界,,125334.9,23.285,47.9107,A-S001
+T693,T,Da Hinggan-Dzhagdy Mountains conifer forests,大兴安岭-贾格德山脉针叶林,5,Temperate Conifer Forests,温带针叶林,Palearctic,古北界,,249275.2,123.9422,51.8317,A-S001
+T694,T,East Afghan montane conifer forests,阿富汗东部山地针叶林,5,Temperate Conifer Forests,温带针叶林,Palearctic,古北界,,20071.1,68.6838,32.4814,A-S001
+T695,T,Elburz Range forest steppe,厄尔布尔士山脉森林草原,5,Temperate Conifer Forests,温带针叶林,Palearctic,古北界,,63287.3,52.5426,36.8673,A-S001
+T696,T,Helanshan montane conifer forests,贺兰山山地针叶林,5,Temperate Conifer Forests,温带针叶林,Palearctic,古北界,,24704.0,105.863,38.615,A-S001
+T697,T,Hengduan Mountains subalpine conifer forests,横断山脉亚高山针叶林,5,Temperate Conifer Forests,温带针叶林,Palearctic,古北界,,99290.9,100.262,29.1808,A-S001
+T698,T,Hokkaido montane conifer forests,北海道山地针叶林,5,Temperate Conifer Forests,温带针叶林,Palearctic,古北界,,45852.8,143.0585,43.5944,A-S001
+T699,T,Honshu alpine conifer forests,本州高山针叶林,5,Temperate Conifer Forests,温带针叶林,Palearctic,古北界,,11504.5,139.3283,38.1591,A-S001
+T700,T,Khangai Mountains conifer forests,杭爱山针叶林,5,Temperate Conifer Forests,温带针叶林,Palearctic,古北界,,2901.9,98.7591,48.4102,A-S001
+T701,T,Mediterranean conifer and mixed forests,地中海针叶林和混交林,5,Temperate Conifer Forests,温带针叶林,Palearctic,古北界,,23097.2,0.904,35.3954,A-S001
+T702,T,Northeast Himalayan subalpine conifer forests,喜马拉雅东北部亚高山针叶林,5,Temperate Conifer Forests,温带针叶林,Palearctic,古北界,,46220.2,94.6876,29.4659,A-S001
+T703,T,Northern Anatolian conifer and deciduous forests,安纳托利亚北部针叶林和落叶林,5,Temperate Conifer Forests,温带针叶林,Palearctic,古北界,,101409.7,35.397,40.4214,A-S001
+T704,T,Nujiang Langcang Gorge alpine conifer and mixed forests,怒江-澜沧江峡谷高山针叶林和混交林,5,Temperate Conifer Forests,温带针叶林,Palearctic,古北界,,82699.0,97.713,29.0432,A-S001
+T705,T,Qilian Mountains conifer forests,祁连山针叶林,5,Temperate Conifer Forests,温带针叶林,Palearctic,古北界,,16653.1,102.4182,35.514,A-S001
+T706,T,Qionglai-Minshan conifer forests,邛崃-岷山针叶林,5,Temperate Conifer Forests,温带针叶林,Palearctic,古北界,,80133.7,102.9913,30.5514,A-S001
+T707,T,Sayan montane conifer forests,萨彦山地针叶林,5,Temperate Conifer Forests,温带针叶林,Palearctic,古北界,,358832.8,94.7028,52.4321,A-S001
+T708,T,Scandinavian coastal conifer forests,斯堪的纳维亚沿海针叶林,5,Temperate Conifer Forests,温带针叶林,Palearctic,古北界,,19539.2,8.4446,63.0177,A-S001
+T709,T,Tian Shan montane conifer forests,天山山地针叶林,5,Temperate Conifer Forests,温带针叶林,Palearctic,古北界,,27567.8,80.3731,43.148,A-S001
+T710,T,East Siberian taiga,东西伯利亚泰加林,6,Boreal Forests/Taiga,北方森林/泰加林,Palearctic,古北界,,3922554.6,112.677,60.6239,A-S001
+T711,T,Iceland boreal birch forests and alpine tundra,冰岛北方桦树林和高山苔原,6,Boreal Forests/Taiga,北方森林/泰加林,Palearctic,古北界,,92077.4,-18.7255,65.033,A-S001
+T712,T,Kamchatka taiga,堪察加泰加林,6,Boreal Forests/Taiga,北方森林/泰加林,Palearctic,古北界,,15293.7,160.3629,56.0885,A-S001
+T713,T,Kamchatka-Kurile meadows and sparse forests,堪察加-千岛草甸和稀疏森林,6,Boreal Forests/Taiga,北方森林/泰加林,Palearctic,古北界,,147064.4,158.4443,55.3243,A-S001
+T714,T,Northeast Siberian taiga,西伯利亚东北部泰加林,6,Boreal Forests/Taiga,北方森林/泰加林,Palearctic,古北界,,1133261.9,147.2514,65.0392,A-S001
+T715,T,Okhotsk-Manchurian taiga,鄂霍次克-中国东北泰加林,6,Boreal Forests/Taiga,北方森林/泰加林,Palearctic,古北界,,403504.5,136.3977,51.8564,A-S001
+T716,T,Sakhalin Island taiga,萨哈林岛泰加林,6,Boreal Forests/Taiga,北方森林/泰加林,Palearctic,古北界,,68943.7,142.789,50.5448,A-S001
+T717,T,Scandinavian and Russian taiga,斯堪的纳维亚和俄罗斯泰加林,6,Boreal Forests/Taiga,北方森林/泰加林,Palearctic,古北界,,2170288.1,36.5671,62.4291,A-S001
+T718,T,Trans-Baikal conifer forests,外贝加尔针叶林,6,Boreal Forests/Taiga,北方森林/泰加林,Palearctic,古北界,,201185.6,109.8949,50.8633,A-S001
+T719,T,Urals montane forest and taiga,乌拉尔山地森林和泰加林,6,Boreal Forests/Taiga,北方森林/泰加林,Palearctic,古北界,,175548.4,58.4251,58.9894,A-S001
+T720,T,West Siberian taiga,西西伯利亚泰加林,6,Boreal Forests/Taiga,北方森林/泰加林,Palearctic,古北界,,1680244.7,75.0983,60.9631,A-S001
+T721,T,Alai-Western Tian Shan steppe,阿赖-西天山草原,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Palearctic,古北界,,127683.1,68.0148,40.9642,A-S001
+T722,T,Al-Hajar foothill xeric woodlands and shrublands,哈杰尔山山麓旱生疏林和灌丛,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Palearctic,古北界,,46376.8,57.4554,23.4712,A-S001
+T723,T,Al-Hajar montane woodlands and shrublands,哈杰尔山山地疏林和灌丛,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Palearctic,古北界,,2140.2,57.9059,23.1489,A-S001
+T724,T,Altai steppe and semi-desert,阿尔泰草原和半荒漠,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Palearctic,古北界,,83191.9,82.5833,48.443,A-S001
+T725,T,Central Anatolian steppe,安纳托利亚中部草原,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Palearctic,古北界,,24934.2,33.0424,38.7299,A-S001
+T726,T,Daurian forest steppe,达乌尔森林草原,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Palearctic,古北界,,209634.3,112.5529,49.866,A-S001
+T727,T,Eastern Anatolian montane steppe,安纳托利亚东部山地草原,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Palearctic,古北界,,168381.7,44.274,38.8136,A-S001
+T728,T,Emin Valley steppe,额敏河谷草原,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Palearctic,古北界,,65134.5,83.4468,46.2042,A-S001
+T729,T,Faroe Islands boreal grasslands,法罗群岛北方草原,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Palearctic,古北界,,1456.8,-6.8906,62.0633,A-S001
+T730,T,Gissaro-Alai open woodlands,吉萨尔-阿赖开阔疏林,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Palearctic,古北界,,168202.0,70.2462,40.0102,A-S001
+T731,T,Kazakh forest steppe,哈萨克森林草原,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Palearctic,古北界,,422308.2,71.8181,54.0265,A-S001
+T732,T,Kazakh steppe,哈萨克草原,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Palearctic,古北界,,807556.8,70.0248,51.7035,A-S001
+T733,T,Kazakh upland steppe,哈萨克高地草原,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Palearctic,古北界,,72199.5,73.1149,50.2771,A-S001
+T734,T,Mongolian-Manchurian grassland,蒙古-中国东北草原,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Palearctic,古北界,,889460.1,115.8761,45.6714,A-S001
+T735,T,Pontic steppe,黑海沿岸草原,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Palearctic,古北界,,997072.7,42.4872,48.3343,A-S001
+T736,T,Sayan Intermontane steppe,萨彦山间草原,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Palearctic,古北界,,34057.5,94.4126,51.3295,A-S001
+T737,T,Selenge-Orkhon forest steppe,色楞格-鄂尔浑森林草原,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Palearctic,古北界,,228368.9,101.261,48.9804,A-S001
+T738,T,South Siberian forest steppe,南西伯利亚森林草原,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Palearctic,古北界,,162600.1,92.718,54.9788,A-S001
+T739,T,Syrian xeric grasslands and shrublands,叙利亚旱生草原和灌丛,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Palearctic,古北界,,137936.6,39.6806,34.9895,A-S001
+T740,T,Tian Shan foothill arid steppe,天山山麓干旱草原,8,"Temperate Grasslands, Savannas & Shrublands",温带草原、稀树草原和灌丛,Palearctic,古北界,,129231.2,77.2131,43.2473,A-S001
+T741,T,Amur meadow steppe,阿穆尔草甸草原,9,Flooded Grasslands & Savannas,泛滥草原和稀树草原,Palearctic,古北界,,123622.1,131.2594,48.7064,A-S001
+T742,T,Bohai Sea saline meadow,渤海盐化草甸,9,Flooded Grasslands & Savannas,泛滥草原和稀树草原,Palearctic,古北界,,11564.9,118.6156,38.0681,A-S001
+T743,T,Nenjiang River grassland,嫩江草原,9,Flooded Grasslands & Savannas,泛滥草原和稀树草原,Palearctic,古北界,,23259.8,123.9585,46.4949,A-S001
+T744,T,Nile Delta flooded savanna,尼罗河三角洲泛滥稀树草原,9,Flooded Grasslands & Savannas,泛滥草原和稀树草原,Palearctic,古北界,,50755.0,31.6494,28.5377,A-S001
+T745,T,Saharan halophytics,撒哈拉盐生植被,9,Flooded Grasslands & Savannas,泛滥草原和稀树草原,Palearctic,古北界,,53847.5,12.4652,30.9254,A-S001
+T746,T,Suiphun-Khanka meadows and forest meadows,绥芬河-兴凯湖草甸和林间草甸,9,Flooded Grasslands & Savannas,泛滥草原和稀树草原,Palearctic,古北界,,33836.4,132.5934,45.1587,A-S001
+T747,T,Tigris-Euphrates alluvial salt marsh,底格里斯-幼发拉底冲积盐沼,9,Flooded Grasslands & Savannas,泛滥草原和稀树草原,Palearctic,古北界,,35572.8,47.1032,31.6335,A-S001
+T748,T,Yellow Sea saline meadow,黄海盐化草甸,9,Flooded Grasslands & Savannas,泛滥草原和稀树草原,Palearctic,古北界,,5319.7,120.2901,33.7783,A-S001
+T749,T,Altai alpine meadow and tundra,阿尔泰高山草甸和苔原,10,Montane Grasslands & Shrublands,山地草原和灌丛,Palearctic,古北界,,90434.4,88.0546,48.6444,A-S001
+T750,T,Central Tibetan Plateau alpine steppe,青藏高原中部高山草原,10,Montane Grasslands & Shrublands,山地草原和灌丛,Palearctic,古北界,,629191.0,88.0307,33.2863,A-S001
+T751,T,Eastern Himalayan alpine shrub and meadows,喜马拉雅东部高山灌丛和草甸,10,Montane Grasslands & Shrublands,山地草原和灌丛,Palearctic,古北界,,121013.8,90.6471,28.6293,A-S001
+T752,T,Ghorat-Hazarajat alpine meadow,古拉特-哈扎拉贾特高山草甸,10,Montane Grasslands & Shrublands,山地草原和灌丛,Palearctic,古北界,,66482.0,66.311,34.2776,A-S001
+T753,T,Hindu Kush alpine meadow,兴都库什高山草甸,10,Montane Grasslands & Shrublands,山地草原和灌丛,Palearctic,古北界,,28268.5,70.5083,36.2826,A-S001
+T754,T,Karakoram-West Tibetan Plateau alpine steppe,喀喇昆仑-青藏高原西部高山草原,10,Montane Grasslands & Shrublands,山地草原和灌丛,Palearctic,古北界,,143264.6,76.3947,34.7847,A-S001
+T755,T,Khangai Mountains alpine meadow,杭爱山高山草甸,10,Montane Grasslands & Shrublands,山地草原和灌丛,Palearctic,古北界,,37167.8,99.2955,47.4851,A-S001
+T756,T,Kopet Dag woodlands and forest steppe,科佩特山脉疏林和森林草原,10,Montane Grasslands & Shrublands,山地草原和灌丛,Palearctic,古北界,,58318.6,57.9494,37.7942,A-S001
+T757,T,Kuh Rud and Eastern Iran montane woodlands,库赫鲁德和伊朗东部山地疏林,10,Montane Grasslands & Shrublands,山地草原和灌丛,Palearctic,古北界,,126223.8,58.108,30.9815,A-S001
+T758,T,Mediterranean High Atlas juniper steppe,地中海高阿特拉斯刺柏草原,10,Montane Grasslands & Shrublands,山地草原和灌丛,Palearctic,古北界,,6327.6,-6.2564,31.7489,A-S001
+T759,T,North Tibetan Plateau-Kunlun Mountains alpine desert,青藏高原北部-昆仑山高山荒漠,10,Montane Grasslands & Shrublands,山地草原和灌丛,Palearctic,古北界,,374494.5,85.2461,36.0917,A-S001
+T760,T,Northwestern Himalayan alpine shrub and meadows,喜马拉雅西北部高山灌丛和草甸,10,Montane Grasslands & Shrublands,山地草原和灌丛,Palearctic,古北界,,49389.8,75.2392,34.0017,A-S001
+T761,T,Ordos Plateau steppe,鄂尔多斯高原草原,10,Montane Grasslands & Shrublands,山地草原和灌丛,Palearctic,古北界,,215604.1,108.131,38.0837,A-S001
+T762,T,Pamir alpine desert and tundra,帕米尔高山荒漠和苔原,10,Montane Grasslands & Shrublands,山地草原和灌丛,Palearctic,古北界,,118039.6,73.3481,38.3666,A-S001
+T763,T,Qilian Mountains subalpine meadows,祁连山亚高山草甸,10,Montane Grasslands & Shrublands,山地草原和灌丛,Palearctic,古北界,,73285.5,97.9788,38.6489,A-S001
+T764,T,Sayan alpine meadows and tundra,萨彦高山草甸和苔原,10,Montane Grasslands & Shrublands,山地草原和灌丛,Palearctic,古北界,,81212.7,96.3525,51.9664,A-S001
+T765,T,Southeast Tibet shrublands and meadows,藏东南灌丛和草甸,10,Montane Grasslands & Shrublands,山地草原和灌丛,Palearctic,古北界,,460542.2,99.1314,32.5713,A-S001
+T766,T,Sulaiman Range alpine meadows,苏莱曼山脉高山草甸,10,Montane Grasslands & Shrublands,山地草原和灌丛,Palearctic,古北界,,23849.6,68.0863,31.3011,A-S001
+T767,T,Tian Shan montane steppe and meadows,天山山地草原和草甸,10,Montane Grasslands & Shrublands,山地草原和灌丛,Palearctic,古北界,,280611.2,81.6911,42.7191,A-S001
+T768,T,Tibetan Plateau alpine shrublands and meadows,青藏高原高山灌丛和草甸,10,Montane Grasslands & Shrublands,山地草原和灌丛,Palearctic,古北界,,271999.0,94.7246,33.2329,A-S001
+T769,T,Western Himalayan alpine shrub and meadows,喜马拉雅西部高山灌丛和草甸,10,Montane Grasslands & Shrublands,山地草原和灌丛,Palearctic,古北界,,70090.4,81.0163,30.4773,A-S001
+T770,T,Yarlung Zanbo arid steppe,雅鲁藏布干旱草原,10,Montane Grasslands & Shrublands,山地草原和灌丛,Palearctic,古北界,,59380.7,88.9226,29.1525,A-S001
+T771,T,Cherskii-Kolyma mountain tundra,切尔斯基-科雷马山地苔原,11,Tundra,苔原,Palearctic,古北界,,560461.4,144.4056,65.7831,A-S001
+T772,T,Chukchi Peninsula tundra,楚科奇半岛苔原,11,Tundra,苔原,Palearctic,古北界,,300484.6,177.2085,67.5609,A-S001
+T773,T,Kamchatka tundra,堪察加苔原,11,Tundra,苔原,Palearctic,古北界,,119889.3,159.9426,56.5336,A-S001
+T774,T,Kola Peninsula tundra,科拉半岛苔原,11,Tundra,苔原,Palearctic,古北界,,59185.4,35.8726,68.4419,A-S001
+T775,T,Northeast Siberian coastal tundra,西伯利亚东北部沿海苔原,11,Tundra,苔原,Palearctic,古北界,,224277.8,146.9384,70.6844,A-S001
+T776,T,Northwest Russian-Novaya Zemlya tundra,俄罗斯西北部-新地岛苔原,11,Tundra,苔原,Palearctic,古北界,,286282.1,57.1228,68.1789,A-S001
+T777,T,Novosibirsk Islands Arctic desert,新西伯利亚群岛北极沙漠,11,Tundra,苔原,Palearctic,古北界,,37247.3,142.0578,75.066,A-S001
+T778,T,Russian Arctic desert,俄罗斯北极沙漠,11,Tundra,苔原,Palearctic,古北界,,162810.3,51.8083,79.6379,A-S001
+T779,T,Russian Bering tundra,俄罗斯白令苔原,11,Tundra,苔原,Palearctic,古北界,,477269.5,169.9467,63.3634,A-S001
+T780,T,Scandinavian Montane Birch forest and grasslands,斯堪的纳维亚山地桦森林和草原,11,Tundra,苔原,Palearctic,古北界,,244864.8,13.9687,65.2723,A-S001
+T781,T,Taimyr-Central Siberian tundra,泰梅尔-中西伯利亚苔原,11,Tundra,苔原,Palearctic,古北界,,962154.4,101.2228,71.8893,A-S001
+T782,T,Trans-Baikal Bald Mountain tundra,外贝加尔秃山苔原,11,Tundra,苔原,Palearctic,古北界,,218608.0,122.2788,56.1782,A-S001
+T783,T,Wrangel Island Arctic desert,弗兰格尔岛北极沙漠,11,Tundra,苔原,Palearctic,古北界,,7599.9,-179.4816,71.2136,A-S001
+T784,T,Yamal-Gydan tundra,亚马尔-格达苔原,11,Tundra,苔原,Palearctic,古北界,,415131.0,76.2607,68.9772,A-S001
+T785,T,Aegean and Western Turkey sclerophyllous and mixed forests,爱琴海和土耳其西部硬叶林和混交林,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Palearctic,古北界,,133557.9,24.8078,38.7482,A-S001
+T786,T,Anatolian conifer and deciduous mixed forests,安纳托利亚针叶落叶混交林,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Palearctic,古北界,,86392.7,29.2433,39.0311,A-S001
+T787,T,Canary Islands dry woodlands and forests,加那利群岛干燥疏林和森林,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Palearctic,古北界,,4966.9,-16.5913,28.1986,A-S001
+T788,T,Corsican montane broadleaf and mixed forests,科西嘉山地阔叶林和混交林,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Palearctic,古北界,,3633.6,9.0266,42.0846,A-S001
+T789,T,Crete Mediterranean forests,克里特地中海森林,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Palearctic,古北界,,8192.5,24.8422,35.22,A-S001
+T790,T,Cyprus Mediterranean forests,塞浦路斯地中海森林,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Palearctic,古北界,,9272.6,33.2341,35.0464,A-S001
+T791,T,Eastern Mediterranean conifer-broadleaf forests,地中海东部针阔叶林,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Palearctic,古北界,,142566.7,37.4086,35.7146,A-S001
+T792,T,Iberian conifer forests,伊比利亚针叶林,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Palearctic,古北界,,34460.9,-2.4636,39.9519,A-S001
+T793,T,Iberian sclerophyllous and semi-deciduous forests,伊比利亚硬叶林和半落叶林,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Palearctic,古北界,,297955.6,-3.6306,39.7368,A-S001
+T794,T,Illyrian deciduous forests,伊利里亚落叶林,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Palearctic,古北界,,40638.9,18.1465,42.2445,A-S001
+T795,T,Italian sclerophyllous and semi-deciduous forests,意大利硬叶林和半落叶林,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Palearctic,古北界,,102224.6,12.3896,42.7914,A-S001
+T796,T,Mediterranean Acacia-Argania dry woodlands and succulent thickets,地中海金合欢-阿甘树干燥疏林和多肉植物密灌丛,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Palearctic,古北界,,99975.0,-9.2322,30.3248,A-S001
+T797,T,Mediterranean dry woodlands and steppe,地中海干燥疏林和草原,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Palearctic,古北界,,292082.2,4.1185,33.6677,A-S001
+T798,T,Mediterranean woodlands and forests,地中海疏林和森林,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Palearctic,古北界,,358237.1,1.4278,34.6351,A-S001
+T799,T,Northeast Spain and Southern France Mediterranean forests,西班牙东北部和法国南部地中海森林,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Palearctic,古北界,,90850.9,3.3854,42.6233,A-S001
+T800,T,Northwest Iberian montane forests,伊比利亚西北部山地森林,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Palearctic,古北界,,57405.9,-5.6029,41.624,A-S001
+T801,T,Pindus Mountains mixed forests,品都斯山脉混交林,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Palearctic,古北界,,39583.8,21.1309,40.2942,A-S001
+T802,T,South Apennine mixed montane forests,亚平宁南部山地混交林,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Palearctic,古北界,,13094.8,15.6332,39.3138,A-S001
+T803,T,Southeast Iberian shrubs and woodlands,伊比利亚东南部灌丛和疏林,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Palearctic,古北界,,2867.9,-1.9352,37.161,A-S001
+T804,T,Southern Anatolian montane conifer and deciduous forests,安纳托利亚南部山地针叶林和落叶林,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Palearctic,古北界,,76475.4,33.3132,36.8739,A-S001
+T805,T,Southwest Iberian Mediterranean sclerophyllous and mixed forests,伊比利亚西南部地中海硬叶林和混交林,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Palearctic,古北界,,71123.3,-7.2986,38.1368,A-S001
+T806,T,Tyrrhenian-Adriatic sclerophyllous and mixed forests,第勒尼安-亚得里亚硬叶林和混交林,12,"Mediterranean Forests, Woodlands & Scrub",地中海森林、疏林和灌丛,Palearctic,古北界,,85084.0,13.1779,39.7079,A-S001
+T807,T,Afghan Mountains semi-desert,阿富汗山地半荒漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,13682.5,67.5336,35.2793,A-S001
+T808,T,Alashan Plateau semi-desert,阿拉善高原半荒漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,674352.3,101.5818,41.3941,A-S001
+T809,T,Arabian desert,阿拉伯沙漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,815596.2,44.1242,24.2273,A-S001
+T810,T,Arabian sand desert,阿拉伯沙质沙漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,713576.1,49.2815,21.7952,A-S001
+T811,T,Arabian-Persian Gulf coastal plain desert,阿拉伯-波斯湾沿海平原沙漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,121499.6,50.6892,25.2722,A-S001
+T812,T,Azerbaijan shrub desert and steppe,阿塞拜疆灌丛荒漠和草原,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,64089.4,47.6642,40.3438,A-S001
+T813,T,Badghyz and Karabil semi-desert,巴德吉兹和卡拉比尔半荒漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,133646.5,64.5662,36.6157,A-S001
+T814,T,Baluchistan xeric woodlands,俾路支旱生疏林,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,288423.8,68.1742,29.9743,A-S001
+T815,T,Caspian lowland desert,里海低地沙漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,267975.5,50.037,46.2094,A-S001
+T816,T,Central Afghan Mountains xeric woodlands,阿富汗中部山地旱生疏林,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,139333.2,65.7505,33.2117,A-S001
+T817,T,Central Asian northern desert,中亚北部沙漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,663852.6,65.6027,44.9718,A-S001
+T818,T,Central Asian riparian woodlands,中亚河岸疏林,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,88799.9,64.3665,43.5653,A-S001
+T819,T,Central Asian southern desert,中亚南部沙漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,567375.8,60.8211,40.5478,A-S001
+T820,T,Central Persian desert basins,波斯中部荒漠盆地,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,580654.8,56.037,33.4128,A-S001
+T821,T,East Arabian fog shrublands and sand desert,阿拉伯东部雾灌丛和沙质沙漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,17606.6,58.3629,21.1131,A-S001
+T822,T,East Sahara Desert,东撒哈拉沙漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,1537726.4,21.618,24.8307,A-S001
+T823,T,East Saharan montane xeric woodlands,撒哈拉东部山地旱生疏林,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,27776.2,22.9458,16.4819,A-S001
+T824,T,Eastern Gobi desert steppe,东戈壁荒漠草原,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,282368.0,108.9536,43.8365,A-S001
+T825,T,Gobi Lakes Valley desert steppe,戈壁湖谷荒漠草原,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,139713.7,100.3285,45.4045,A-S001
+T826,T,Great Lakes Basin desert steppe,大湖盆地荒漠草原,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,157705.5,93.6666,48.7129,A-S001
+T827,T,Junggar Basin semi-desert,准噶尔盆地半荒漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,304937.8,88.8215,45.5976,A-S001
+T828,T,Kazakh semi-desert,哈萨克半荒漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,680441.5,65.8416,48.1643,A-S001
+T829,T,Kopet Dag semi-desert,科佩特山脉半荒漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,26285.6,55.45,38.3134,A-S001
+T830,T,Mesopotamian shrub desert,美索不达米亚灌丛荒漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,204456.6,41.0091,33.9282,A-S001
+T831,T,North Arabian desert,阿拉伯北部沙漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,467582.6,41.3042,30.5304,A-S001
+T832,T,North Arabian highland shrublands,阿拉伯北部高地灌丛,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,8080.0,41.4765,27.0736,A-S001
+T833,T,North Saharan Xeric Steppe and Woodland,北撒哈拉旱生草原和疏林,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,1598669.5,9.6592,29.5807,A-S001
+T834,T,Paropamisus xeric woodlands,帕罗帕米苏斯旱生疏林,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,92608.7,67.2223,35.9788,A-S001
+T835,T,Qaidam Basin semi-desert,柴达木盆地半荒漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,192146.0,93.7182,37.6944,A-S001
+T836,T,Red Sea coastal desert,红海沿海沙漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,58827.3,34.8541,24.5856,A-S001
+T837,T,Red Sea-Arabian Desert shrublands,红海-阿拉伯沙漠灌丛,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,313942.9,40.0353,23.0966,A-S001
+T838,T,Registan-North Pakistan sandy desert,雷吉斯坦-巴基斯坦北部沙质沙漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,276999.0,63.1515,30.2824,A-S001
+T839,T,Saharan Atlantic coastal desert,撒哈拉大西洋沿海沙漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,39817.9,-15.7229,22.1215,A-S001
+T840,T,South Arabian plains and plateau desert,阿拉伯南部平原和高原荒漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,371277.3,52.9937,18.3127,A-S001
+T841,T,South Iran Nubo-Sindian desert and semi-desert,伊朗南部努比亚-信德荒漠和半荒漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,350889.1,57.4189,27.6663,A-S001
+T842,T,South Sahara desert,撒哈拉南部沙漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,2915178.5,8.2248,21.2717,A-S001
+T843,T,Taklimakan desert,塔克拉玛干沙漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,742656.9,85.26,39.9582,A-S001
+T844,T,Tibesti-Jebel Uweinat montane xeric woodlands,提贝斯提-欧韦纳特山山地旱生疏林,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,82012.5,17.9854,21.1004,A-S001
+T845,T,West Sahara desert,撒哈拉西部沙漠,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,743597.6,1.4859,28.4275,A-S001
+T846,T,West Saharan montane xeric woodlands,撒哈拉西部山地旱生疏林,13,Deserts & Xeric Shrublands,沙漠和旱生灌丛,Palearctic,古北界,,257460.4,5.9169,23.349,A-S001
+M001,M,North Greenland,格陵兰北部,,Marine polar,极地海域,Arctic,北极,Arctic,,,,A-S002
+M002,M,North and East Iceland,冰岛北部和东部,,Marine polar,极地海域,Arctic,北极,Arctic,,,,A-S002
+M003,M,East Greenland Shelf,东格陵兰陆架,,Marine polar,极地海域,Arctic,北极,Arctic,,,,A-S002
+M004,M,West Greenland Shelf,西格陵兰陆架,,Marine polar,极地海域,Arctic,北极,Arctic,,,,A-S002
+M005,M,Northern Grand Banks - Southern Labrador,大浅滩北部-拉布拉多南部,,Marine polar,极地海域,Arctic,北极,Arctic,,,,A-S002
+M006,M,Northern Labrador,拉布拉多北部,,Marine polar,极地海域,Arctic,北极,Arctic,,,,A-S002
+M007,M,Baffin Bay - Davis Strait,巴芬湾-戴维斯海峡,,Marine polar,极地海域,Arctic,北极,Arctic,,,,A-S002
+M008,M,Hudson Complex,哈得孙湾海域,,Marine polar,极地海域,Arctic,北极,Arctic,,,,A-S002
+M009,M,Lancaster Sound,兰开斯特海峡,,Marine polar,极地海域,Arctic,北极,Arctic,,,,A-S002
+M010,M,High Arctic Archipelago,高北极群岛,,Marine polar,极地海域,Arctic,北极,Arctic,,,,A-S002
+M011,M,Beaufort-Amundsen-Viscount Melville-Queen Maud,波弗特-阿蒙森-梅尔维尔子爵-毛德皇后海域,,Marine polar,极地海域,Arctic,北极,Arctic,,,,A-S002
+M012,M,Beaufort Sea - continental coast and shelf,波弗特海大陆沿岸和陆架,,Marine polar,极地海域,Arctic,北极,Arctic,,,,A-S002
+M013,M,Chukchi Sea,楚科奇海,,Marine polar,极地海域,Arctic,北极,Arctic,,,,A-S002
+M014,M,Eastern Bering Sea,白令海东部,,Marine polar,极地海域,Arctic,北极,Arctic,,,,A-S002
+M015,M,East Siberian Sea,东西伯利亚海,,Marine polar,极地海域,Arctic,北极,Arctic,,,,A-S002
+M016,M,Laptev Sea,拉普捷夫海,,Marine polar,极地海域,Arctic,北极,Arctic,,,,A-S002
+M017,M,Kara Sea,喀拉海,,Marine polar,极地海域,Arctic,北极,Arctic,,,,A-S002
+M018,M,North and East Barents Sea,巴伦支海北部和东部,,Marine polar,极地海域,Arctic,北极,Arctic,,,,A-S002
+M019,M,White Sea,白海,,Marine polar,极地海域,Arctic,北极,Arctic,,,,A-S002
+M020,M,South and West Iceland,冰岛南部和西部,,Marine temperate,温带海域,Temperate Northern Atlantic,温带北大西洋,Northern European Seas,,,,A-S002
+M021,M,Faroe Plateau,法罗海台,,Marine temperate,温带海域,Temperate Northern Atlantic,温带北大西洋,Northern European Seas,,,,A-S002
+M022,M,Southern Norway,挪威南部,,Marine temperate,温带海域,Temperate Northern Atlantic,温带北大西洋,Northern European Seas,,,,A-S002
+M023,M,Northern Norway and Finnmark,挪威北部和芬马克,,Marine temperate,温带海域,Temperate Northern Atlantic,温带北大西洋,Northern European Seas,,,,A-S002
+M024,M,Baltic Sea,波罗的海,,Marine temperate,温带海域,Temperate Northern Atlantic,温带北大西洋,Northern European Seas,,,,A-S002
+M025,M,North Sea,北海,,Marine temperate,温带海域,Temperate Northern Atlantic,温带北大西洋,Northern European Seas,,,,A-S002
+M026,M,Celtic Seas,凯尔特海,,Marine temperate,温带海域,Temperate Northern Atlantic,温带北大西洋,Northern European Seas,,,,A-S002
+M027,M,South European Atlantic Shelf,南欧大西洋陆架,,Marine temperate,温带海域,Temperate Northern Atlantic,温带北大西洋,Lusitanian,,,,A-S002
+M028,M,Saharan Upwelling,撒哈拉上升流区,,Marine temperate,温带海域,Temperate Northern Atlantic,温带北大西洋,Lusitanian,,,,A-S002
+M029,M,Azores Canaries Madeira,亚速尔-加那利-马德拉,,Marine temperate,温带海域,Temperate Northern Atlantic,温带北大西洋,Lusitanian,,,,A-S002
+M030,M,Adriatic Sea,亚得里亚海,,Marine temperate,温带海域,Temperate Northern Atlantic,温带北大西洋,Mediterranean Sea,,,,A-S002
+M031,M,Aegean Sea,爱琴海,,Marine temperate,温带海域,Temperate Northern Atlantic,温带北大西洋,Mediterranean Sea,,,,A-S002
+M032,M,Levantine Sea,黎凡特海,,Marine temperate,温带海域,Temperate Northern Atlantic,温带北大西洋,Mediterranean Sea,,,,A-S002
+M033,M,Tunisian Plateau/Gulf of Sidra,突尼斯海台-锡德拉湾,,Marine temperate,温带海域,Temperate Northern Atlantic,温带北大西洋,Mediterranean Sea,,,,A-S002
+M034,M,Ionian Sea,伊奥尼亚海,,Marine temperate,温带海域,Temperate Northern Atlantic,温带北大西洋,Mediterranean Sea,,,,A-S002
+M035,M,Western Mediterranean,地中海西部,,Marine temperate,温带海域,Temperate Northern Atlantic,温带北大西洋,Mediterranean Sea,,,,A-S002
+M036,M,Alboran Sea,阿尔沃兰海,,Marine temperate,温带海域,Temperate Northern Atlantic,温带北大西洋,Mediterranean Sea,,,,A-S002
+M037,M,Gulf of St. Lawrence - Eastern Scotian Shelf,圣劳伦斯湾-斯科舍陆架东部,,Marine temperate,温带海域,Temperate Northern Atlantic,温带北大西洋,Cold Temperate Northwest Atlantic,,,,A-S002
+M038,M,Southern Grand Banks - South Newfoundland,大浅滩南部-纽芬兰南部,,Marine temperate,温带海域,Temperate Northern Atlantic,温带北大西洋,Cold Temperate Northwest Atlantic,,,,A-S002
+M039,M,Scotian Shelf,斯科舍陆架,,Marine temperate,温带海域,Temperate Northern Atlantic,温带北大西洋,Cold Temperate Northwest Atlantic,,,,A-S002
+M040,M,Gulf of Maine/Bay of Fundy,缅因湾-芬迪湾,,Marine temperate,温带海域,Temperate Northern Atlantic,温带北大西洋,Cold Temperate Northwest Atlantic,,,,A-S002
+M041,M,Virginian,弗吉尼亚海域,,Marine temperate,温带海域,Temperate Northern Atlantic,温带北大西洋,Cold Temperate Northwest Atlantic,,,,A-S002
+M042,M,Carolinian,卡罗来纳海域,,Marine temperate,温带海域,Temperate Northern Atlantic,温带北大西洋,Warm Temperate Northwest Atlantic,,,,A-S002
+M043,M,Northern Gulf of Mexico,墨西哥湾北部,,Marine temperate,温带海域,Temperate Northern Atlantic,温带北大西洋,Warm Temperate Northwest Atlantic,,,,A-S002
+M044,M,Black Sea,黑海,,Marine temperate,温带海域,Temperate Northern Atlantic,温带北大西洋,Black Sea,,,,A-S002
+M045,M,Sea of Okhotsk,鄂霍次克海,,Marine temperate,温带海域,Temperate Northern Pacific,温带北太平洋,Cold Temperate Northwest Pacific,,,,A-S002
+M046,M,Kamchatka Shelf and Coast,堪察加陆架和沿岸,,Marine temperate,温带海域,Temperate Northern Pacific,温带北太平洋,Cold Temperate Northwest Pacific,,,,A-S002
+M047,M,Oyashio Current,亲潮海域,,Marine temperate,温带海域,Temperate Northern Pacific,温带北太平洋,Cold Temperate Northwest Pacific,,,,A-S002
+M048,M,Northeastern Honshu,本州东北部,,Marine temperate,温带海域,Temperate Northern Pacific,温带北太平洋,Cold Temperate Northwest Pacific,,,,A-S002
+M049,M,Sea of Japan/East Sea,日本海,,Marine temperate,温带海域,Temperate Northern Pacific,温带北太平洋,Cold Temperate Northwest Pacific,,,,A-S002
+M050,M,Yellow Sea,黄海,,Marine temperate,温带海域,Temperate Northern Pacific,温带北太平洋,Cold Temperate Northwest Pacific,,,,A-S002
+M051,M,Central Kuroshio Current,黑潮中段海域,,Marine temperate,温带海域,Temperate Northern Pacific,温带北太平洋,Warm Temperate Northwest Pacific,,,,A-S002
+M052,M,East China Sea,东海,,Marine temperate,温带海域,Temperate Northern Pacific,温带北太平洋,Warm Temperate Northwest Pacific,,,,A-S002
+M053,M,Aleutian Islands,阿留申群岛,,Marine temperate,温带海域,Temperate Northern Pacific,温带北太平洋,Cold Temperate Northeast Pacific,,,,A-S002
+M054,M,Gulf of Alaska,阿拉斯加湾,,Marine temperate,温带海域,Temperate Northern Pacific,温带北太平洋,Cold Temperate Northeast Pacific,,,,A-S002
+M055,M,North American Pacific Fijordland,北美太平洋峡湾区,,Marine temperate,温带海域,Temperate Northern Pacific,温带北太平洋,Cold Temperate Northeast Pacific,,,,A-S002
+M056,M,Puget Trough/Georgia Basin,皮吉特海槽-乔治亚海盆,,Marine temperate,温带海域,Temperate Northern Pacific,温带北太平洋,Cold Temperate Northeast Pacific,,,,A-S002
+M057,M,"Oregon, Washington, Vancouver Coast and Shelf",俄勒冈、华盛顿、温哥华沿岸和陆架,,Marine temperate,温带海域,Temperate Northern Pacific,温带北太平洋,Cold Temperate Northeast Pacific,,,,A-S002
+M058,M,Northern California,加利福尼亚北部,,Marine temperate,温带海域,Temperate Northern Pacific,温带北太平洋,Cold Temperate Northeast Pacific,,,,A-S002
+M059,M,Southern California Bight,南加利福尼亚湾,,Marine temperate,温带海域,Temperate Northern Pacific,温带北太平洋,Warm Temperate Northeast Pacific,,,,A-S002
+M060,M,Cortezian,科尔特斯海,,Marine temperate,温带海域,Temperate Northern Pacific,温带北太平洋,Warm Temperate Northeast Pacific,,,,A-S002
+M061,M,Magdalena Transition,马格达莱纳过渡区,,Marine temperate,温带海域,Temperate Northern Pacific,温带北太平洋,Warm Temperate Northeast Pacific,,,,A-S002
+M062,M,Bermuda,百慕大,,Marine tropical,热带海域,Tropical Atlantic,热带大西洋,Tropical Northwestern Atlantic,,,,A-S002
+M063,M,Bahamian,巴哈马,,Marine tropical,热带海域,Tropical Atlantic,热带大西洋,Tropical Northwestern Atlantic,,,,A-S002
+M064,M,Eastern Caribbean,加勒比海东部,,Marine tropical,热带海域,Tropical Atlantic,热带大西洋,Tropical Northwestern Atlantic,,,,A-S002
+M065,M,Greater Antilles,大安的列斯,,Marine tropical,热带海域,Tropical Atlantic,热带大西洋,Tropical Northwestern Atlantic,,,,A-S002
+M066,M,Southern Caribbean,加勒比海南部,,Marine tropical,热带海域,Tropical Atlantic,热带大西洋,Tropical Northwestern Atlantic,,,,A-S002
+M067,M,Southwestern Caribbean,加勒比海西南部,,Marine tropical,热带海域,Tropical Atlantic,热带大西洋,Tropical Northwestern Atlantic,,,,A-S002
+M068,M,Western Caribbean,加勒比海西部,,Marine tropical,热带海域,Tropical Atlantic,热带大西洋,Tropical Northwestern Atlantic,,,,A-S002
+M069,M,Southern Gulf of Mexico,墨西哥湾南部,,Marine tropical,热带海域,Tropical Atlantic,热带大西洋,Tropical Northwestern Atlantic,,,,A-S002
+M070,M,Floridian,佛罗里达海域,,Marine tropical,热带海域,Tropical Atlantic,热带大西洋,Tropical Northwestern Atlantic,,,,A-S002
+M071,M,Guianan,圭亚那海域,,Marine tropical,热带海域,Tropical Atlantic,热带大西洋,North Brazil Shelf,,,,A-S002
+M072,M,Amazonia,亚马孙河口海域,,Marine tropical,热带海域,Tropical Atlantic,热带大西洋,North Brazil Shelf,,,,A-S002
+M073,M,Sao Pedro and Sao Paulo Islands,圣佩德罗和圣保罗群岛,,Marine tropical,热带海域,Tropical Atlantic,热带大西洋,Tropical Southwestern Atlantic,,,,A-S002
+M074,M,Fernando de Naronha and Atoll das Rocas,费尔南多-迪诺罗尼亚和罗卡斯环礁,,Marine tropical,热带海域,Tropical Atlantic,热带大西洋,Tropical Southwestern Atlantic,,,,A-S002
+M075,M,Northeastern Brazil,巴西东北部,,Marine tropical,热带海域,Tropical Atlantic,热带大西洋,Tropical Southwestern Atlantic,,,,A-S002
+M076,M,Eastern Brazil,巴西东部,,Marine tropical,热带海域,Tropical Atlantic,热带大西洋,Tropical Southwestern Atlantic,,,,A-S002
+M077,M,Trindade and Martin Vaz Islands,特林达迪和马丁瓦斯群岛,,Marine tropical,热带海域,Tropical Atlantic,热带大西洋,Tropical Southwestern Atlantic,,,,A-S002
+M078,M,St. Helena and Ascension Islands,圣赫勒拿和阿森松岛,,Marine tropical,热带海域,Tropical Atlantic,热带大西洋,St. Helena and Ascension Islands,,,,A-S002
+M079,M,Cape Verde,佛得角,,Marine tropical,热带海域,Tropical Atlantic,热带大西洋,West African Transition,,,,A-S002
+M080,M,Sahelian Upwelling,萨赫勒上升流区,,Marine tropical,热带海域,Tropical Atlantic,热带大西洋,West African Transition,,,,A-S002
+M081,M,Gulf of Guinea West,几内亚湾西部,,Marine tropical,热带海域,Tropical Atlantic,热带大西洋,Gulf of Guinea,,,,A-S002
+M082,M,Gulf of Guinea Upwelling,几内亚湾上升流区,,Marine tropical,热带海域,Tropical Atlantic,热带大西洋,Gulf of Guinea,,,,A-S002
+M083,M,Gulf of Guinea Central,几内亚湾中部,,Marine tropical,热带海域,Tropical Atlantic,热带大西洋,Gulf of Guinea,,,,A-S002
+M084,M,Gulf of Guinea Islands,几内亚湾诸岛,,Marine tropical,热带海域,Tropical Atlantic,热带大西洋,Gulf of Guinea,,,,A-S002
+M085,M,Gulf of Guinea South,几内亚湾南部,,Marine tropical,热带海域,Tropical Atlantic,热带大西洋,Gulf of Guinea,,,,A-S002
+M086,M,Angolan,安哥拉海域,,Marine temperate,温带海域,Tropical Atlantic,热带大西洋,Gulf of Guinea,,,,A-S002
+M087,M,Northern and Central Red Sea,红海北部和中部,,Marine tropical,热带海域,Western Indo-Pacific,西印度洋-太平洋,Red Sea and Gulf of Aden,,,,A-S002
+M088,M,Southern Red Sea,红海南部,,Marine tropical,热带海域,Western Indo-Pacific,西印度洋-太平洋,Red Sea and Gulf of Aden,,,,A-S002
+M089,M,Gulf of Aden,亚丁湾,,Marine tropical,热带海域,Western Indo-Pacific,西印度洋-太平洋,Red Sea and Gulf of Aden,,,,A-S002
+M090,M,Arabian (Persian) Gulf,波斯湾,,Marine tropical,热带海域,Western Indo-Pacific,西印度洋-太平洋,Somali/Arabian,,,,A-S002
+M091,M,Gulf of Oman,阿曼湾,,Marine tropical,热带海域,Western Indo-Pacific,西印度洋-太平洋,Somali/Arabian,,,,A-S002
+M092,M,Western Arabian Sea,阿拉伯海西部,,Marine tropical,热带海域,Western Indo-Pacific,西印度洋-太平洋,Somali/Arabian,,,,A-S002
+M093,M,Central Somali Coast,索马里中部沿岸,,Marine tropical,热带海域,Western Indo-Pacific,西印度洋-太平洋,Somali/Arabian,,,,A-S002
+M094,M,Northern Monsoon Current Coast,北部季风洋流沿岸,,Marine tropical,热带海域,Western Indo-Pacific,西印度洋-太平洋,Western Indian Ocean,,,,A-S002
+M095,M,East African Coral Coast,东非珊瑚海岸,,Marine tropical,热带海域,Western Indo-Pacific,西印度洋-太平洋,Western Indian Ocean,,,,A-S002
+M096,M,Seychelles,塞舌尔,,Marine tropical,热带海域,Western Indo-Pacific,西印度洋-太平洋,Western Indian Ocean,,,,A-S002
+M097,M,Cargados Carajos/Tromelin Island,卡加多斯-卡拉若斯群岛-特罗姆兰岛,,Marine tropical,热带海域,Western Indo-Pacific,西印度洋-太平洋,Western Indian Ocean,,,,A-S002
+M098,M,Mascarene Islands,马斯克林群岛,,Marine tropical,热带海域,Western Indo-Pacific,西印度洋-太平洋,Western Indian Ocean,,,,A-S002
+M099,M,Southeast Madagascar,马达加斯加东南部,,Marine tropical,热带海域,Western Indo-Pacific,西印度洋-太平洋,Western Indian Ocean,,,,A-S002
+M100,M,Western and Northern Madagascar,马达加斯加西部和北部,,Marine tropical,热带海域,Western Indo-Pacific,西印度洋-太平洋,Western Indian Ocean,,,,A-S002
+M101,M,Bight of Sofala/Swamp Coast,索法拉湾-沼泽海岸,,Marine tropical,热带海域,Western Indo-Pacific,西印度洋-太平洋,Western Indian Ocean,,,,A-S002
+M102,M,Delagoa,德拉瓜海域,,Marine tropical,热带海域,Western Indo-Pacific,西印度洋-太平洋,Western Indian Ocean,,,,A-S002
+M103,M,Western India,印度西部,,Marine tropical,热带海域,Western Indo-Pacific,西印度洋-太平洋,West and South Indian Shelf,,,,A-S002
+M104,M,South India and Sri Lanka,印度南部和斯里兰卡,,Marine tropical,热带海域,Western Indo-Pacific,西印度洋-太平洋,West and South Indian Shelf,,,,A-S002
+M105,M,Maldives,马尔代夫,,Marine tropical,热带海域,Western Indo-Pacific,西印度洋-太平洋,Central Indian Ocean Islands,,,,A-S002
+M106,M,Chagos,查戈斯,,Marine tropical,热带海域,Western Indo-Pacific,西印度洋-太平洋,Central Indian Ocean Islands,,,,A-S002
+M107,M,Eastern India,印度东部,,Marine tropical,热带海域,Western Indo-Pacific,西印度洋-太平洋,Bay of Bengal,,,,A-S002
+M108,M,Northern Bay of Bengal,孟加拉湾北部,,Marine tropical,热带海域,Western Indo-Pacific,西印度洋-太平洋,Bay of Bengal,,,,A-S002
+M109,M,Andaman and Nicobar Islands,安达曼和尼科巴群岛,,Marine tropical,热带海域,Western Indo-Pacific,西印度洋-太平洋,Andaman,,,,A-S002
+M110,M,Andaman Sea Coral Coast,安达曼海珊瑚海岸,,Marine tropical,热带海域,Western Indo-Pacific,西印度洋-太平洋,Andaman,,,,A-S002
+M111,M,Western Sumatra,苏门答腊西部,,Marine tropical,热带海域,Western Indo-Pacific,西印度洋-太平洋,Andaman,,,,A-S002
+M112,M,Gulf of Tonkin,北部湾,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,South China Sea,,,,A-S002
+M113,M,Southern China,华南沿海,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,South China Sea,,,,A-S002
+M114,M,South China Sea Oceanic Islands,南海诸岛海域,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,South China Sea,,,,A-S002
+M115,M,Gulf of Thailand,泰国湾,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,Sunda Shelf,,,,A-S002
+M116,M,Southern Vietnam,越南南部,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,Sunda Shelf,,,,A-S002
+M117,M,Sunda Shelf/Java Sea,巽他陆架-爪哇海,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,Sunda Shelf,,,,A-S002
+M118,M,Malacca Strait,马六甲海峡,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,Sunda Shelf,,,,A-S002
+M119,M,Southern Java,爪哇南部,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,Java Transitional,,,,A-S002
+M120,M,Cocos-Keeling/Christmas Island,科科斯（基林）群岛-圣诞岛,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,Java Transitional,,,,A-S002
+M121,M,South Kuroshio,黑潮南段海域,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,South Kuroshio,,,,A-S002
+M122,M,Ogasawara Islands,小笠原群岛,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,Tropical Northwestern Pacific,,,,A-S002
+M123,M,Mariana Islands,马里亚纳群岛,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,Tropical Northwestern Pacific,,,,A-S002
+M124,M,East Caroline Islands,东加罗林群岛,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,Tropical Northwestern Pacific,,,,A-S002
+M125,M,West Caroline Islands,西加罗林群岛,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,Tropical Northwestern Pacific,,,,A-S002
+M126,M,Palawan/North Borneo,巴拉望-北婆罗洲,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,Western Coral Triangle,,,,A-S002
+M127,M,Eastern Philippines,菲律宾东部,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,Western Coral Triangle,,,,A-S002
+M128,M,Sulawesi Sea/Makassar Strait,苏拉威西海-望加锡海峡,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,Western Coral Triangle,,,,A-S002
+M129,M,Halmahera,哈马黑拉,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,Western Coral Triangle,,,,A-S002
+M130,M,Papua,巴布亚,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,Western Coral Triangle,,,,A-S002
+M131,M,Banda Sea,班达海,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,Western Coral Triangle,,,,A-S002
+M132,M,Lesser Sunda,小巽他,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,Western Coral Triangle,,,,A-S002
+M133,M,Northeast Sulawesi,苏拉威西东北部,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,Western Coral Triangle,,,,A-S002
+M134,M,Bismarck Sea,俾斯麦海,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,Eastern Coral Triangle,,,,A-S002
+M135,M,Solomon Archipelago,所罗门群岛,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,Eastern Coral Triangle,,,,A-S002
+M136,M,Solomon Sea,所罗门海,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,Eastern Coral Triangle,,,,A-S002
+M137,M,Southeast Papua New Guinea,巴布亚新几内亚东南部,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,Eastern Coral Triangle,,,,A-S002
+M138,M,Gulf of Papua,巴布亚湾,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,Sahul Shelf,,,,A-S002
+M139,M,Arafura Sea,阿拉弗拉海,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,Sahul Shelf,,,,A-S002
+M140,M,Arnhem Coast to Gulf of Carpenteria,阿纳姆海岸至卡奔塔利亚湾,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,Sahul Shelf,,,,A-S002
+M141,M,Bonaparte Coast,波拿巴海岸,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,Sahul Shelf,,,,A-S002
+M142,M,Torres Strait Northern Great Barrier Reef,托雷斯海峡-大堡礁北部,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,Northeast Australian Shelf,,,,A-S002
+M143,M,Central and Southern Great Barrier Reef,大堡礁中部和南部,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,Northeast Australian Shelf,,,,A-S002
+M144,M,Exmouth to Broome,埃克斯茅斯至布鲁姆,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,Northwest Australian Shelf,,,,A-S002
+M145,M,Ningaloo,宁格鲁,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,Northwest Australian Shelf,,,,A-S002
+M146,M,Tonga Islands,汤加群岛,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,Tropical Southwestern Pacific,,,,A-S002
+M147,M,Fiji Islands,斐济群岛,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,Tropical Southwestern Pacific,,,,A-S002
+M148,M,Vanuatu,瓦努阿图,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,Tropical Southwestern Pacific,,,,A-S002
+M149,M,New Caledonia,新喀里多尼亚,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,Tropical Southwestern Pacific,,,,A-S002
+M150,M,Coral Sea,珊瑚海,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,Tropical Southwestern Pacific,,,,A-S002
+M151,M,Lord Howe and Norfolk Islands,豪勋爵岛和诺福克岛,,Marine tropical,热带海域,Central Indo-Pacific,中印度洋-太平洋,Lord Howe and Norfolk Islands,,,,A-S002
+M152,M,Hawaii,夏威夷,,Marine tropical,热带海域,Eastern Indo-Pacific,东印度洋-太平洋,Hawaii,,,,A-S002
+M153,M,Marshall Islands,马绍尔群岛,,Marine tropical,热带海域,Eastern Indo-Pacific,东印度洋-太平洋,"Marshall, Gilbert and Ellis Islands",,,,A-S002
+M154,M,Gilbert/Ellis Islands,吉尔伯特-埃利斯群岛,,Marine tropical,热带海域,Eastern Indo-Pacific,东印度洋-太平洋,"Marshall, Gilbert and Ellis Islands",,,,A-S002
+M155,M,Line Islands,莱恩群岛,,Marine tropical,热带海域,Eastern Indo-Pacific,东印度洋-太平洋,Central Polynesia,,,,A-S002
+M156,M,Phoenix/Tokelau/Northern Cook Islands,菲尼克斯-托克劳-北库克群岛,,Marine tropical,热带海域,Eastern Indo-Pacific,东印度洋-太平洋,Central Polynesia,,,,A-S002
+M157,M,Samoa Islands,萨摩亚群岛,,Marine tropical,热带海域,Eastern Indo-Pacific,东印度洋-太平洋,Central Polynesia,,,,A-S002
+M158,M,Tuamotus,土阿莫土群岛,,Marine tropical,热带海域,Eastern Indo-Pacific,东印度洋-太平洋,Southeast Polynesia,,,,A-S002
+M159,M,Rapa-Pitcairn,拉帕-皮特凯恩,,Marine tropical,热带海域,Eastern Indo-Pacific,东印度洋-太平洋,Southeast Polynesia,,,,A-S002
+M160,M,Southern Cook/Austral Islands,南库克-南方群岛,,Marine tropical,热带海域,Eastern Indo-Pacific,东印度洋-太平洋,Southeast Polynesia,,,,A-S002
+M161,M,Society Islands,社会群岛,,Marine tropical,热带海域,Eastern Indo-Pacific,东印度洋-太平洋,Southeast Polynesia,,,,A-S002
+M162,M,Marquesas,马克萨斯群岛,,Marine tropical,热带海域,Eastern Indo-Pacific,东印度洋-太平洋,Marquesas,,,,A-S002
+M163,M,Easter Island,复活节岛,,Marine tropical,热带海域,Eastern Indo-Pacific,东印度洋-太平洋,Easter Island,,,,A-S002
+M164,M,Revillagigedos,雷维亚希赫多群岛,,Marine tropical,热带海域,Tropical Eastern Pacific,热带东太平洋,Tropical East Pacific,,,,A-S002
+M165,M,Clipperton,克利珀顿岛,,Marine tropical,热带海域,Tropical Eastern Pacific,热带东太平洋,Tropical East Pacific,,,,A-S002
+M166,M,Mexican Tropical Pacific,墨西哥热带太平洋,,Marine tropical,热带海域,Tropical Eastern Pacific,热带东太平洋,Tropical East Pacific,,,,A-S002
+M167,M,Chiapas-Nicaragua,恰帕斯-尼加拉瓜,,Marine tropical,热带海域,Tropical Eastern Pacific,热带东太平洋,Tropical East Pacific,,,,A-S002
+M168,M,Nicoya,尼科亚,,Marine tropical,热带海域,Tropical Eastern Pacific,热带东太平洋,Tropical East Pacific,,,,A-S002
+M169,M,Cocos Islands,科科斯岛,,Marine tropical,热带海域,Tropical Eastern Pacific,热带东太平洋,Tropical East Pacific,,,,A-S002
+M170,M,Panama Bight,巴拿马湾,,Marine tropical,热带海域,Tropical Eastern Pacific,热带东太平洋,Tropical East Pacific,,,,A-S002
+M171,M,Guayaquil,瓜亚基尔,,Marine tropical,热带海域,Tropical Eastern Pacific,热带东太平洋,Tropical East Pacific,,,,A-S002
+M172,M,Northern Galapagos Islands,加拉帕戈斯群岛北部,,Marine tropical,热带海域,Tropical Eastern Pacific,热带东太平洋,Galapagos,,,,A-S002
+M173,M,Eastern Galapagos Islands,加拉帕戈斯群岛东部,,Marine tropical,热带海域,Tropical Eastern Pacific,热带东太平洋,Galapagos,,,,A-S002
+M174,M,Western Galapagos Islands,加拉帕戈斯群岛西部,,Marine tropical,热带海域,Tropical Eastern Pacific,热带东太平洋,Galapagos,,,,A-S002
+M175,M,Central Peru,秘鲁中部,,Marine temperate,温带海域,Temperate South America,温带南美,Warm Temperate Southeastern Pacific,,,,A-S002
+M176,M,Humboldtian,洪堡海域,,Marine temperate,温带海域,Temperate South America,温带南美,Warm Temperate Southeastern Pacific,,,,A-S002
+M177,M,Central Chile,智利中部,,Marine temperate,温带海域,Temperate South America,温带南美,Warm Temperate Southeastern Pacific,,,,A-S002
+M178,M,Araucanian,阿劳卡尼亚海域,,Marine temperate,温带海域,Temperate South America,温带南美,Warm Temperate Southeastern Pacific,,,,A-S002
+M179,M,Juan Fernandez and Desventuradas,胡安·费尔南德斯群岛和德斯本图拉达斯群岛,,Marine temperate,温带海域,Temperate South America,温带南美,Juan Fernandez and Desventuradas,,,,A-S002
+M180,M,Southeastern Brazil,巴西东南部,,Marine temperate,温带海域,Temperate South America,温带南美,Warm Temperate Southwestern Atlantic,,,,A-S002
+M181,M,Rio Grande,里奥格兰德,,Marine temperate,温带海域,Temperate South America,温带南美,Warm Temperate Southwestern Atlantic,,,,A-S002
+M182,M,Rio de la Plata,拉普拉塔河口,,Marine temperate,温带海域,Temperate South America,温带南美,Warm Temperate Southwestern Atlantic,,,,A-S002
+M183,M,Uruguay-Buenos Aires Shelf,乌拉圭-布宜诺斯艾利斯陆架,,Marine temperate,温带海域,Temperate South America,温带南美,Warm Temperate Southwestern Atlantic,,,,A-S002
+M184,M,North Patagonian Gulfs,北巴塔哥尼亚海湾,,Marine temperate,温带海域,Temperate South America,温带南美,Magellanic,,,,A-S002
+M185,M,Patagonian Shelf,巴塔哥尼亚陆架,,Marine temperate,温带海域,Temperate South America,温带南美,Magellanic,,,,A-S002
+M186,M,Malvinas/Falklands,马尔维纳斯群岛（福克兰群岛）,,Marine temperate,温带海域,Temperate South America,温带南美,Magellanic,,,,A-S002
+M187,M,Channels and Fjords of Southern Chile,智利南部水道和峡湾,,Marine temperate,温带海域,Temperate South America,温带南美,Magellanic,,,,A-S002
+M188,M,Chiloense,奇洛埃海域,,Marine temperate,温带海域,Temperate South America,温带南美,Magellanic,,,,A-S002
+M189,M,Tristan Gough,特里斯坦-戈夫,,Marine temperate,温带海域,Temperate South America,温带南美,Tristan Gough,,,,A-S002
+M190,M,Namib,纳米布,,Marine temperate,温带海域,Temperate Southern Africa,温带南非,Benguela,,,,A-S002
+M191,M,Namaqua,纳马夸,,Marine temperate,温带海域,Temperate Southern Africa,温带南非,Benguela,,,,A-S002
+M192,M,Agulhas Bank,厄加勒斯浅滩,,Marine temperate,温带海域,Temperate Southern Africa,温带南非,Agulhas,,,,A-S002
+M193,M,Natal,纳塔尔,,Marine temperate,温带海域,Temperate Southern Africa,温带南非,Agulhas,,,,A-S002
+M194,M,Amsterdam-St Paul,阿姆斯特丹岛-圣保罗岛,,Marine temperate,温带海域,Temperate Southern Africa,温带南非,Amsterdam-St Paul,,,,A-S002
+M195,M,Kermadec Island,克马德克群岛,,Marine temperate,温带海域,Temperate Australasia,温带澳洲,Northern New Zealand,,,,A-S002
+M196,M,Northeastern New Zealand,新西兰东北部,,Marine temperate,温带海域,Temperate Australasia,温带澳洲,Northern New Zealand,,,,A-S002
+M197,M,Three Kings-North Cape,三王群岛-北角,,Marine temperate,温带海域,Temperate Australasia,温带澳洲,Northern New Zealand,,,,A-S002
+M198,M,Chatham Island,查塔姆岛,,Marine temperate,温带海域,Temperate Australasia,温带澳洲,Southern New Zealand,,,,A-S002
+M199,M,Central New Zealand,新西兰中部,,Marine temperate,温带海域,Temperate Australasia,温带澳洲,Southern New Zealand,,,,A-S002
+M200,M,South New Zealand,新西兰南部,,Marine temperate,温带海域,Temperate Australasia,温带澳洲,Southern New Zealand,,,,A-S002
+M201,M,Snares Island,斯奈尔斯群岛,,Marine temperate,温带海域,Temperate Australasia,温带澳洲,Southern New Zealand,,,,A-S002
+M202,M,Tweed-Moreton,特威德-莫顿,,Marine temperate,温带海域,Temperate Australasia,温带澳洲,East Central Australian Shelf,,,,A-S002
+M203,M,Manning-Hawkesbury,曼宁-霍克斯伯里,,Marine temperate,温带海域,Temperate Australasia,温带澳洲,East Central Australian Shelf,,,,A-S002
+M204,M,Cape Howe,豪角,,Marine temperate,温带海域,Temperate Australasia,温带澳洲,Southeast Australian Shelf,,,,A-S002
+M205,M,Bassian,巴斯海域,,Marine temperate,温带海域,Temperate Australasia,温带澳洲,Southeast Australian Shelf,,,,A-S002
+M206,M,Western Bassian,巴斯海域西部,,Marine temperate,温带海域,Temperate Australasia,温带澳洲,Southeast Australian Shelf,,,,A-S002
+M207,M,South Australian Gulfs,南澳大利亚海湾,,Marine temperate,温带海域,Temperate Australasia,温带澳洲,Southwest Australian Shelf,,,,A-S002
+M208,M,Great Australian Bight,大澳大利亚湾,,Marine temperate,温带海域,Temperate Australasia,温带澳洲,Southwest Australian Shelf,,,,A-S002
+M209,M,Leeuwin,卢因,,Marine temperate,温带海域,Temperate Australasia,温带澳洲,Southwest Australian Shelf,,,,A-S002
+M210,M,Shark Bay,鲨鱼湾,,Marine temperate,温带海域,Temperate Australasia,温带澳洲,West Central Australian Shelf,,,,A-S002
+M211,M,Houtman,豪特曼,,Marine temperate,温带海域,Temperate Australasia,温带澳洲,West Central Australian Shelf,,,,A-S002
+M212,M,Macquarie Island,麦夸里岛,,Marine polar,极地海域,Southern Ocean,南大洋,Subantarctic Islands,,,,A-S002
+M213,M,Heard and Macdonald Islands,赫德岛和麦克唐纳群岛,,Marine polar,极地海域,Southern Ocean,南大洋,Subantarctic Islands,,,,A-S002
+M214,M,Kerguelen Islands,凯尔盖朗群岛,,Marine polar,极地海域,Southern Ocean,南大洋,Subantarctic Islands,,,,A-S002
+M215,M,Crozet Islands,克罗泽群岛,,Marine polar,极地海域,Southern Ocean,南大洋,Subantarctic Islands,,,,A-S002
+M216,M,Prince Edward Islands,爱德华王子群岛,,Marine polar,极地海域,Southern Ocean,南大洋,Subantarctic Islands,,,,A-S002
+M217,M,Bouvet Island,布韦岛,,Marine polar,极地海域,Southern Ocean,南大洋,Subantarctic Islands,,,,A-S002
+M218,M,Peter the First Island,彼得一世岛,,Marine polar,极地海域,Southern Ocean,南大洋,Subantarctic Islands,,,,A-S002
+M219,M,South Sandwich Islands,南桑威奇群岛,,Marine polar,极地海域,Southern Ocean,南大洋,Scotia Sea,,,,A-S002
+M220,M,South Georgia,南乔治亚,,Marine polar,极地海域,Southern Ocean,南大洋,Scotia Sea,,,,A-S002
+M221,M,South Orkney Islands,南奥克尼群岛,,Marine polar,极地海域,Southern Ocean,南大洋,Scotia Sea,,,,A-S002
+M222,M,South Shetland Islands,南设得兰群岛,,Marine polar,极地海域,Southern Ocean,南大洋,Scotia Sea,,,,A-S002
+M223,M,Antarctic Peninsula,南极半岛,,Marine polar,极地海域,Southern Ocean,南大洋,Scotia Sea,,,,A-S002
+M224,M,East Antarctic Wilkes Land,东南极威尔克斯地,,Marine polar,极地海域,Southern Ocean,南大洋,Continental High Antarctic,,,,A-S002
+M225,M,East Antarctic Enderby Land,东南极恩德比地,,Marine polar,极地海域,Southern Ocean,南大洋,Continental High Antarctic,,,,A-S002
+M226,M,East Antarctic Dronning Maud Land,东南极毛德皇后地,,Marine polar,极地海域,Southern Ocean,南大洋,Continental High Antarctic,,,,A-S002
+M227,M,Weddell Sea,威德尔海,,Marine polar,极地海域,Southern Ocean,南大洋,Continental High Antarctic,,,,A-S002
+M228,M,Amundsen/Bellingshausen Sea,阿蒙森海-别林斯高晋海,,Marine polar,极地海域,Southern Ocean,南大洋,Continental High Antarctic,,,,A-S002
+M229,M,Ross Sea,罗斯海,,Marine polar,极地海域,Southern Ocean,南大洋,Continental High Antarctic,,,,A-S002
+M230,M,Bounty and Antipodes Islands,邦蒂群岛和安蒂波德斯群岛,,Marine polar,极地海域,Southern Ocean,南大洋,Subantarctic New Zealand,,,,A-S002
+M231,M,Campbell Island,坎贝尔岛,,Marine polar,极地海域,Southern Ocean,南大洋,Subantarctic New Zealand,,,,A-S002
+M232,M,Auckland Island,奥克兰群岛,,Marine polar,极地海域,Southern Ocean,南大洋,Subantarctic New Zealand,,,,A-S002

@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: If you use this dataset, please cite it as below, and cite the original sources of the tables you use.
+title: Global Ecology Console
+type: dataset
+version: "0.3"
+date-released: "2026-12-26"
+url: https://ecology.digitaste.ai
+repository-code: https://github.com/Digitaste-PTE-LTD/global-ecology-atlas
+license:
+  - CC-BY-SA-4.0
+  - ODbL-1.0
+authors:
+  - name: Digitaste Pte. Ltd.
