@@ -1,5 +1,5 @@
 <?php
-// Settings for the chat on ecology.digitaste.ai. This file sits one folder above public_html, so nobody can open it from the web.
+// Settings for the chat on ecology.digitaste.ai. Opened from the web, this file shows an empty page. Never put it on GitHub once it holds a key.
 // Put the Claude API key between the quotes after 'key' and save. Without a key the page shows no chat.
 return [
   'key' => '',

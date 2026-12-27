@@ -1,9 +1,9 @@
 <?php
 // Passes one round of the page's chat to the Claude API and streams the answer back. The key never reaches the browser.
-// Settings live one folder above the public one, in ask-config.php. Without a key the page shows no chat.
+// Settings live beside this file in ask-config.php, which shows nothing when opened from the web. Without a key the page shows no chat.
 declare(strict_types=1);
 header('X-Robots-Tag: noindex'); header('Cache-Control: no-store, no-transform'); header('X-Content-Type-Options: nosniff');
-$up = dirname(__DIR__); $cfg = is_file("$up/ask-config.php") ? (array) @include "$up/ask-config.php" : [];
+$up = __DIR__; $cfg = is_file("$up/ask-config.php") ? (array) @include "$up/ask-config.php" : [];
 $key = trim((string) ($cfg['key'] ?? '')); $ready = strncmp($key, 'sk-ant-', 7) === 0 && function_exists('curl_init');
 function stop(int $code, string $why): never { http_response_code($code); header('Content-Type: application/json'); echo json_encode(['error' => $why]); exit; }
 if ($_SERVER['REQUEST_METHOD'] === 'GET') { header('Content-Type: application/json'); echo json_encode(['ready' => $ready]); exit; }
@@ -28,9 +28,10 @@ $chat = json_decode((string) file_get_contents(__DIR__ . '/chat.json')); if (!$c
 
 // ---- limits: rounds per visitor and hour, spending per day ----
 $dir = "$up/ask-data"; if (!is_dir($dir) && !@mkdir($dir, 0700)) stop(500, 'setup'); $day = gmdate('Y-m-d');
-function book(string $file, callable $f) { $h = fopen($file, 'c+'); if (!$h) stop(500, 'setup'); flock($h, LOCK_EX); $d = json_decode((string) stream_get_contents($h), true) ?: []; $r = $f($d); ftruncate($h, 0); rewind($h); fwrite($h, json_encode($d)); fflush($h); flock($h, LOCK_UN); fclose($h); return $r; }
+const HEAD = "<?php exit; ?>\n"; // the books are php files that stop at once, so nobody can read them from the web
+function book(string $file, callable $f) { $h = fopen($file, 'c+'); if (!$h) stop(500, 'setup'); flock($h, LOCK_EX); $d = json_decode(substr((string) stream_get_contents($h), strlen(HEAD)), true) ?: []; $r = $f($d); ftruncate($h, 0); rewind($h); fwrite($h, HEAD . json_encode($d)); fflush($h); flock($h, LOCK_UN); fclose($h); return $r; }
 $cap = (float) ($cfg['daily_usd'] ?? 5); $perHour = (int) ($cfg['per_visitor_hour'] ?? 60); $who = substr(hash('sha256', $day . $key . ($_SERVER['REMOTE_ADDR'] ?? '')), 0, 16); $slot = gmdate('H');
-$no = book("$dir/$day.json", function (&$d) use ($cap, $perHour, $who, $slot) {
+$no = book("$dir/$day.php", function (&$d) use ($cap, $perHour, $who, $slot) {
   if (($d['usd'] ?? 0) + ($d['open'] ?? 0) * 0.03 >= $cap) return 'budget'; $k = "$slot-$who"; if (($d['n'][$k] ?? 0) >= $perHour) return 'rate_limited';
   $d['n'][$k] = ($d['n'][$k] ?? 0) + 1; $d['open'] = ($d['open'] ?? 0) + 1; $d['rounds'] = ($d['rounds'] ?? 0) + 1; return '';
 });
@@ -55,5 +56,5 @@ curl_setopt_array($ch, [CURLOPT_POST => true, CURLOPT_POSTFIELDS => json_encode(
   }]);
 curl_exec($ch); $bad = curl_errno($ch); curl_close($ch);
 $rate = $cfg['usd_per_million'] ?? ['in' => 2, 'write' => 2.5, 'read' => 0.1, 'out' => 10]; if ($bad && $sent) $use['out'] = max($use['out'], intdiv($chars, 40)); $usd = 0; foreach ($use as $k => $n) $usd += $n * $rate[$k] / 1e6;
-book("$dir/$day.json", function (&$d) use ($usd) { $d['open'] = max(0, ($d['open'] ?? 1) - 1); $d['usd'] = round(($d['usd'] ?? 0) + $usd, 5); });
-if (!$sent) { @file_put_contents("$dir/errors.log", gmdate('c') . " $status $bad " . substr(preg_replace('/\s+/', ' ', $err), 0, 300) . "\n", FILE_APPEND); stop($status === 429 || $status === 529 ? 429 : 502, $status === 429 || $status === 529 ? 'rate_limited' : ($status === 413 ? 'too_large' : 'upstream_error')); }
+book("$dir/$day.php", function (&$d) use ($usd) { $d['open'] = max(0, ($d['open'] ?? 1) - 1); $d['usd'] = round(($d['usd'] ?? 0) + $usd, 5); });
+if (!$sent) { if (!is_file("$dir/errors.php")) @file_put_contents("$dir/errors.php", HEAD); @file_put_contents("$dir/errors.php", gmdate('c') . " $status $bad " . substr(preg_replace('/\s+/', ' ', $err), 0, 300) . "\n", FILE_APPEND); stop($status === 429 || $status === 529 ? 429 : 502, $status === 429 || $status === 529 ? 'rate_limited' : ($status === 413 ? 'too_large' : 'upstream_error')); }
