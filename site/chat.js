@@ -1,11 +1,11 @@
 // Chat with the database. Claude decides what to look up; the lookups run here in the page, on the data the map already holds.
-// Two ways to reach Claude: inside claude.ai through the page's own permission, on the website through ask.php, which keeps the key.
+// Two ways to reach Claude: inside claude.ai through the page's own permission, on the website through ask.php, which keeps the key and may use DeepSeek instead.
 (function () {
   'use strict';
   const start = async () => {
     const E = window.__eco, { S, D, U, YEARS, SEAS, t, lab, pick, norm, uidx, COM } = E, Y = YEARS.length, $ = s => document.querySelector(s);
     const L = () => (S.lang === 'zh' ? 0 : 1), en = o => (L() ? o.en || o.zh : o.zh || o.en);
-    let CFG, call = null;
+    let CFG, call = null, by = 'Claude';
     try { CFG = await fetch('chat.json').then(r => (r.ok ? r.json() : null)); } catch (e) { CFG = null; } if (!CFG) return;
 
     // ---------- lookups ----------
@@ -107,8 +107,8 @@
       const L0 = await sample.limits().catch(() => null), max = L0 && L0.tools ? L0.tools.maxCount || 11 : 11;
       return sample([{ role: 'user', content: CFG.rules }, ...turns], { cache: false, signal, onText: ({ text }) => onText(text), tools: CFG.tools.slice(0, max).map(x => ({ name: x.name, description: x.description, inputSchema: x.input_schema, execute: a => { onTool(x.name, a); return run(x.name, a); } })) });
     };
-    else { let ok = false; try { const r = await fetch('ask.php', { headers: { Accept: 'application/json' } }); ok = r.ok && /json/.test(r.headers.get('content-type') || '') && (await r.json()).ready === true; } catch (e) { ok = false; }
-      if (ok) call = web; }
+    else { let ok = false, st = {}; try { const r = await fetch('ask.php', { headers: { Accept: 'application/json' } }); ok = r.ok && /json/.test(r.headers.get('content-type') || '') && (st = await r.json()).ready === true; } catch (e) { ok = false; }
+      if (ok) { call = web; by = st.by || by; } }
     async function web(turns, { onText, signal, onTool }) { // the tool loop for the website: ask.php only passes one round through
       const msgs = turns.map(m => ({ role: m.role, content: m.content })); let all = '';
       for (let round = 0; round < 8; round++) {
@@ -127,7 +127,7 @@
         const content = blocks.filter(Boolean).map(({ json, ...b }) => { if (b.type !== 'tool_use') return b; let a = {}; try { a = json ? JSON.parse(json) : {}; } catch (e) { a = {}; } return { type: 'tool_use', id: b.id, name: b.name, input: a }; }).filter(b => b.type !== 'text' || b.text);
         const use = content.filter(b => b.type === 'tool_use'); if (stop !== 'tool_use' || !use.length) { if (!all.trim()) throw { code: 'empty_completion' }; return { text: all, truncated: stop === 'max_tokens' }; }
         msgs.push({ role: 'assistant', content });
-        msgs.push({ role: 'user', content: await Promise.all(use.map(async b => { onTool(b.name, b.input); try { return { type: 'tool_result', tool_use_id: b.id, content: await run(b.name, b.input) }; } catch (e) { return { type: 'tool_result', tool_use_id: b.id, is_error: true, content: String(e.message || e).slice(0, 600) }; } })) });
+        msgs.push({ role: 'user', content: await Promise.all(use.map(async b => { onTool(b.name, b.input); try { return { type: 'tool_result', tool_use_id: b.id, content: await run(b.name, b.input) }; } catch (e) { return { type: 'tool_result', tool_use_id: b.id, is_error: true, content: 'Error: ' + String(e.message || e).slice(0, 600) }; } })) });
       }
       throw { code: 'upstream_error', text: all };
     }
@@ -171,7 +171,7 @@
       if (!log.length) { const h = document.createElement('p'); h.className = 'uname'; h.textContent = t('c_hello'); const s = document.createElement('p'); s.className = 'uname2'; s.textContent = t('c_sub'); pane.append(h, s); for (const x of t('c_ex').split('|')) { const b = document.createElement('button'); b.type = 'button'; b.className = 'frow'; b.textContent = x; b.onclick = () => ask(x); pane.append(b); } }
       else { const n = document.createElement('button'); n.type = 'button'; n.className = 'more'; n.textContent = t('c_new'); n.onclick = () => { if (ctl) ctl.abort(); log = []; delete pane.dataset.n; render(); body.scrollTop = 0; }; pane.append(n); }
       for (const m of log) { const d = document.createElement('div'); d.className = m.role === 'user' ? 'me' : 'ai'; if (m.role === 'user') d.textContent = m.text; else { m.el = d; paint(m); } pane.append(d); }
-      const f = document.createElement('div'); f.className = 'note foot'; f.textContent = t('c_note'); pane.append(f); body.scrollTop = keep;
+      const f = document.createElement('div'); f.className = 'note foot'; f.textContent = t('c_note', { m: by }) + (sample ? '' : ' ' + t('c_sent', { m: by })); pane.append(f); body.scrollTop = keep;
     }
     const screen = () => { const c = COM.get(S.com), bits = [`year ${YEARS[S.yi]}`, `season ${SEAS[S.si]}`]; if (S.ui >= 0) bits.push(`ecoregion ${en(U[S.ui])} (${U[S.ui].id})`); if (c) bits.push(`food ${en(c)} (${c.id})`); return `[On the screen: ${bits.join(', ')}. Newest quarter with data: ${YEARS[newest[0]]} ${SEAS[newest[1]]}.]`; };
     async function ask(text) {

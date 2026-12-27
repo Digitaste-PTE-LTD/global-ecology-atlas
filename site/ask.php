@@ -1,12 +1,15 @@
 <?php
-// Passes one round of the page's chat to the Claude API and streams the answer back. The key never reaches the browser.
+// Passes one round of the page's chat to DeepSeek or Claude and streams the answer back. The key never reaches the browser.
+// Both speak the Messages API; which one is used follows from the key: sk-ant- is Claude, any other sk- is DeepSeek.
 // Settings live beside this file in ask-config.php, which shows nothing when opened from the web. Without a key the page shows no chat.
 declare(strict_types=1);
 header('X-Robots-Tag: noindex'); header('Cache-Control: no-store, no-transform'); header('X-Content-Type-Options: nosniff');
 $up = __DIR__; $cfg = is_file("$up/ask-config.php") ? (array) @include "$up/ask-config.php" : [];
-$key = trim((string) ($cfg['key'] ?? '')); $ready = strncmp($key, 'sk-ant-', 7) === 0 && function_exists('curl_init');
+$key = trim((string) ($cfg['key'] ?? '')); $ready = (bool) preg_match('/^sk-[\w-]{16,}$/', $key) && function_exists('curl_init'); $claude = strncmp($key, 'sk-ant-', 7) === 0;
+$by = $claude ? ['name' => 'Claude', 'endpoint' => 'https://api.anthropic.com/v1/messages', 'model' => 'claude-sonnet-5-6', 'usd' => ['in' => 2, 'write' => 2.5, 'read' => 0.1, 'out' => 10]]
+  : ['name' => 'DeepSeek', 'endpoint' => 'https://api.deepseek.com/anthropic/v1/messages', 'model' => 'deepseek-flash', 'usd' => ['in' => 0.3, 'write' => 0.3, 'read' => 0.006, 'out' => 1.2]]; // peak prices
 function stop(int $code, string $why): never { http_response_code($code); header('Content-Type: application/json'); echo json_encode(['error' => $why]); exit; }
-if ($_SERVER['REQUEST_METHOD'] === 'GET') { header('Content-Type: application/json'); echo json_encode(['ready' => $ready]); exit; }
+if ($_SERVER['REQUEST_METHOD'] === 'GET') { header('Content-Type: application/json'); echo json_encode($ready ? ['ready' => true, 'by' => $by['name']] : ['ready' => false]); exit; }
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') stop(405, 'method');
 if (!$ready) stop(503, 'off');
 $host = strtolower((string) ($_SERVER['HTTP_HOST'] ?? '')); $origin = parse_url((string) ($_SERVER['HTTP_ORIGIN'] ?? ''));
@@ -39,12 +42,13 @@ if ($no) stop(429, $no);
 
 // ---- the call ----
 $last = end($msgs); $lb = end($last->content); $lb->cache_control = (object) ['type' => 'ephemeral'];
-$body = ['model' => $cfg['model'] ?? 'claude-sonnet-5-6', 'max_tokens' => 6000, 'stream' => true, 'system' => [['type' => 'text', 'text' => $chat->rules, 'cache_control' => ['type' => 'ephemeral']]], 'tools' => $chat->tools, 'messages' => $msgs];
+$body = ['model' => ($cfg['model'] ?? '') ?: $by['model'], 'max_tokens' => 6000, 'stream' => true, 'system' => [['type' => 'text', 'text' => $chat->rules, 'cache_control' => ['type' => 'ephemeral']]], 'tools' => $chat->tools, 'messages' => $msgs];
+if (!$claude) $body['output_config'] = ['effort' => $cfg['effort'] ?? 'low']; // a lookup needs little thinking, and answers start sooner
 if (!empty($in->final)) $body['tool_choice'] = ['type' => 'none'];
 @ini_set('zlib.output_compression', '0'); @ini_set('output_buffering', '0'); if (function_exists('apache_setenv')) @apache_setenv('no-gzip', '1'); while (ob_get_level()) ob_end_clean();
 ignore_user_abort(true); @set_time_limit(300);
 $use = ['in' => 0, 'write' => 0, 'read' => 0, 'out' => 0]; $tail = ''; $sent = false; $status = 0; $err = ''; $chars = 0;
-$ch = curl_init($cfg['endpoint'] ?? 'https://api.anthropic.com/v1/messages');
+$ch = curl_init($cfg['endpoint'] ?? $by['endpoint']);
 curl_setopt_array($ch, [CURLOPT_POST => true, CURLOPT_POSTFIELDS => json_encode($body, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES), CURLOPT_HTTPHEADER => ['content-type: application/json', 'anthropic-version: 2023-06-01', 'x-api-key: ' . $key], CURLOPT_CONNECTTIMEOUT => 15, CURLOPT_TIMEOUT => 280,
   CURLOPT_WRITEFUNCTION => function ($c, $s) use (&$use, &$tail, &$sent, &$status, &$err, &$chars) {
     $status = curl_getinfo($c, CURLINFO_HTTP_CODE); if ($status !== 200) { $err .= $s; return strlen($s); }
@@ -55,6 +59,6 @@ curl_setopt_array($ch, [CURLOPT_POST => true, CURLOPT_POSTFIELDS => json_encode(
     return connection_aborted() ? 0 : strlen($s);
   }]);
 curl_exec($ch); $bad = curl_errno($ch); curl_close($ch);
-$rate = $cfg['usd_per_million'] ?? ['in' => 2, 'write' => 2.5, 'read' => 0.1, 'out' => 10]; if ($bad && $sent) $use['out'] = max($use['out'], intdiv($chars, 40)); $usd = 0; foreach ($use as $k => $n) $usd += $n * $rate[$k] / 1e6;
+$rate = $by['usd']; if ($bad && $sent) $use['out'] = max($use['out'], intdiv($chars, 40)); $usd = 0; foreach ($use as $k => $n) $usd += $n * $rate[$k] / 1e6;
 book("$dir/$day.php", function (&$d) use ($usd) { $d['open'] = max(0, ($d['open'] ?? 1) - 1); $d['usd'] = round(($d['usd'] ?? 0) + $usd, 5); });
 if (!$sent) { if (!is_file("$dir/errors.php")) @file_put_contents("$dir/errors.php", HEAD); @file_put_contents("$dir/errors.php", gmdate('c') . " $status $bad " . substr(preg_replace('/\s+/', ' ', $err), 0, 300) . "\n", FILE_APPEND); stop($status === 429 || $status === 529 ? 429 : 502, $status === 429 || $status === 529 ? 'rate_limited' : ($status === 413 ? 'too_large' : 'upstream_error')); }
