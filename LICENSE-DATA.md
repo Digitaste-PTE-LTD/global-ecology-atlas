@@ -12,7 +12,7 @@ Except for the parts listed under Exceptions, you may use, adapt and share all o
 
 Credit line:
 
-> Digitaste. 全球生态总控台 / Global Ecology Console. Version 0.3. 2026. https://ecology.digitaste.ai. CC BY-SA 4.0 and ODbL 1.0.
+> Digitaste. 全球生态总控台 / Global Ecology Console. Version 0.4. 2026. https://ecology.digitaste.ai. CC BY-SA 4.0 and ODbL 1.0.
 
 ## 为什么是同方式共享 · Why share-alike
 

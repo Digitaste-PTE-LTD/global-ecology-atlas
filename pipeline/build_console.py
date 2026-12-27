@@ -504,7 +504,7 @@ for u in U:
     if not u["base"]: u.pop("base")
     if not u.get("micev"): u.pop("micev", None)
     if not u["clim"]: u.pop("clim")
-pkg = {"meta": {"version": "0.3", "built": datetime.date.today().isoformat(), "years": YEARS, "seasons": SEAS},
+pkg = {"meta": {"version": "0.4", "built": datetime.date.today().isoformat(), "years": YEARS, "seasons": SEAS},
        "biomes": biomes, "units": U, "modes": {"meta": M_meta, "year": M_year, "monthly": M_monthly, "enso": enso, "flags": flags}, "atmo": atmo, "tele": tele,
        "events": events, "commodities": [c for c in coms], "places": places, "rules": rules, "rmap": rmap, "cases": cases, "sources": sources,
        "ferment": ferment}

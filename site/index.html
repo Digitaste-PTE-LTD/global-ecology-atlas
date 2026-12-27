@@ -2,7 +2,7 @@
 <html lang="zh-Hans">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>全球生态总控台</title>
 <meta name="description" content="全球生态总控台：1079 个陆地与海洋生态区的默认设定、1982 年以来的逐年状态、事件与菌群，以及由文献支撑的食物品质推断。">
 <meta property="og:title" content="全球生态总控台 Global Ecology Console">
@@ -18,68 +18,64 @@
 </head>
 <body>
 <div id="app">
-  <header>
-    <h1 data-t="title">全球生态总控台</h1>
-    <div class="sub" data-t="subtitle">每个生态区的默认设定，加上每一年的偏离，推断当地食物品质被推向哪一边</div>
-    <span class="ver" id="ver"></span>
-    <div class="seg" role="group" aria-label="Language">
-      <button id="lang-zh" aria-pressed="true">中文</button><button id="lang-en" aria-pressed="false">EN</button>
-    </div>
-  </header>
-
-  <div id="veil"></div>
-  <aside id="rail" aria-label="Atmosphere and layers">
-    <button id="sheetclose" class="mbtn" data-t="done">完成</button>
-    <h2 data-t="h_year">年份</h2>
-    <div class="yearbig" id="yearbig">&nbsp;</div>
-    <div id="ensotag"></div>
-    <dl class="kv" id="atmo" style="margin-top:8px"></dl>
-
-    <h2 data-t="h_layers">地图图层</h2>
-    <div class="layers" id="layers"></div>
-
-    <h2 data-t="h_modes">气候模态</h2>
-    <div id="modes"></div>
-
-    <h2 data-t="h_tele">这一年的典型遥相关</h2>
-    <div class="note" id="telenote"></div>
-    <div id="tele"></div>
-  </aside>
-
   <main id="mapwrap">
     <canvas id="map" aria-label="Ecoregion map"></canvas>
-    <div id="legend"></div>
-    <div id="zoomctl"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">&minus;</button><button id="zreset" aria-label="Reset view">&#8962;</button></div>
+    <div id="pin" hidden><span></span></div>
     <div id="tip"></div>
     <div id="loading" data-t="loading">正在载入生态区和状态数据</div>
   </main>
 
-  <section id="time" aria-label="Timeline">
-    <div class="row">
-      <span class="ystep"><button id="yprev" aria-label="Previous year">&#8249;</button><b id="ynow"></b><button id="ynext" aria-label="Next year">&#8250;</button></span>
-      <button id="play" data-t="play">播放</button>
-      <div class="seg" id="seasons" role="group" aria-label="Season"></div>
-      <span class="lbl" id="timelbl"></span>
+  <header id="top">
+    <h1 data-t="title">全球生态总控台</h1>
+    <div id="search">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M12.7 12.7 17 17"/></svg>
+      <input id="q" type="text" inputmode="search" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="qres">
+      <button id="qx" aria-label="Clear" hidden>&times;</button>
+      <div id="qres" role="listbox" hidden></div>
     </div>
-    <div class="tlrow"><button id="playm" class="mbtn" aria-label="Play"></button><svg id="tl" role="img" aria-label="ONI timeline"></svg><button id="sheetbtn" class="mbtn" aria-expanded="false" aria-controls="rail" data-t="h_layers_s">图层</button><button id="mapbtn" class="mbtn" aria-expanded="true" aria-controls="mapwrap" data-t="map_hide">收起</button></div>
-    <div id="strips"></div>
-  </section>
+    <div class="seg" id="lang" role="group" aria-label="Language">
+      <button id="lang-zh" aria-pressed="true">中文</button><button id="lang-en" aria-pressed="false">EN</button>
+    </div>
+    <div id="nowline"></div>
+  </header>
+
+  <nav id="bar" aria-label="Layers and panels">
+    <div id="quick"></div>
+    <button id="sheetbtn" aria-expanded="false" aria-controls="rail"></button>
+    <div id="nav"></div>
+    <div id="zoomctl"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">&minus;</button><button id="zreset" aria-label="Whole world">&#8962;</button></div>
+  </nav>
 
   <aside id="card" aria-label="Details">
-    <div class="tabs" role="tablist">
-      <button role="tab" data-tab="unit" aria-selected="true" data-t="tab_unit">生态区</button>
-      <button role="tab" data-tab="food" aria-selected="false" data-t="tab_food">食物</button>
-      <button role="tab" data-tab="mic" aria-selected="false" data-t="tab_mic">菌群监测</button>
-      <button role="tab" data-tab="case" aria-selected="false" data-t="tab_case">回测</button>
-      <button role="tab" data-tab="src" aria-selected="false" data-t="tab_src">出处</button>
-      <button role="tab" data-tab="proj" aria-selected="false" data-t="tab_proj">项目</button>
+    <div id="grip"><i></i></div>
+    <div id="cardhead"><span id="cardttl"></span><button id="cardx" aria-label="Close">&times;</button></div>
+    <div id="cardbody">
+      <div class="pane" id="pane-unit" hidden></div>
+      <div class="pane" id="pane-event" hidden></div>
+      <div class="pane" id="pane-food" hidden></div>
+      <div class="pane" id="pane-mic" hidden></div>
+      <div class="pane" id="pane-case" hidden></div>
+      <div class="pane" id="pane-about" hidden></div>
     </div>
-    <div class="pane" id="pane-unit"></div>
-    <div class="pane" id="pane-food" hidden></div>
-    <div class="pane" id="pane-mic" hidden></div>
-    <div class="pane" id="pane-case" hidden></div>
-    <div class="pane" id="pane-src" hidden></div>
-    <div class="pane" id="pane-proj" hidden></div>
+    <button id="cardmore"></button>
+  </aside>
+
+  <section id="time" aria-label="Timeline">
+    <div id="legend"></div>
+    <div id="ctl">
+      <button id="play" aria-label="Play"></button>
+      <svg id="tl" role="slider" tabindex="0" aria-label="Year"></svg>
+      <span class="ystep"><button id="yprev" aria-label="Previous year">&#8249;</button><b id="ynow"></b><button id="ynext" aria-label="Next year">&#8250;</button></span>
+      <div class="seg" id="seasons" role="group" aria-label="Season"></div>
+    </div>
+  </section>
+
+  <div id="veil"></div>
+  <aside id="rail" aria-label="All layers">
+    <div class="rhead"><b data-t="h_layers">地图图层</b><button id="sheetclose" aria-label="Close">&times;</button></div>
+    <div class="layers" id="layers"></div>
+    <details class="sec"><summary data-t="h_modes">气候模态</summary><dl class="kv" id="atmo"></dl><div id="modes"></div></details>
+    <details class="sec"><summary data-t="h_tele">这一年的典型遥相关</summary><div class="note" id="telenote"></div><div id="tele"></div></details>
   </aside>
 </div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>

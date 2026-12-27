@@ -1,9 +1,9 @@
 // Global Ecology Console v0.1. Plain script: loads the data package, draws the ecoregion map on canvas,
-// runs the rule engine in the browser, renders the rail, the timeline and the detail panes.
+// runs the rule engine in the browser, renders the layer bar, the timeline and the detail panel.
 (async function () {
   'use strict';
   const I = window.I18N;
-  const S = { lang: 'zh', yi: 0, si: 0, layer: 'biome', ui: -1, tab: 'unit', com: '', cas: -1, caseCat: '',
+  const S = { lang: 'zh', yi: 0, si: 0, layer: 'tz', ui: -1, tab: '', com: '', ev: -1, cas: -1, caseCat: '', fq: '', fcat: '', all: false,
     ov: { events: true, places: false, tele: true }, tele: -1, mr: 'T', ms: 'big', playing: false, tr: d3.zoomIdentity, open: {} };
   const L = () => (S.lang === 'zh' ? 0 : 1);
   const t = (k, o) => { let s = (I.ui[k] || [k, k])[L()]; if (o) for (const a in o) s = s.replace('{' + a + '}', o[a]); return s; };
@@ -11,7 +11,7 @@
   const pick = (zh, en) => (L() === 0 ? (zh || en || '') : (en || zh || ''));
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const $ = s => document.querySelector(s);
-  const MOB = window.matchMedia('(max-width:1080px)');
+  const MOB = window.matchMedia('(max-width:760px),(max-height:520px)');
   const SEAS = ['ANN', 'DJF', 'MAM', 'JJA', 'SON'];
   const MISS = '#ECEEF0';
 
@@ -42,10 +42,8 @@
   const landF = topojson.feature(landT, landT.objects[Object.keys(landT.objects)[0]]);
   const bounds = feats.map(f => (f ? d3.geoBounds(f) : null));
   const order = d3.range(N).filter(i => feats[i]).sort((a, b) => (U[a].t === U[b].t ? 0 : U[a].t === 'M' ? -1 : 1)); // sea first, land on top
-  S.yi = Y - 1;
-  for (let y = Y - 1; y >= 0; y--) { let ok = 0; for (let i = 0; i < N; i += 7) if (z1[sx(i, y, 0)] !== -128) ok++; if (ok > N / 14) { S.yi = y; break; } }
-
-  { const y0 = YEARS.indexOf(2022), u0 = uidx.get('T686'); if (y0 >= 0 && u0 != null && feats[u0]) { S.yi = y0; S.si = 3; S.layer = 'tz'; S.ui = u0; } } // opens on a known case: western Europe, summer 2022
+  { // opens on the newest quarter with temperature for most ecoregions
+    let done = false; for (let y = Y - 1; y >= 0 && !done; y--) for (let q = 4; q >= 1; q--) { let ok = 0; for (let i = 0; i < N; i += 7) if (z1[sx(i, y, q)] !== -128) ok++; if (ok > N / 14) { S.yi = y; S.si = q; done = true; break; } } }
   const EV_BY = new Map();   // "ui|year" -> event indices
   D.events.forEach((e, k) => { for (const id of e.units || []) { const ui = uidx.get(id); if (ui == null) continue; for (let y = e.y0; y <= e.y1; y++) { const key = ui + '|' + y; (EV_BY.get(key) || EV_BY.set(key, []).get(key)).push(k); } } });
   const PL_BY = new Map();   // ui -> place indices
@@ -106,7 +104,7 @@
   function build() {
     const r = cv.getBoundingClientRect(); W = Math.max(200, r.width); H = Math.max(160, r.height); dpr = Math.min(2, window.devicePixelRatio || 1);
     cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
-    proj = d3.geoEqualEarth().fitExtent([[8, 8], [W - 8, H - 8]], { type: 'Sphere' }); path = d3.geoPath(proj);
+    proj = d3.geoEqualEarth().fitExtent(MOB.matches ? [[4, 100], [W - 4, H - 150]] : [[12, 58], [W - 100, H - 76]], { type: 'Sphere' }); path = d3.geoPath(proj);
     P2 = feats.map(f => (f ? new Path2D(path(f) || '') : null));
     landP = new Path2D(path(landF) || ''); sphereP = new Path2D(path({ type: 'Sphere' })); gratP = new Path2D(path(d3.geoGraticule().step([30, 30])()));
   }
@@ -133,7 +131,14 @@
     if (S.com) for (const f of FERM) { if (f.c === S.com && !f.noloc && f.lon != null) dot(f.lon, f.lat, 3.2, '#7B5B78', '#fff'); }
     if (S.ov.places || S.com) for (const p of D.places) { if (S.com && p.c !== S.com) continue; if (S.com) dot(p.lon, p.lat, 3.6, '#C8404E', '#fff'); else dot(p.lon, p.lat, 1.7, 'rgba(31,41,55,.55)', 'rgba(255,255,255,.8)'); }
     if (S.ov.events) { const y = YEARS[S.yi]; for (const e of D.events) if (e.y0 <= y && y <= e.y1 && e.lon != null && (S.tab !== 'mic' || e.mic)) dot(e.lon, e.lat, 2.6, '#fff', '#1F2937'); }
+    if (S.ev >= 0) { const e = D.events[S.ev]; if (e.lon != null) dot(e.lon, e.lat, 4.6, '#C8404E', '#fff'); }
     if (S.cas >= 0) { const c = D.cases[S.cas]; if (c.lon != null) { const p = proj([c.lon, c.lat]); if (p) { ctx.strokeStyle = '#C8404E'; ctx.lineWidth = 1.4 / k; ctx.beginPath(); ctx.arc(p[0], p[1], 7 / k, 0, 6.2832); ctx.stroke(); } } }
+    pin();
+  }
+  function pin() { // name and value of the picked place, on the map
+    const el = $('#pin'); if (S.ui < 0 || S.tab === 'event') { el.hidden = true; return; }
+    const u = U[S.ui], p = proj(S.pt || [u.lon, u.lat]), x = p[0] * S.tr.k + S.tr.x, y = p[1] * S.tr.k + S.tr.y;
+    el.hidden = x < 0 || x > W || y < 40 || y > H; if (el.hidden) return; el.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`; const sp = el.firstElementChild; sp.textContent = tipVal(S.ui).replace(/ \(.*/, ''); const hw = sp.offsetWidth / 2 + 6; sp.style.left = Math.max(hw - x, Math.min(0, W - hw - x)) + 'px';
   }
   function inB(b, lon, lat) { if (!b) return false; const [[w, s], [e, nn]] = b; if (lat < s || lat > nn) return false; return w <= e ? lon >= w && lon <= e : lon >= w || lon <= e; }
   function unitAt(px, py) {
@@ -142,8 +147,8 @@
     for (let j = order.length - 1; j >= 0; j--) { const i = order[j]; if (!inB(bounds[i], ll[0], ll[1])) continue; if (d3.geoContains(feats[i], ll)) { if (U[i].t === 'T') return i; if (sea < 0) sea = i; } }
     return sea;
   }
-  function pointAt(px, py) { // nearest drawn event or place within 6 px
-    const k = S.tr.k, x = (px - S.tr.x) / k, y = (py - S.tr.y) / k, lim = (6 / k) ** 2; let best = null, bd = lim; const yr = YEARS[S.yi];
+  function pointAt(px, py, rad = 6) { // nearest drawn event or place
+    const k = S.tr.k, x = (px - S.tr.x) / k, y = (py - S.tr.y) / k, lim = (rad / k) ** 2; let best = null, bd = lim; const yr = YEARS[S.yi];
     const test = (lon, lat, o) => { const p = proj([lon, lat]); if (!p) return; const d = (p[0] - x) ** 2 + (p[1] - y) ** 2; if (d < bd) { bd = d; best = o; } };
     if (S.ov.events) D.events.forEach((e, i) => { if (e.y0 <= yr && yr <= e.y1 && e.lon != null && (S.tab !== 'mic' || e.mic)) test(e.lon, e.lat, { k: 'e', i }); });
     if (S.com) D.places.forEach((p, i) => { if (p.c === S.com) test(p.lon, p.lat, { k: 'p', i }); });
@@ -154,15 +159,58 @@
   $('#zin').onclick = () => d3.select(cv).transition().duration(250).call(zoom.scaleBy, 1.7);
   $('#zout').onclick = () => d3.select(cv).transition().duration(250).call(zoom.scaleBy, 1 / 1.7);
   $('#zreset').onclick = () => d3.select(cv).transition().duration(300).call(zoom.transform, d3.zoomIdentity);
+  const at = (lon, lat, k, x, y) => { const p = proj([lon, lat]); return d3.zoomIdentity.translate(x - p[0] * k, y - p[1] * k).scale(k); };
+  const home = () => d3.select(cv).call(zoom.transform, MOB.matches && H > W ? at(100, 14, Math.min(3, (H - 330) / (W * 0.49)), W / 2 - 20, H * 0.42) : d3.zoomIdentity); // a phone starts close in, the button shows the whole world
+  function fly(i) { // bring an ecoregion into the part of the map no panel covers
+    const u = U[i], b = path.bounds(feats[i]), sz = Math.max(b[1][0] - b[0][0], b[1][1] - b[0][1], 1), k = Math.max(1, Math.min(6, Math.max(S.tr.k, Math.min(W, H) * 0.25 / sz)));
+    d3.select(cv).transition().duration(450).call(zoom.transform, at(u.lon, u.lat, k, MOB.matches ? (H > W ? W / 2 : W * 0.68) : (W + 330) / 2, MOB.matches && H > W ? H * 0.27 : H * 0.45)); }
   let mv = 0, down = null;
-  // ---------- phone layout: layers open as a sheet, the map can be folded, the year strips sit on top of the details ----------
+  // ---------- panels: layers in a sheet, details in one card that opens only when something is picked ----------
   const sheet = on => { document.body.classList.toggle('sheet', on); $('#sheetbtn').setAttribute('aria-expanded', on); if (on) $('#sheetclose').focus({ preventScroll: true }); };
-  $('#sheetbtn').onclick = () => sheet(true); $('#sheetclose').onclick = $('#veil').onclick = () => sheet(false);
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') sheet(false); });
-  $('#mapbtn').onclick = () => { const off = document.body.classList.toggle('nomap'); $('#mapbtn').setAttribute('aria-expanded', !off); renderTime(); };
-  const place = () => { const st = $('#strips'), tabs = document.querySelector('.tabs'); if (MOB.matches) tabs.after(st); else { $('#time').append(st); document.body.classList.remove('nomap', 'sheet'); } };
-  place(); MOB.addEventListener('change', () => { place(); renderAll(); });
-  const cardTop = () => { if (MOB.matches) $('#card').scrollTop = 0; };
+  $('#sheetbtn').onclick = () => sheet(!document.body.classList.contains('sheet')); $('#sheetclose').onclick = $('#veil').onclick = () => sheet(false);
+  document.addEventListener('keydown', e => { if (e.key !== 'Escape') return; if (document.body.classList.contains('sheet')) sheet(false); else if (S.tab) closePane(); });
+  MOB.addEventListener('change', () => { build(); home(); document.body.classList.remove('peek'); renderAll(); });
+  const cardTop = () => { $('#cardbody').scrollTop = 0; };
+  const PEEK = { unit: 1, event: 1 };
+  let layerBefore = null; // the monitor shows its own layer and gives the old one back
+  function openPane(id, full) {
+    if (id === 'mic' && S.tab !== 'mic') { if (S.layer !== 'micz') layerBefore = S.layer; S.layer = 'micz'; if (S.ui >= 0) S.mr = U[S.ui].t; }
+    if (id !== 'mic' && layerBefore) { if (S.layer === 'micz') S.layer = layerBefore; layerBefore = null; }
+    if (id !== 'event') S.ev = -1; if (id !== 'case') S.cas = -1; if (id !== 'food' && id !== 'unit') S.com = '';
+    S.tab = id; document.body.dataset.pane = id; document.body.classList.toggle('panel', !!id); document.body.classList.toggle('peek', !!id && MOB.matches && !!PEEK[id] && !full);
+    for (const p of ['unit', 'event', 'food', 'mic', 'case', 'about']) $('#pane-' + p).hidden = p !== id;
+    sheet(false); renderAll(); cardTop();
+  }
+  function closePane() { S.ui = -1; S.com = ''; S.ev = -1; S.cas = -1; S.pt = null; openPane(''); }
+  $('#cardx').onclick = closePane; const grow = () => { document.body.classList.remove('peek'); renderAll(); }; $('#cardmore').onclick = grow;
+  { let y0 = null; const dn = e => { if (!MOB.matches || e.target.closest('button')) return; y0 = e.clientY; e.currentTarget.setPointerCapture(e.pointerId); }, up = e => { if (y0 == null) return; const d = e.clientY - y0, pk = document.body.classList.contains('peek'); y0 = null;
+      if (d < -24 || (Math.abs(d) < 6 && pk)) grow(); else if (d > 24) { if (pk || !PEEK[S.tab]) closePane(); else { document.body.classList.add('peek'); cardTop(); renderAll(); } } };
+    for (const el of [$('#grip'), $('#cardhead')]) { el.addEventListener('pointerdown', dn); el.addEventListener('pointerup', up); el.addEventListener('pointercancel', () => { y0 = null; }); } }
+  $('#cardbody').addEventListener('toggle', e => { const k = e.target.dataset && e.target.dataset.d; if (k) S.open['d-' + k] = e.target.open; }, true);
+  const fold = (key, title, small, body, def) => `<details class="sec deep" data-d="${esc(key)}" ${(S.open['d-' + key] ?? def) ? 'open' : ''}><summary><span>${esc(title)}${small ? ` <small>${esc(small)}</small>` : ''}</span></summary>${body}</details>`;
+  function pickUnit(i, pt, go) { S.ui = i; S.pt = pt || null; openPane('unit'); if (go) fly(i); }
+
+  // ---------- search ----------
+  const norm = x => String(x || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const IDX = D.commodities.map(c => ({ k: 'food', id: c.id, zh: c.zh, en: c.en, s: norm(c.zh + '|' + c.en + '|' + c.latin) }));
+  { const seen = new Set(); D.places.forEach(p => { const ui = uidx.get(p.unit), key = p.en + '|' + p.unit; if (ui == null || seen.has(key)) return; seen.add(key); IDX.push({ k: 'place', id: ui, pt: [p.lon, p.lat], zh: p.zh, en: p.en, s: norm(p.zh + '|' + p.en) }); }); }
+  U.forEach((u, i) => { if (feats[i]) IDX.push({ k: 'unit', id: i, zh: u.zh, en: u.en, s: norm(u.zh + '|' + u.en) }); });
+  let hits = [], hi = -1; const qbox = $('#q'), qres = $('#qres');
+  const qclose = () => { qres.hidden = true; qbox.setAttribute('aria-expanded', false); };
+  function qgo(o) { qclose(); qbox.value = ''; $('#qx').hidden = true; qbox.blur(); if (o.k === 'food') { S.com = o.id; S.ui = -1; S.open = {}; openPane('food'); } else pickUnit(o.id, o.pt, true); }
+  function qrun() {
+    const q = norm(qbox.value.trim()); $('#qx').hidden = !qbox.value; if (!q) { hits = []; qclose(); return; }
+    const rank = o => { const j = o.s.indexOf(q); return j < 0 ? 99 : o.s.split('|').includes(q) ? 0 : j === 0 || o.s[j - 1] === '|' ? 1 : /[\s(,-]/.test(o.s[j - 1]) ? 2 : 3; };
+    hits = []; let h = ''; for (const [k, n] of [['food', 5], ['place', 6], ['unit', 6]]) { const r = IDX.filter(o => o.k === k).map(o => [rank(o), o]).filter(x => x[0] < 99).sort((a, b) => a[0] - b[0] || a[1].s.length - b[1].s.length).slice(0, n); if (!r.length) continue;
+      h += `<div class="g">${esc(t('q_' + k))}</div>`; for (const [, o] of r) { h += `<button role="option" data-i="${hits.length}">${esc(pick(o.zh, o.en))}<small>${esc(o.k === 'place' ? pick(U[o.id].zh, U[o.id].en) : L() === 0 ? o.en : '')}</small></button>`; hits.push(o); } }
+    hi = hits.length ? 0 : -1; qres.innerHTML = h || `<div class="g">${esc(t('q_none'))}</div>`; qres.hidden = false; qbox.setAttribute('aria-expanded', true); mark();
+  }
+  const mark = () => qres.querySelectorAll('button').forEach((b, k) => { b.classList.toggle('on', k === hi); if (k === hi) b.scrollIntoView({ block: 'nearest' }); });
+  qbox.oninput = qrun; qbox.onfocus = () => { if (qbox.value) qrun(); };
+  qbox.onkeydown = e => { if (e.isComposing) return; if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); if (hits.length) hi = (hi + (e.key === 'ArrowDown' ? 1 : hits.length - 1)) % hits.length; mark(); } else if (e.key === 'Enter' && hits[hi]) qgo(hits[hi]); else if (e.key === 'Escape') { e.stopPropagation(); qclose(); qbox.blur(); } };
+  $('#qx').onclick = () => { qbox.value = ''; qrun(); qbox.focus(); };
+  qres.addEventListener('click', e => { const b = e.target.closest('button'); if (b) qgo(hits[+b.dataset.i]); });
+  document.addEventListener('pointerdown', e => { if (!e.target.closest('#search')) { qclose(); if (document.activeElement === qbox) qbox.blur(); } });
   cv.addEventListener('pointerdown', e => { down = [e.clientX, e.clientY]; });
   cv.addEventListener('pointermove', e => {
     if (mv || e.pointerType === 'touch') return; mv = requestAnimationFrame(() => {
@@ -179,11 +227,11 @@
   });
   cv.addEventListener('pointerleave', () => { $('#tip').style.display = 'none'; });
   cv.addEventListener('click', e => {
-    if (down && Math.hypot(e.clientX - down[0], e.clientY - down[1]) > 4) return;
-    const r = cv.getBoundingClientRect(), px = e.clientX - r.left, py = e.clientY - r.top, pt = pointAt(px, py);
-    let i = -1; if (pt && pt.k === 'p') i = uidx.get(D.places[pt.i].unit) ?? -1; else if (pt && pt.k === 'e') { const ev = D.events[pt.i]; i = ev.units && ev.units.length ? (uidx.get(ev.units[0]) ?? -1) : -1; }
-    if (i < 0) i = unitAt(px, py);
-    if (i >= 0) { S.ui = i; setTab('unit'); renderAll(); cardTop(); }
+    if (down && Math.hypot(e.clientX - down[0], e.clientY - down[1]) > 4) return; $('#tip').style.display = 'none';
+    const r = cv.getBoundingClientRect(), px = e.clientX - r.left, py = e.clientY - r.top, pt = pointAt(px, py, e.pointerType === 'touch' ? 11 : 6);
+    if (pt && pt.k === 'e') { S.ev = pt.i; S.ui = -1; openPane('event'); return; }
+    if (pt) { const p = D.places[pt.i], ui = uidx.get(p.unit); if (ui != null) { pickUnit(ui, [p.lon, p.lat]); return; } }
+    const i = unitAt(px, py); if (i >= 0) pickUnit(i, proj.invert([(px - S.tr.x) / S.tr.k, (py - S.tr.y) / S.tr.k])); else if (S.tab) closePane();
   });
   function tipVal(i) {
     const u = U[i], b = u.base || {}, f = (v, d, un) => (v == null ? t('no_data') : (+v).toFixed(d) + (un ? ' ' + un : ''));
@@ -263,7 +311,7 @@
     return `<span class="ensotag ${cls}">${esc(txt || 'ENSO ' + t('neutral'))}</span>`;
   }
   function renderRail() {
-    const yr = YEARS[S.yi]; $('#yearbig').textContent = yr; $('#ensotag').innerHTML = ensoText(yr);
+    const yr = YEARS[S.yi]; $('#nowline').innerHTML = `<b>${yr}</b> ${esc(lab('season', SEAS[S.si]))} · ${ensoText(yr)}`; renderBar();
     const at = D.atmo || {}, rows = [];
     if (at.co2_ppm && at.co2_ppm[yr] != null) rows.push([t('co2'), (+at.co2_ppm[yr]).toFixed(1) + ' ppm']);
     if (at.gmst_anom_c && at.gmst_anom_c[yr] != null) rows.push([t('gmst'), (at.gmst_anom_c[yr] > 0 ? '+' : '') + (+at.gmst_anom_c[yr]).toFixed(2) + ' °C']);
@@ -279,13 +327,30 @@
     let h = ''; for (const g of ['default', 'year', 'mic']) { if (!grp[g].length) continue; h += `<div class="grp">${esc(t('grp_' + g))}</div>`; for (const id of grp[g]) h += `<label><input type="radio" name="layer" id="ly-${id}" value="${id}" ${S.layer === id ? 'checked' : ''}>${esc(t('L_' + id))}</label>`; }
     h += `<div class="grp">${esc(t('grp_over'))}</div>`; for (const o of ['events', 'places', 'tele']) h += `<label><input type="checkbox" id="ov-${o}" data-ov="${o}" ${S.ov[o] ? 'checked' : ''}>${esc(t('O_' + o))}</label>`;
     $('#layers').innerHTML = h;
-    $('#layers').querySelectorAll('input[name=layer]').forEach(el => (el.onchange = () => { S.layer = el.value; renderLegend(); redraw(); if (MOB.matches) setTimeout(() => sheet(false), 160); }));
+    $('#layers').querySelectorAll('input[name=layer]').forEach(el => (el.onchange = () => { setLayer(el.value); setTimeout(() => sheet(false), 160); }));
     $('#layers').querySelectorAll('input[data-ov]').forEach(el => (el.onchange = () => { S.ov[el.dataset.ov] = el.checked; redraw(); }));
     $('#telenote').textContent = t('telenote');
     const act = D.tele.map((x, i) => i).filter(i => D.tele[i].act && D.tele[i].act[S.yi]);
     $('#tele').innerHTML = act.length ? act.map(i => { const x = D.tele[i]; return `<div class="tele" data-i="${i}" tabindex="0"><span class="chip ${esc(x.effect)}">${esc(lab('effect', x.effect))}</span><b>${esc(pick(x.zh, x.en))}</b> <span class="cp">${esc(x.index)} ${esc(x.season || '')}</span><div class="note">${esc(pick(x.sum_zh, x.sum_en))} ${x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(t('source'))}</a>` : ''}</div></div>`; }).join('') : `<div class="empty">${esc(t('neutral'))}</div>`;
     $('#tele').querySelectorAll('.tele').forEach(el => { const go = () => { S.tele = S.tele === +el.dataset.i ? -1 : +el.dataset.i; redraw(); }; el.onclick = e => { if (e.target.tagName !== 'A') go(); }; el.onmouseenter = () => { S.tele = +el.dataset.i; redraw(); }; });
   }
+  function setLayer(id) { S.layer = id; layerBefore = null; renderAll(); }
+  const ICO = { tz: 'M10 3a2 2 0 0 1 2 2v6.2a3.6 3.6 0 1 1-4 0V5a2 2 0 0 1 2-2zM10 8v5.5', pz: 'M10 3c3 3.8 4.8 6.200 4.800 8.700a4.800 4.800 0 0 1-9.600 0C5.200 9.200 7 6.800 10 3z', micz: 'M7 6.500a2.500 2.500 0 1 0 0 .1M14.500 8a1.800 1.800 0 1 0 0 .1M12.500 14a3 3 0 1 0 0 .1M4.500 14.500a1 1 0 1 0 0 .1', fire: 'M10 2.500c.6 3 4.500 4.800 4.500 9a4.500 4.500 0 0 1-9 0c0-1.800.9-3 1.900-3.900.2 1.300.8 2 1.600 2.400C8.700 7.300 9 4.800 10 2.500z', biome: 'M10 17v-6M10 11 5 7.500M10 9.500l4.500-3M10 11a5.500 5.500 0 1 1 .1 0',
+    layers: 'M10 3 3 7l7 4 7-4zM3 10.500l7 4 7-4M3 13.800l7 4 7-4', food: 'M5 3v5a2 2 0 0 0 4 0V3M7 3v14M14 17v-6c-1.600 0-2-2-2-4s.8-4 2-4z', mic: 'M3 10h3l2-5 3.500 10L14 10h3', case: 'M3.500 10a6.500 6.500 0 1 0 2-4.700M3.500 3v3.500H7M10 6.500V10l2.500 1.500', about: 'M10 17a7 7 0 1 0-.1 0M10 9v5M10 6v.5' };
+  const ico = k => `<svg viewBox="0 0 20 20" aria-hidden="true"><path d="${ICO[k]}"/></svg>`;
+  function renderBar() {
+    const ql = ['tz', 'pz'].concat(HAS_MIC ? ['micz'] : [], FIRE ? ['fire'] : [], ['biome']);
+    $('#quick').innerHTML = ql.map(k => `<button data-layer="${k}" aria-pressed="${S.layer === k}">${ico(k)}${esc(t('b_' + k))}</button>`).join('');
+    $('#quick').querySelectorAll('button').forEach(b => (b.onclick = () => setLayer(b.dataset.layer)));
+    $('#sheetbtn').innerHTML = ico('layers') + esc(t(MOB.matches ? 'b_layers' : 'b_more'));
+    $('#nav').innerHTML = ['food', 'mic', 'case', 'about'].map(k => `<button data-tab="${k}" aria-pressed="${S.tab === k}">${ico(k)}${esc(t('b_' + k))}</button>`).join('');
+    $('#nav').querySelectorAll('button').forEach(b => (b.onclick = () => { if (S.tab === b.dataset.tab && !(S.tab === 'food' && S.com)) closePane(); else { if (b.dataset.tab === 'food') { S.com = ''; S.ui = -1; } openPane(b.dataset.tab); } }));
+  }
+  function hasData(layer, yi, si) { // does this layer have anything to show in this quarter
+    if (layer === 'fire') return FIRE.years.includes(YEARS[yi]); const a = { tz: z1, pz: z2, micz: z3 }[layer]; if (!a) return true;
+    let c = 0; for (let i = 0; i < N; i += 7) if (a[sx(i, yi, si)] !== -128) c++; return c > N / 28;
+  }
+  function lastWith(layer) { for (let y = Y - 1; y >= 0; y--) for (let q = 4; q >= 0; q--) if (hasData(layer, y, layer === 'fire' ? S.si : q)) return [y, layer === 'fire' ? S.si : q]; return null; }
   function renderLegend() {
     const g = (r, ticks, ttl, sq) => `<div class="lg"><div class="ttl">${esc(ttl)}</div><div class="ramp" style="background:linear-gradient(to right,${d3.range(0, 1.01, 0.1).map(v => r(sq ? v : v)).join(',')})"></div><div class="ticks">${ticks.map(x => `<span>${esc(x)}</span>`).join('')}</div></div>`;
     let h = '';
@@ -303,47 +368,40 @@
       case 'myc': h = g(R.myc, [t('low'), '', '', '', t('high')], t('L_myc')) + `<div class="note">${esc(t('modelled_note'))}</div>`; break;
       case 'micz': h = g(R.micz, ['−3σ', '', '0', '', '+3σ'], t('L_micz') + ' · ' + lab('season', SEAS[S.si])) + `<div class="note">${esc(t('mica_note'))}</div>`; break;
     }
+    if (!hasData(S.layer, S.yi, S.si)) { const q = lastWith(S.layer); h = `<div class="ttl">${esc(t('no_layer'))}</div>` + (q ? `<button class="more" id="lgo">${esc(t('go_last', { q: YEARS[q[0]] + (S.layer === 'fire' ? '' : ' ' + lab('seasonShort', SEAS[q[1]])) }))}</button>` : ''); $('#legend').innerHTML = h; if (q) $('#lgo').onclick = () => { [S.yi, S.si] = q; renderAll(); }; return; }
     $('#legend').innerHTML = h;
   }
 
   // ---------- timeline ----------
   function renderTime() {
-    const svg = d3.select('#tl'), w = $('#tl').getBoundingClientRect().width || 800, mob = MOB.matches, h = mob ? 44 : 86, m = mob ? { l: 4, r: 4, t: 5, b: 13 } : { l: w < 700 ? 92 : 128, r: 10, t: 8, b: 16 };
-    $('#strips').style.gridTemplateColumns = mob ? '' : (m.l - 8) + 'px minmax(0,1fr)'; $('#strips').style.paddingRight = mob ? '' : m.r + 'px'; // strips share the year axis above them
+    const svg = d3.select('#tl'), w = $('#tl').getBoundingClientRect().width || 800, mob = MOB.matches, h = mob ? 46 : 56, m = { l: 6, r: 6, t: 5, b: 15 };
     svg.attr('viewBox', `0 0 ${w} ${h}`).selectAll('*').remove();
     const oni = D.modes.monthly.ONI || D.modes.monthly[Object.keys(D.modes.monthly)[0]];
     const x = d3.scaleLinear().domain([YEARS[0], YEARS[Y - 1] + 1]).range([m.l, w - m.r]), y = d3.scaleLinear().domain([-2.8, 2.8]).range([h - m.b, m.t]);
     const g = svg.append('g');
     for (const v of [-2, -1, 1, 2]) g.append('line').attr('x1', m.l).attr('x2', w - m.r).attr('y1', y(v)).attr('y2', y(v)).attr('stroke', '#F0F1F3');
     g.append('line').attr('x1', m.l).attr('x2', w - m.r).attr('y1', y(0)).attr('y2', y(0)).attr('stroke', '#D1D5DB');
-    if (!mob) for (const v of [-2, 0, 2]) g.append('text').attr('x', m.l - 5).attr('y', y(v) + 3).attr('text-anchor', 'end').text(v > 0 ? '+' + v : v);
-    if (!mob) g.append('text').attr('x', m.l - 28).attr('y', y(0) + 3).attr('text-anchor', 'end').text(oni ? 'ONI' : '');
     if (oni) { const bw = Math.max(0.6, (x(1) - x(0)) / 12 - 0.2); oni.v.forEach((v, k) => { if (v == null) return; const yr = oni.y0 + (oni.m0 - 1 + k) / 12; if (yr < YEARS[0] || yr >= YEARS[Y - 1] + 1) return; g.append('rect').attr('x', x(yr)).attr('width', bw).attr('y', v >= 0 ? y(v) : y(0)).attr('height', Math.abs(y(v) - y(0))).attr('fill', v >= 0.5 ? '#C0392B' : v <= -0.5 ? '#2F5D8C' : '#C9CED6'); }); }
-    const step = mob ? 10 : w < 700 ? 5 : 2; for (let yr = Math.ceil(YEARS[0] / step) * step; yr <= YEARS[Y - 1]; yr += step) g.append('text').attr('x', x(yr + 0.5)).attr('y', h - 3).attr('text-anchor', 'middle').text(yr);
-    const yr = YEARS[S.yi]; g.append('rect').attr('x', x(yr)).attr('width', x(yr + 1) - x(yr)).attr('y', m.t - 4).attr('height', h - m.b - m.t + 8).attr('fill', 'rgba(200,64,78,.10)').attr('stroke', '#C8404E').attr('stroke-width', 1);
+    const step = w < 520 ? 10 : 5; for (let yr = Math.ceil(YEARS[0] / step) * step; yr <= YEARS[Y - 1]; yr += step) if (Math.abs(x(yr) - x(YEARS[S.yi])) > 32) g.append('text').attr('x', x(yr + 0.5)).attr('y', h - 3).attr('text-anchor', 'middle').text(yr);
+    const yr = YEARS[S.yi]; g.append('rect').attr('x', x(yr)).attr('width', x(yr + 1) - x(yr)).attr('y', m.t - 4).attr('height', h - m.b - m.t + 8).attr('fill', 'rgba(200,64,78,.10)').attr('stroke', '#C8404E').attr('stroke-width', 1); g.append('text').attr('class', 'cur').attr('x', Math.max(18, Math.min(w - 18, x(yr + 0.5)))).attr('y', h - 3).attr('text-anchor', 'middle').text(yr);
+    $('#tl').setAttribute('aria-valuemin', YEARS[0]); $('#tl').setAttribute('aria-valuemax', YEARS[Y - 1]); $('#tl').setAttribute('aria-valuenow', yr);
     const set = ev => { const r = $('#tl').getBoundingClientRect(), px = (ev.clientX - r.left) / r.width * w, v = Math.floor(x.invert(px)), yi = Math.max(0, Math.min(Y - 1, v - YEARS[0])); if (yi !== S.yi) { S.yi = yi; renderAll(); } };
     const el = $('#tl'); el.onpointerdown = ev => { el.setPointerCapture(ev.pointerId); set(ev); el.onpointermove = set; }; el.onpointerup = el.onpointercancel = () => { el.onpointermove = null; };
-    $('#seasons').innerHTML = SEAS.map((s, i) => `<button data-s="${i}" aria-pressed="${S.si === i}">${esc(lab(mob ? 'seasonShort' : 'season', s))}</button>`).join('');
+    $('#seasons').innerHTML = SEAS.map((s, i) => `<button data-s="${i}" aria-pressed="${S.si === i}">${esc(lab('seasonShort', s))}</button>`).join('');
     $('#seasons').querySelectorAll('button').forEach(b => (b.onclick = () => { S.si = +b.dataset.s; renderAll(); }));
-    $('#play').textContent = S.playing ? t('pause') : t('play'); $('#playm').innerHTML = `<svg class="ico" viewBox="0 0 14 14" aria-hidden="true"><path d="${S.playing ? 'M3 2h3v10H3zM8 2h3v10H8z' : 'M3 1.5v11l9-5.5z'}"/></svg>`; $('#playm').setAttribute('aria-label', S.playing ? t('pause') : t('play'));
+    $('#play').innerHTML = `<svg viewBox="0 0 14 14" aria-hidden="true"><path d="${S.playing ? 'M3 2h3v10H3zM8 2h3v10H8z' : 'M3.500 1.500v11l9-5.500z'}"/></svg>`; $('#play').setAttribute('aria-label', S.playing ? t('pause') : t('play'));
     $('#ynow').textContent = YEARS[S.yi]; $('#yprev').disabled = S.yi === 0; $('#ynext').disabled = S.yi === Y - 1;
-    $('#mapbtn').textContent = t(document.body.classList.contains('nomap') ? 'map_show' : 'map_hide');
-    $('#timelbl').textContent = t('counts', { u: N, r: D.rules.length, e: D.events.length, c: D.cases.length });
-    let h2 = '';
-    if (S.ui >= 0) { const u = U[S.ui], row = (arr, r, lbl) => `<span class="sl" title="${esc(lbl)}">${esc(lbl)}</span><div class="cells">${YEARS.map((yy, k) => `<i data-y="${k}" class="${k === S.yi ? 'cur' : ''}" title="${yy}" style="background:${zc(arr[sx(S.ui, k, S.si)], r)}"></i>`).join('')}</div>`;
-      h2 = row(z1, R.tz, u.t === 'T' ? t('temp') : t('sst')) + (u.t === 'T' ? row(z2, R.pz, t('precip')) : '') + (HAS_MIC ? row(z3, R.micz, u.t === 'T' ? t('mica_s') : t('chl')) : ''); }
-    if (S.ui >= 0) h2 = `<span class="su">${esc(pick(U[S.ui].zh, U[S.ui].en))}</span>` + h2;
-    $('#strips').innerHTML = h2; $('#strips').querySelectorAll('i').forEach(c => (c.onclick = () => { S.yi = +c.dataset.y; renderAll(); }));
+  }
+  function strips(i) { // every year of this unit, one row per variable
+    const u = U[i], row = (arr, r, lbl) => `<span class="sl">${esc(lbl)}</span><div class="cells">${YEARS.map((yy, k) => `<i data-y="${k}" class="${k === S.yi ? 'cur' : ''}" title="${yy}" style="background:${zc(arr[sx(i, k, S.si)], r)}"></i>`).join('')}</div>`;
+    return `<div id="strips">${row(z1, R.tz, u.t === 'T' ? t('temp') : t('sst'))}${u.t === 'T' ? row(z2, R.pz, t('precip')) : ''}${HAS_MIC ? row(z3, R.micz, u.t === 'T' ? t('mica_s') : t('chl')) : ''}<span class="yrs"><span>${YEARS[0]}</span><span>${YEARS[Y - 1]}</span></span></div><div class="note">${esc(t('strip_note'))}</div>`;
   }
   let timer = 0;
   $('#play').onclick = () => { S.playing = !S.playing; clearInterval(timer); if (S.playing) timer = setInterval(() => { S.yi = (S.yi + 1) % Y; renderAll(); }, 900); renderTime(); };
-  $('#playm').onclick = () => $('#play').click();
   $('#yprev').onclick = () => { if (S.yi > 0) { S.yi--; renderAll(); } }; $('#ynext').onclick = () => { if (S.yi < Y - 1) { S.yi++; renderAll(); } };
   window.addEventListener('keydown', e => { if (/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) return; if (e.key === 'ArrowLeft' && S.yi > 0) { S.yi--; renderAll(); } if (e.key === 'ArrowRight' && S.yi < Y - 1) { S.yi++; renderAll(); } });
 
   // ---------- panes ----------
-  function setTab(id) { S.tab = id; document.body.dataset.tab = id; document.querySelectorAll('.tabs button').forEach(b => b.setAttribute('aria-selected', b.dataset.tab === id)); for (const p of ['unit', 'food', 'mic', 'case', 'src', 'proj']) $('#pane-' + p).hidden = p !== id; }
-  document.querySelectorAll('.tabs button').forEach(b => (b.onclick = () => { const was = S.tab; setTab(b.dataset.tab); cardTop(); if (S.tab === 'mic') { S.layer = 'micz'; if (S.ui >= 0 && was === 'unit') S.mr = U[S.ui].t; } if (S.tab === 'mic' || was === 'mic') renderAll(); else renderPane(); }));
   function climo(u) {
     const c = u.clim || {}, w = 372, h = 112, m = { l: 30, r: 34, t: 8, b: 16 }, line = u.t === 'T' ? c.t : c.sst, bars = u.t === 'T' ? c.p : null;
     if (!line && !bars) return '';
@@ -371,60 +429,101 @@
     return h;
   }
   const cpl = n => `<span class="cp" title="${esc(t('coupling'))}">${esc(t('coupling'))} <b>${'●'.repeat(+n || 0)}${'○'.repeat(3 - (+n || 0))}</b></span>`;
+  // one line per trait: which way the fired rules point; own rules win over category rules, opposite rules cancel out
+  function dirsOf(rules, max) {
+    const by = new Map(); for (const x of rules) { if (x.r.dir === 'no_effect' || x.r.trait === 'other') continue; const o = by.get(x.r.trait) || by.set(x.r.trait, []).get(x.r.trait); o.push(x); }
+    const out = [...by].map(([tr, xs]) => { const own = xs.filter(x => x.spec), u = own.length ? own : xs, up = u.some(x => x.r.dir === 'increase'), dn = u.some(x => x.r.dir === 'decrease'); return [tr, up && !dn ? 'increase' : dn && !up ? 'decrease' : up ? 'mixed' : u[0].r.dir]; });
+    const h = out.slice(0, max).map(([tr, d]) => `<span class="${d === 'increase' || d === 'decrease' ? d : 'other'}" title="${esc((I.dir[d] || ['', ''])[L()])}">${esc(lab('trait', tr))} ${(I.dir[d] || ['', '', ''])[2]}</span>`).join('');
+    return out.length ? `<div class="dirs">${h}${out.length > max ? `<span class="other">${esc(t('n_traits', { n: out.length - max }))}</span>` : ''}</div>` : '';
+  }
+  function foodsIn(i, yi) { // registered foods of this unit with the rules this year fires
+    const byC = new Map(); for (const k of PL_BY.get(i) || []) { const p = D.places[k]; (byC.get(p.c) || byC.set(p.c, []).get(p.c)).push(p); }
+    return [...byC].map(([cid, ps]) => { const c = COM.get(cid); return c && { c, ps, fr: firedRules(cid, triggers(i, yi, ps.map(p => p.win).find(w => w && w.length) || null)) }; }).filter(Boolean).sort((a, b) => (b.fr.length > 0) - (a.fr.length > 0) || b.c.coupling - a.c.coupling || b.fr.length - a.fr.length);
+  }
+  const wire = (el, again) => {
+    el.querySelectorAll('[data-more]').forEach(bn => (bn.onclick = e => { e.stopPropagation(); S.open[bn.dataset.more] = !S.open[bn.dataset.more]; again(); }));
+    el.querySelectorAll('[data-com]').forEach(x => (x.onclick = () => { S.com = x.dataset.com; S.ui = -1; openPane('food'); }));
+    el.querySelectorAll('[data-goto]').forEach(x => (x.onclick = () => { const ui = +x.dataset.goto; if (ui >= 0) pickUnit(ui, null, true); }));
+    el.querySelectorAll('#strips i').forEach(c => (c.onclick = () => { S.yi = +c.dataset.y; renderAll(); }));
+  };
+  const evRow = e => `<div class="ev"><b>${esc(pick(e.zh, e.en))}</b> <span class="ty">${esc(lab('etype', e.type))} · ${esc(lab('cause', e.cause))}${e.mag ? ' · ' + esc(e.mag) : ''}</span><div class="note">${esc(pick(e.food_zh || e.sum_zh, e.sum_en))} ${e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(t('source'))}</a>` : ''}</div></div>`;
   function renderUnit() {
-    const el = $('#pane-unit'); if (S.ui < 0) { el.innerHTML = `<div class="empty">${esc(t('pick_unit'))}</div><div class="caveat">${esc(t('caveat'))}</div>`; return; }
-    const i = S.ui, u = U[i], b = u.base || {}, yr = YEARS[S.yi];
-    let h = `<p class="uname">${esc(pick(u.zh, u.en))}</p><p class="uname2">${esc(L() === 0 ? u.en : u.zh || '')}</p><div class="meta"><span><code>${esc(u.id)}</code></span><span>${esc(u.t === 'T' ? pick((D.biomes[u.biome] || {}).zh, (D.biomes[u.biome] || {}).en) : pick(u.prov_zh, u.prov) || t('marine'))}</span><span>${esc(pick(u.realm_zh, u.realm_en))}</span>${u.area ? `<span>${esc(t('area'))} ${d3.format(',.0f')(u.area)} ${esc(t('km2'))}</span>` : ''}</div>`;
-    const MICK = u.t === 'T' ? ['mic_biomass_c', 'fungi_bacteria_ratio', 'mycorrhiza_dominant', 'fungal_richness_am', 'fungal_richness_ecm', 'n_fixation_rate', 'soil_respiration_ann', 'mic_activity_mean', 'mic_season_amp'] : ['chl_mean', 'chl_seasonal_amp', 'bloom_month'];
-    const mick = MICK.filter(k => b[k] != null);
-    const keys = (u.t === 'T' ? ['t_mean_ann', 't_warmest_month', 't_coldest_month', 'dtr_mean', 'p_ann', 'p_driest_month', 'aridity_index', 'elev_mean', 'elev_max', 'koppen_dominant', 'soil_ph', 'soil_soc', 'soil_clay', 'soil_sand', 'soil_n', 'cropland_share', 'pasture_share', 'tree_cover_share'] : ['sst_mean_ann', 'sst_warmest_month', 'sst_coldest_month', 'depth_mean', 'shelf_share', 'salinity', 'o2_surface', 'nitrate_surface']).filter(k => b[k] != null);
-    h += `<div class="sec"><h3>${esc(t('s_default'))}<small>${esc(t('s_default_sub'))}</small></h3>${climo(u)}<dl class="kv grid2" style="margin-top:6px">` + keys.map(k => { const d = I.base[k] || [k, k, '', 1], v = d[3] < 0 ? b[k] : (+b[k]).toFixed(d[3]); return `<div style="display:contents"><dt>${esc(d[L()])}</dt><dd>${esc(v)}${d[2] ? ' ' + esc(d[2]) : ''}</dd></div>`; }).join('') + '</dl></div>';
-    h += `<div class="sec"><h3>${esc(t('s_state'))} · ${yr}<small>${esc(t('s_state_sub'))}</small></h3><div class="st"><span class="h"></span><span class="h">${esc(u.t === 'T' ? t('temp') : t('sst'))}</span><span class="h">${esc(u.t === 'T' ? t('precip') : '')}</span>` + SEAS.map((s, si) => `<span>${esc(lab('seasonShort', s))}</span>${zbar(i, S.yi, si, 1)}${u.t === 'T' ? zbar(i, S.yi, si, 2) : '<span></span>'}`).join('') + '</div>';
-    wetLimb = !!u.wetlimb;
-    const tr = triggers(i, S.yi, null), tk = Object.keys(tr);
-    h += `<div style="margin-top:8px">${tk.length ? tk.map(k => trigChip(k, tr[k])).join('') : `<span class="chip">${esc(t('near_normal'))}</span>`}</div></div>`;
-    const hasMicZ = (() => { for (let si = 0; si < NS; si++) if (z3[sx(i, S.yi, si)] !== -128) return true; return false; })();
-    const fmk = FM_BY.get(i) || [];
-    if (mick.length || hasMicZ || fmk.length) {
-      h += `<div class="sec"><h3>${esc(t('s_microbe'))}<small>${esc(t('s_microbe_sub'))}</small></h3>`;
-      if (mick.length) h += `<dl class="kv grid2">` + mick.map(k => { const d = I.base[k] || [k, k, '', 2], raw = b[k], v = (k === 'mycorrhiza_dominant' || k === 'bloom_month') ? raw : (+raw).toFixed(d[3] < 0 ? 0 : d[3]); return `<div style="display:contents"><dt>${esc(d[L()])}${(u.micev || {})[k] ? ` <span class="grade" title="${esc(lab('micevfull', (u.micev || {})[k]))}">${esc(lab('micev2', (u.micev || {})[k]))}</span>` : ''}</dt><dd>${esc(v)}${d[2] ? ' ' + esc(d[2]) : ''}</dd></div>`; }).join('') + '</dl>';
-      if (u.wetlimb) h += `<div class="note" style="margin-bottom:6px">${esc(t('wetlimb_note'))}</div>`;
-      if (hasMicZ) h += `<div class="st" style="margin-top:8px;grid-template-columns:52px 1fr"><span class="h"></span><span class="h">${esc(u.t === 'T' ? t('mica') : t('chl'))}</span>` + SEAS.map((s, si) => `<span>${esc(lab('seasonShort', s))}</span>${zbar(i, S.yi, si, 3)}`).join('') + `</div><div class="note" style="margin-top:4px">${esc(u.t === 'T' ? t('mica_note') : t('chl_note'))}</div>`;
-      if (fmk.length) h += `<div style="margin-top:8px">` + listWithMore(fermGroups(fmk), 'fm', 2) + '</div>';
-      h += '</div>';
-    }
-    const tel = D.tele.map((x, k) => k).filter(k => { const x = D.tele[k]; return x.act && x.act[S.yi] && x.bbox && u.lon >= x.bbox[0] && u.lon <= x.bbox[2] && u.lat >= x.bbox[1] && u.lat <= x.bbox[3]; });
-    if (tel.length) h += `<div class="sec"><h3>${esc(t('s_modes'))}</h3>` + tel.map(k => { const x = D.tele[k]; return `<div class="ev"><span class="chip ${esc(x.effect)}">${esc(lab('effect', x.effect))}</span>${esc(x.index)} · ${esc(pick(x.sum_zh, x.sum_en))}</div>`; }).join('') + '</div>';
+    const el = $('#pane-unit'), i = S.ui; if (i < 0) { el.innerHTML = ''; return; }
+    const u = U[i], b = u.base || {}, yr = YEARS[S.yi], land = u.t === 'T'; wetLimb = !!u.wetlimb;
+    let h = `<p class="uname">${esc(pick(u.zh, u.en))}</p><p class="uname2">${esc(land ? pick((D.biomes[u.biome] || {}).zh, (D.biomes[u.biome] || {}).en) : t('marine') + ' · ' + pick(u.realm_zh, u.realm_en))}${L() === 0 ? ' · ' + esc(u.en) : ''}</p>`;
+    // conclusion first: what this year does to the foods grown here
+    const tr = triggers(i, S.yi, null), tk = Object.keys(tr), fs = foodsIn(i, S.yi), hot = fs.filter(f => f.fr.length), calm = fs.filter(f => !f.fr.length);
+    h += `<div class="lead"><b>${esc(!hasState(i, S.yi) ? t('m_nodata') : !fs.length ? t('no_foods') : hot.length ? t('u_lead', { y: yr, n: fs.length, m: hot.length }) : t('u_calm', { y: yr, n: fs.length }))}</b></div>`;
+    h += `<div class="chips">${tk.length ? tk.map(k => trigChip(k, tr[k])).join('') : `<span class="chip">${esc(t('near_normal'))}</span>`}</div>`;
+    const frow = ({ c, ps, fr }) => `<details class="food" data-d="f-${esc(c.id)}" ${S.open['d-f-' + c.id] ? 'open' : ''}><summary><div><span class="fn">${esc(pick(c.zh, c.en))}</span>${dirsOf(fr, 4)}</div></summary><div class="note" style="margin-top:6px">${esc(ps.map(p => pick(p.zh, p.en)).join(L() === 0 ? '、' : ', '))}${pick(c.win_zh, c.win_en) ? ' · ' + esc(t('window')) + ' ' + esc(pick(c.win_zh, c.win_en)) : ''}</div><div>${cpl(c.coupling)}</div>${listWithMore(fr.map(ruleHTML), 'f-' + c.id, 3)}<button class="more" data-com="${esc(c.id)}">${esc(t('all_places'))}</button></details>`;
+    const cut1 = S.open.foods ? hot.length : 6;
+    h += `<div style="margin-top:8px">${hot.slice(0, cut1).map((f, k) => (k < 3 ? frow(f) : `<div class="xtra">${frow(f)}</div>`)).join('')}${hot.length > 6 ? `<button class="more xtra" data-more="foods">${esc(S.open.foods ? t('show_less') : t('show_more', { n: hot.length - 6 }))}</button>` : ''}</div>`;
+    if (calm.length) h += `<div class="quiet xtra">${esc(t('calm_foods'))} ${esc(calm.map(f => pick(f.c.zh, f.c.en)).join(L() === 0 ? '、' : ', '))}</div>`;
+    if (fs.length) h += `<div class="note xtra">${esc(t('caveat'))}</div>`;
+    // state this year
+    h += fold('state', t('s_state') + ' · ' + yr, t('s_state_sub'), `<div class="st"><span class="h"></span><span class="h">${esc(land ? t('temp') : t('sst'))}</span><span class="h">${esc(land ? t('precip') : '')}</span>` + SEAS.map((q, si) => `<span>${esc(lab('seasonShort', q))}</span>${zbar(i, S.yi, si, 1)}${land ? zbar(i, S.yi, si, 2) : '<span></span>'}`).join('') + '</div>', !fs.length);
+    h += fold('hist', t('s_hist'), lab('season', SEAS[S.si]), strips(i), !fs.length);
     const evs = EV_BY.get(i + '|' + yr) || [];
-    h += `<div class="sec"><h3>${esc(t('s_events'))} · ${yr}</h3>` + (evs.length ? listWithMore(evs.map(k => { const e = D.events[k]; return `<div class="ev"><b>${esc(pick(e.zh, e.en))}</b> <span class="ty">${esc(lab('etype', e.type))} · ${esc(lab('cause', e.cause))}${e.mag ? ' · ' + esc(e.mag) : ''}</span><div class="note">${esc(pick(e.food_zh || e.sum_zh, e.sum_en))} ${e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(t('source'))}</a>` : ''}</div></div>`; }), 'ev', 4) : `<div class="empty">${esc(t('no_events'))}</div>`) + '</div>';
-    const pls = PL_BY.get(i) || [], byC = new Map(); for (const k of pls) { const p = D.places[k]; (byC.get(p.c) || byC.set(p.c, []).get(p.c)).push(p); }
-    h += `<div class="sec"><h3>${esc(t('s_foods'))} · ${yr}</h3>`;
-    if (!byC.size) h += `<div class="empty">${esc(t('no_foods'))}</div>`;
-    wetLimb = !!u.wetlimb;
-    for (const [cid, ps] of byC) { const c = COM.get(cid); if (!c) continue; const win = ps.map(p => p.win).find(w => w && w.length) || null, trc = triggers(i, S.yi, win), fr = firedRules(cid, trc);
-      h += `<div class="food"><div class="fh" data-com="${esc(cid)}"><span><span class="fn">${esc(pick(c.zh, c.en))}</span> <span class="fl">${esc(c.latin || '')}</span></span>${cpl(c.coupling)}</div><div class="note">${esc(ps.map(p => pick(p.zh, p.en)).join(L() === 0 ? '、' : ', '))}${pick(c.win_zh, c.win_en) ? ' · ' + esc(t('window')) + ' ' + esc(pick(c.win_zh, c.win_en)) : ''}</div>`
-        + (fr.length ? listWithMore(fr.map(ruleHTML), 'f-' + cid, 3) : `<div class="empty">${esc(t('no_fired'))}</div>`) + '</div>'; }
-    h += `<div class="caveat">${esc(t('caveat'))}</div></div>`;
-    el.innerHTML = h;
-    el.querySelectorAll('[data-more]').forEach(bn => (bn.onclick = () => { S.open[bn.dataset.more] = !S.open[bn.dataset.more]; renderUnit(); }));
-    el.querySelectorAll('[data-com]').forEach(x => (x.onclick = () => { S.com = x.dataset.com; setTab('food'); renderPane(); redraw(); }));
+    if (evs.length) h += fold('ev', t('s_events') + ' · ' + yr, evs.length, listWithMore(evs.map(k => evRow(D.events[k])), 'ev', 4));
+    const MICK = land ? ['mic_biomass_c', 'fungi_bacteria_ratio', 'mycorrhiza_dominant', 'fungal_richness_am', 'fungal_richness_ecm', 'n_fixation_rate', 'soil_respiration_ann', 'mic_activity_mean', 'mic_season_amp'] : ['chl_mean', 'chl_seasonal_amp', 'bloom_month'];
+    const mick = MICK.filter(k => b[k] != null);
+    const keys = (land ? ['t_mean_ann', 't_warmest_month', 't_coldest_month', 'dtr_mean', 'p_ann', 'p_driest_month', 'aridity_index', 'elev_mean', 'elev_max', 'koppen_dominant', 'soil_ph', 'soil_soc', 'soil_clay', 'soil_sand', 'soil_n', 'cropland_share', 'pasture_share', 'tree_cover_share'] : ['sst_mean_ann', 'sst_warmest_month', 'sst_coldest_month', 'depth_mean', 'shelf_share', 'salinity', 'o2_surface', 'nitrate_surface']).filter(k => b[k] != null);
+    h += fold('base', t('s_default'), t('s_default_sub'), `<div class="meta" style="margin-bottom:6px"><code>${esc(u.id)}</code><span>${esc(pick(u.realm_zh, u.realm_en))}</span>${u.area ? `<span>${d3.format(',.0f')(u.area)} ${esc(t('km2'))}</span>` : ''}</div>${climo(u)}<dl class="kv grid2" style="margin-top:6px">` + keys.map(k => { const d = I.base[k] || [k, k, '', 1], v = d[3] < 0 ? b[k] : (+b[k]).toFixed(d[3]); return `<div style="display:contents"><dt>${esc(d[L()])}</dt><dd>${esc(v)}${d[2] ? ' ' + esc(d[2]) : ''}</dd></div>`; }).join('') + '</dl>');
+    const hasMicZ = (() => { for (let si = 0; si < NS; si++) if (z3[sx(i, S.yi, si)] !== -128) return true; return false; })(), fmk = FM_BY.get(i) || [];
+    if (mick.length || hasMicZ || fmk.length) {
+      let q = '';
+      if (hasMicZ) q += `<div class="st" style="grid-template-columns:52px 1fr"><span class="h"></span><span class="h">${esc(land ? t('mica') : t('chl'))}</span>` + SEAS.map((x, si) => `<span>${esc(lab('seasonShort', x))}</span>${zbar(i, S.yi, si, 3)}`).join('') + `</div><div class="note" style="margin:4px 0 8px">${esc(land ? t('mica_note') : t('chl_note'))}</div>`;
+      if (u.wetlimb) q += `<div class="note" style="margin-bottom:6px">${esc(t('wetlimb_note'))}</div>`;
+      if (mick.length) q += `<dl class="kv grid2">` + mick.map(k => { const d = I.base[k] || [k, k, '', 2], raw = b[k], v = (k === 'mycorrhiza_dominant' || k === 'bloom_month') ? raw : (+raw).toFixed(d[3] < 0 ? 0 : d[3]); return `<div style="display:contents"><dt>${esc(d[L()])}${(u.micev || {})[k] ? ` <span class="grade" title="${esc(lab('micevfull', (u.micev || {})[k]))}">${esc(lab('micev2', (u.micev || {})[k]))}</span>` : ''}</dt><dd>${esc(v)}${d[2] ? ' ' + esc(d[2]) : ''}</dd></div>`; }).join('') + '</dl>';
+      if (fmk.length) q += `<div style="margin-top:8px">` + listWithMore(fermGroups(fmk), 'fm', 2) + '</div>';
+      h += fold('mic', t('s_microbe'), t('s_microbe_sub'), q);
+    }
+    const tel = D.tele.filter(x => x.act && x.act[S.yi] && x.bbox && u.lon >= x.bbox[0] && u.lon <= x.bbox[2] && u.lat >= x.bbox[1] && u.lat <= x.bbox[3]);
+    if (tel.length) h += fold('tele', t('s_modes'), tel.length, tel.map(x => `<div class="ev"><span class="chip ${esc(x.effect)}">${esc(lab('effect', x.effect))}</span>${esc(x.index)} · ${esc(pick(x.sum_zh, x.sum_en))}</div>`).join(''));
+    el.innerHTML = h; wire(el, renderUnit);
+  }
+  function renderEvent() {
+    const el = $('#pane-event'), e = D.events[S.ev]; if (!e) { el.innerHTML = ''; return; }
+    const when = [e.start || e.y0, e.end && e.end !== e.start ? e.end : ''].filter(Boolean).join(' – '), us = (e.units || []).map(x => uidx.get(x)).filter(x => x != null);
+    el.innerHTML = `<p class="uname">${esc(pick(e.zh, e.en))}</p><p class="uname2">${esc(lab('etype', e.type))} · ${esc(lab('cause', e.cause))} · ${esc(when)}</p>`
+      + (L() === 0 && e.food_zh ? `<div class="lead"><b>${esc(t('ev_food'))}</b></div><div class="ev" style="border:0">${esc(e.food_zh)}</div>` : '') + `<div class="ev">${esc(pick(e.sum_zh, e.sum_en))}${e.mag ? `<div class="ty">${esc(e.mag)}</div>` : ''}${e.url ? `<div><a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(t('source'))}</a></div>` : ''}</div>`
+      + (us.length ? fold('eu', t('ev_units'), us.length, us.map(x => `<button class="frow" data-goto="${x}"><b>${esc(pick(U[x].zh, U[x].en))}</b></button>`).join(''), true) : '');
+    wire(el, renderEvent);
+  }
+  // ---------- foods: ranked by how much this year pushes their places ----------
+  const impMemo = new Map();
+  function impact(yi) {
+    if (impMemo.has(yi)) return impMemo.get(yi);
+    const by = d3.group(D.places, p => p.c), out = D.commodities.map(c => { const ps = by.get(c.id) || []; let a = 0, z = 0, n = 0; const seen = new Map();
+      for (const p of ps) { const ui = uidx.get(p.unit); if (ui == null || !hasState(ui, yi)) continue; n++; const fr = firedRules(c.id, triggers(ui, yi, p.win)).filter(x => !/^(el_nino|la_nina|iod_)/.test(x.r.tv)); if (!fr.length) continue; a++; const tr = triggers(ui, yi, p.win); z += d3.max(fr, x => Math.abs((tr[x.r.tv] || {}).z || 1.5)); fr.forEach(x => seen.set(x.k, x)); }
+      return { c, n, a, z: a ? z / a : 0, score: a / (n + 2) * (a ? z / a : 0), fr: [...seen.values()].sort((p, q) => q.spec - p.spec) }; }).sort((p, q) => q.score - p.score);
+    impMemo.set(yi, out); return out;
+  }
+  function foodList() {
+    const q = norm(S.fq.trim()), all = impact(S.yi).filter(x => (!S.fcat || x.c.cat === S.fcat) && (!q || norm(x.c.zh + '|' + x.c.en + '|' + x.c.latin).includes(q))), free = !q && !S.fcat, show = free && !S.all ? all.filter(x => x.a).slice(0, 12) : all;
+    $('#flist').innerHTML = (free ? `<div class="lead"><b>${esc(t('f_top', { y: YEARS[S.yi] }))}</b>${esc(t('f_how'))}</div>` : '') + (show.length ? show.map(x => `<button class="frow" data-com="${esc(x.c.id)}"><div class="r1"><span><b>${esc(pick(x.c.zh, x.c.en))}</b> <small>${esc(lab('cat', x.c.cat))}</small></span><span class="n">${esc(x.n ? t('f_n', { a: x.a, n: x.n }) : '·')}</span></div>${dirsOf(x.fr, 3)}</button>`).join('') : `<div class="empty">${esc(t('q_none'))}</div>`) + (free ? `<button class="more" id="fall">${esc(S.all ? t('show_less') : t('f_all', { n: D.commodities.length }))}</button>` : '');
+    wire($('#flist'), foodList); const fa = $('#fall'); if (fa) fa.onclick = () => { S.all = !S.all; foodList(); };
   }
   function renderFood() {
-    const el = $('#pane-food'), cats = d3.group(D.commodities, c => c.cat);
-    let h = `<select class="sel" id="comsel" aria-label="${esc(t('choose_food'))}"><option value="">${esc(t('choose_food'))}</option>` + [...cats].map(([k, cs]) => `<optgroup label="${esc(lab('cat', k))}">` + cs.map(c => `<option value="${esc(c.id)}" ${S.com === c.id ? 'selected' : ''}>${esc(pick(c.zh, c.en))}</option>`).join('') + '</optgroup>').join('') + '</select>';
-    const c = COM.get(S.com);
-    if (!c) h += `<div class="empty">${esc(t('food_hint'))}</div>`;
-    else { const m = D.rmap[c.id] || { s: [], c: [] }, pls = D.places.filter(p => p.c === c.id);
-      h += `<div class="sec" style="border-top:0"><p class="uname">${esc(pick(c.zh, c.en))}</p><p class="uname2"><i>${esc(c.latin || '')}</i> · ${esc(lab('cat', c.cat))} · ${esc(lab('sys', c.sys))}</p>${cpl(c.coupling)}<dl class="kv" style="grid-template-columns:auto 1fr;margin-top:8px"><dt>${esc(t('window'))}</dt><dd style="font-family:var(--sans);text-align:left">${esc(pick(c.win_zh, c.win_en))}</dd><dt>${esc(t('why'))}</dt><dd style="font-family:var(--sans);text-align:left">${esc(c.why_zh || '')}</dd></dl></div>`;
-      h += `<div class="sec"><h3>${esc(t('places'))} · ${YEARS[S.yi]}<small>${esc(t('nplaces', { n: pls.length }))}</small></h3>` + listWithMore(pls.map(p => { const ui = uidx.get(p.unit), tr = ui != null ? triggers(ui, S.yi, p.win) : {}, tk = Object.keys(tr); wetLimb = ui != null && !!U[ui].wetlimb; return `<div class="ev" data-goto="${ui ?? -1}" style="cursor:pointer"><b>${esc(pick(p.zh, p.en))}</b> <span class="ty">${esc(p.iso || '')}${ui != null ? ' · ' + esc(pick(U[ui].zh, U[ui].en)) : ''}</span><div>${tk.length ? tk.map(k => trigChip(k, tr[k])).join('') : `<span class="chip">${esc(t('near_normal'))}</span>`}</div></div>`; }), 'pl', 8) + '</div>';
-      const all = m.s.map(k => ({ k, r: D.rules[k], spec: true })).concat(m.c.map(k => ({ k, r: D.rules[k], spec: false })));
-      h += `<div class="sec"><h3>${esc(t('rules_all'))}<small>${esc(t('nrules', { n: all.length }))}</small></h3>` + (all.length ? listWithMore(all.map(ruleHTML), 'ra', 6) : `<div class="empty">·</div>`) + '</div>';
-      const fk = FERM.map((f, k) => k).filter(k => FERM[k].c === c.id);
-      if (fk.length) h += `<div class="sec"><h3>${esc(t('s_ferment'))}<small>${esc(t('nferm', { n: fk.length }))}</small></h3>` + listWithMore(fermGroups(fk), 'fmc', 3) + '</div>'; }
-    el.innerHTML = h;
-    $('#comsel').onchange = e => { S.com = e.target.value; S.open = {}; renderFood(); redraw(); };
-    el.querySelectorAll('[data-more]').forEach(bn => (bn.onclick = () => { S.open[bn.dataset.more] = !S.open[bn.dataset.more]; renderFood(); }));
-    el.querySelectorAll('[data-goto]').forEach(x => (x.onclick = () => { const ui = +x.dataset.goto; if (ui >= 0) { S.ui = ui; setTab('unit'); renderAll(); } }));
+    const el = $('#pane-food'), c = COM.get(S.com);
+    if (!c) {
+      const cats = [...new Set(D.commodities.map(x => x.cat))];
+      if (!$('#fq') || el.dataset.l !== S.lang) { el.dataset.l = S.lang;
+        el.innerHTML = `<div class="fbar"><input class="sel" id="fq" type="text" inputmode="search" autocomplete="off" placeholder="${esc(t('f_find'))}" aria-label="${esc(t('f_find'))}"><select class="sel" id="fcat" aria-label="${esc(t('all_cats'))}"><option value="">${esc(t('all_cats'))}</option>${cats.map(k => `<option value="${esc(k)}">${esc(lab('cat', k))}</option>`).join('')}</select></div><div id="flist"></div>`;
+        $('#fq').value = S.fq; $('#fcat').value = S.fcat; $('#fq').oninput = e => { S.fq = e.target.value; foodList(); }; $('#fcat').onchange = e => { S.fcat = e.target.value; foodList(); }; }
+      foodList(); return;
+    }
+    const m = D.rmap[c.id] || { s: [], c: [] }, im = impact(S.yi).find(x => x.c === c), yr = YEARS[S.yi];
+    const pls = D.places.filter(p => p.c === c.id).map(p => { const ui = uidx.get(p.unit), tr = ui != null ? triggers(ui, S.yi, p.win) : {}; return { p, ui, tr, fr: ui != null ? firedRules(c.id, tr) : [] }; }).sort((a, b) => b.fr.length - a.fr.length);
+    let h = `<button class="back" id="fback">‹ ${esc(t('f_back'))}</button><p class="uname">${esc(pick(c.zh, c.en))}</p><p class="uname2"><i>${esc(c.latin || '')}</i> · ${esc(lab('cat', c.cat))}</p>`;
+    h += `<div class="lead"><b>${esc(!im.n ? t('f_nostate') : im.a ? t('f_lead', { y: yr, a: im.a, n: im.n }) : t('f_calm', { y: yr, n: im.n }))}</b></div>${dirsOf(im.fr, 6)}`;
+    h += `<div class="sec"><h3>${esc(t('places'))} · ${yr}<small>${esc(t('nplaces', { n: pls.length }))}</small></h3>` + listWithMore(pls.map(({ p, ui, tr, fr }) => { const tk = Object.keys(tr); wetLimb = ui != null && !!U[ui].wetlimb; return `<button class="frow" data-goto="${ui ?? -1}"><div class="r1"><b>${esc(pick(p.zh, p.en))}</b><small>${esc(p.iso || '')}</small></div>${dirsOf(fr, 3) || `<small>${esc(t('near_normal'))}</small>`}<div class="chips">${tk.filter(k => !tr[k].mode).slice(0, 3).map(k => trigChip(k, tr[k])).join('')}</div></button>`; }), 'pl', 6) + '</div>';
+    const all = m.s.map(k => ({ k, r: D.rules[k], spec: true })).concat(m.c.map(k => ({ k, r: D.rules[k], spec: false }))), fk = FERM.map((f, k) => k).filter(k => FERM[k].c === c.id);
+    h += fold('fwhy', t('f_about'), '', `${cpl(c.coupling)}<dl class="kv" style="grid-template-columns:auto 1fr;margin-top:8px"><dt>${esc(t('window'))}</dt><dd style="font-family:var(--sans);text-align:left">${esc(pick(c.win_zh, c.win_en))}</dd>${L() === 0 && c.why_zh ? `<dt>${esc(t('why'))}</dt><dd style="font-family:var(--sans);text-align:left">${esc(c.why_zh)}</dd>` : ''}</dl>`);
+    h += fold('frules', t('rules_all'), t('nrules', { n: all.length }), all.length ? listWithMore(all.map(ruleHTML), 'ra', 6) : `<div class="empty">·</div>`);
+    if (fk.length) h += fold('fferm', t('s_ferment'), t('nferm', { n: fk.length }), listWithMore(fermGroups(fk), 'fmc', 3));
+    el.dataset.l = ''; el.innerHTML = h + `<div class="caveat">${esc(t('caveat'))}</div>`; wire(el, renderFood);
+    $('#fback').onclick = () => { S.com = ''; openPane('food'); };
   }
 
   // ---------- microbial monitor (rules fixed in spec/预注册 菌群监测.md) ----------
@@ -481,7 +580,7 @@
     return `<div class="mper"><span></span><span class="h">${esc(t('m_al'))}</span><span class="h">${esc(t('m_ah'))}</span>${rows.map(x => `<span>${x.a}–${x.b} <small>${esc(t(x.k))}</small></span><span class="v">${x.lo.toFixed(1)}%</span><span class="v">${x.hi.toFixed(1)}%</span>`).join('')}</div>`;
   }
   function renderMic() {
-    const el = $('#pane-mic'), r = S.mr, yi = S.yi, si = S.si, o = monStat(r, yi, si), lq = latestQuarter(r), keep = el.scrollTop;
+    const el = $('#pane-mic'), r = S.mr, yi = S.yi, si = S.si, o = monStat(r, yi, si), lq = latestQuarter(r);
     const sig = r === 'T' ? t('mica') : t('chl'), seg = (v, k) => `<button data-mr="${v}" aria-pressed="${r === v}">${esc(t(k))}</button>`;
     let h = `<div class="mhead"><div><p class="uname">${esc(t('m_title'))}</p><p class="uname2">${esc(qName(yi, si))}</p></div><div class="seg">${seg('T', 'm_land')}${seg('M', 'm_sea')}</div></div>`;
     h += `<div class="mfresh"><span>${esc(sig)} <span class="grade">${esc(t(r === 'T' ? 'm_inferred' : 'm_observed'))}</span></span><button class="more" id="mlatest">${esc(t('m_latest'))} ${esc(YEARS[lq[0]] + ' ' + lab('seasonShort', SEAS[lq[1]]))}</button></div>`;
@@ -504,7 +603,7 @@
       if (S.ms === 'food') L1 = L1.filter(x => x.f); L1.sort(S.ms === 'long' ? (a, b) => doubtful(a.i, yi, si, a.k) - doubtful(b.i, yi, si, b.k) || (b.k || 0) - (a.k || 0) || Math.abs(b.z) - Math.abs(a.z) : (a, b) => Math.abs(b.z) - Math.abs(a.z) || (b.k || 0) - (a.k || 0));
       h += `<div class="sec"><h3>${esc(t('m_watch'))}<small>${L1.length}</small></h3><div class="seg" style="margin-bottom:4px">${['big', 'long', 'food'].map(k => `<button data-ms="${k}" aria-pressed="${S.ms === k}">${esc(t('m_s_' + k))}</button>`).join('')}</div>`
         + (L1.length ? listWithMore(L1.map(x => { const u = U[x.i], hi = x.z > 0, foods = [...new Set((PL_BY.get(x.i) || []).map(p => D.places[p].c))].map(c => COM.get(c)).filter(Boolean);
-          return `<div class="mw ${S.ui === x.i ? 'on' : ''}" data-u="${x.i}" tabindex="0" role="button"><div class="l1"><b>${esc(pick(u.zh, u.en))}</b><span class="z ${hi ? 'hi' : 'lo'}">${hi ? '+' : '−'}${(Math.abs(x.z) / 10).toFixed(1)}σ</span></div><div class="l2">${x.k > 1 ? `<span class="chip ${hi ? 'mic_high' : 'mic_low'}">${esc(t('m_streak', { n: x.k }))}</span>` : ''}${drivers(x.i, yi, si).map(k => `<span class="chip ${k}">${esc(lab('trigger', k))}</span>`).join('')}${doubtful(x.i, yi, si, x.k) ? `<span class="chip hab" title="${esc(t('m_doubt_note'))}">${esc(t('m_doubt'))}</span>` : ''}${(u.lowb || []).includes(si) ? `<span class="chip" title="${esc(t('m_lowb_note'))}">${esc(t('m_lowb'))}</span>` : ''}${u.wetlimb ? `<span class="chip" title="${esc(t('wetlimb_note'))}">${esc(t('m_wetlimb'))}</span>` : ''}${foods.length ? `<span class="fd">${esc(foods.slice(0, 4).map(c => pick(c.zh, c.en)).join(L() === 0 ? '、' : ', '))}${foods.length > 4 ? ' +' + (foods.length - 4) : ''}</span>` : ''}</div>${S.ui === x.i ? `<button class="more" data-go="${x.i}">${esc(t('m_open'))}</button>` : ''}</div>`; }), 'mw', 8) : `<div class="empty">${esc(t('m_none'))}</div>`) + `<div class="note">${esc(t('m_watch_note'))}</div></div>`;
+          return `<div class="mw ${S.ui === x.i ? 'on' : ''}" data-u="${x.i}" tabindex="0" role="button"><div class="l1"><b>${esc(pick(u.zh, u.en))}</b><span class="z ${hi ? 'hi' : 'lo'}">${hi ? '+' : '−'}${(Math.abs(x.z) / 10).toFixed(1)}σ</span></div><div class="l2">${x.k > 1 ? `<span class="chip ${hi ? 'mic_high' : 'mic_low'}">${esc(t('m_streak', { n: x.k }))}</span>` : ''}${drivers(x.i, yi, si).map(k => `<span class="chip ${k}">${esc(lab('trigger', k))}</span>`).join('')}${doubtful(x.i, yi, si, x.k) ? `<span class="chip hab" title="${esc(t('m_doubt_note'))}">${esc(t('m_doubt'))}</span>` : ''}${(u.lowb || []).includes(si) ? `<span class="chip" title="${esc(t('m_lowb_note'))}">${esc(t('m_lowb'))}</span>` : ''}${u.wetlimb ? `<span class="chip" title="${esc(t('wetlimb_note'))}">${esc(t('m_wetlimb'))}</span>` : ''}${foods.length ? `<span class="fd">${esc(foods.slice(0, 4).map(c => pick(c.zh, c.en)).join(L() === 0 ? '、' : ', '))}${foods.length > 4 ? ' +' + (foods.length - 4) : ''}</span>` : ''}</div>${S.ui === x.i ? strips(x.i) + `<button class="more" data-go="${x.i}">${esc(t('m_open'))}</button>` : ''}</div>`; }), 'mw', 8) : `<div class="empty">${esc(t('m_none'))}</div>`) + `<div class="note">${esc(t('m_watch_note'))}</div></div>`;
       // foods registered inside alert units
       const fx = new Map(); for (const i of MIDX[r].filter(isAlert)) for (const p of PL_BY.get(i) || []) { const c = D.places[p].c, e = fx.get(c) || fx.set(c, { lo: new Set(), hi: new Set() }).get(c); (mz(i, yi, si) > 0 ? e.hi : e.lo).add(i); }
       const fl = [...fx].map(([c, e]) => ({ c: COM.get(c), n: e.lo.size + e.hi.size, e })).filter(x => x.c).sort((a, b) => b.n - a.n || b.c.coupling - a.c.coupling);
@@ -513,15 +612,15 @@
     const evs = D.events.filter(e => e.mic && e.y0 <= YEARS[yi] && YEARS[yi] <= e.y1);
     h += `<div class="sec"><h3>${esc(t('m_events'))} · ${YEARS[yi]}<small>${evs.length}</small></h3>` + (evs.length ? listWithMore(evs.map(e => `<div class="ev"><b>${esc(pick(e.zh, e.en))}</b><div class="ty"><i>${esc((e.organism || '').split(';').slice(0, 2).join(','))}</i>${e.start ? ' · ' + esc(e.start) : ''}</div><div class="note">${esc(pick(e.food_zh || e.sum_zh, e.sum_en))} ${e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(t('source'))}</a>` : ''}</div></div>`), 'me', 4) : `<div class="empty">${esc(t('m_noevents'))}</div>`) + `<div class="note">${esc(t('m_events_note'))}</div></div>`;
     h += `<div class="caveat">${esc(t('m_caveat'))}</div>`;
-    el.innerHTML = h; el.scrollTop = keep;
+    el.innerHTML = h;
     const jump = k => { S.yi = k; renderAll(); };
     el.querySelectorAll('[data-mr]').forEach(b => (b.onclick = () => { S.mr = b.dataset.mr; S.open = {}; const q = latestQuarter(S.mr); if (!monStat(S.mr, S.yi, S.si).ok) { S.yi = q[0]; S.si = q[1]; } renderAll(); }));
     el.querySelectorAll('[data-ms]').forEach(b => (b.onclick = () => { S.ms = b.dataset.ms; renderMic(); }));
     el.querySelectorAll('#monsvg [data-y], .mheat [data-y]').forEach(b => (b.onclick = () => jump(+b.dataset.y)));
     $('#mlatest').onclick = () => { S.yi = lq[0]; S.si = lq[1]; renderAll(); };
-    el.querySelectorAll('.mw').forEach(x => { const go = e => { if (e.target.dataset.go) { setTab('unit'); renderAll(); return; } S.ui = +x.dataset.u; renderAll(); }; x.onclick = go; x.onkeydown = e => { if ((e.key === 'Enter' || e.key === ' ') && e.target === x) { e.preventDefault(); go(e); } }; });
+    el.querySelectorAll('.mw').forEach(x => { const go = e => { if (e.target.dataset.go) { pickUnit(+x.dataset.u, null, true); return; } S.ui = +x.dataset.u; S.pt = null; renderAll(); fly(S.ui); }; x.onclick = go; x.onkeydown = e => { if ((e.key === 'Enter' || e.key === ' ') && e.target === x) { e.preventDefault(); go(e); } }; });
     el.querySelectorAll('[data-more]').forEach(b => (b.onclick = () => { S.open[b.dataset.more] = !S.open[b.dataset.more]; renderMic(); }));
-    el.querySelectorAll('[data-com]').forEach(x => (x.onclick = () => { S.com = x.dataset.com; setTab('food'); renderAll(); }));
+    el.querySelectorAll('[data-com]').forEach(x => (x.onclick = () => { S.com = x.dataset.com; S.ui = -1; openPane('food'); }));
   }
   let VERD = null;
   function renderCase() {
@@ -537,32 +636,32 @@
       h += '</div>'; }
     el.innerHTML = h;
     $('#casecat').onchange = e => { S.caseCat = e.target.value; renderCase(); };
-    el.querySelectorAll('.case').forEach(x => (x.onclick = e => { if (e.target.tagName === 'A') return; const k = +x.dataset.k, c = D.cases[k]; S.cas = S.cas === k ? -1 : k; if (S.cas >= 0) { const yi = YEARS.indexOf(c.year); if (yi >= 0) S.yi = yi; const ui = uidx.get(c.unit); if (ui != null) S.ui = ui; if (S.layer === 'biome') S.layer = 'tz'; } renderAll(); }));
+    el.querySelectorAll('.case').forEach(x => (x.onclick = e => { if (e.target.tagName === 'A') return; const k = +x.dataset.k, c = D.cases[k]; S.cas = S.cas === k ? -1 : k; if (S.cas >= 0) { const yi = YEARS.indexOf(c.year); if (yi >= 0) S.yi = yi; const ui = uidx.get(c.unit); S.ui = ui ?? -1; S.pt = c.lon != null ? [c.lon, c.lat] : null; if (S.layer !== 'tz' && S.layer !== 'pz') S.layer = 'tz'; if (ui != null) fly(ui); } renderAll(); }));
   }
-  function renderSrc() {
-    $('#pane-src').innerHTML = `<div class="srcrow open"><a href="https://github.com/Digitaste-PTE-LTD/global-ecology-atlas" target="_blank" rel="noopener">${esc(t('src_open'))} global-ecology-atlas</a><div class="note">${esc(t('src_open_note'))}</div></div><div class="note">${esc(t('src_hint'))}</div>` + D.sources.map(s => `<div class="srcrow">${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>` : esc(s.title)}<div class="lic">${esc(s.org || '')} · ${esc(s.licence || '')} · ${esc(s.used || '')}</div></div>`).join('');
+  function renderAbout() { // what this is, how a judgement is made, what is missing, where it comes from
+    const m = D.meta, P = D.project || {}, li = k => `<ul>${t(k).split('|').map(x => `<li>${esc(x)}</li>`).join('')}</ul>`, by = d3.group(D.sources, x => x.used);
+    let h = `<div class="about"><p class="uname">${esc(t('title'))}</p><p>${esc(t('subtitle'))}${L() === 0 ? '。' : '.'}</p><p class="note">${esc(t('counts', { u: N, r: D.rules.length, e: D.events.length, c: D.cases.length }))} · v${esc(m.version)} · ${esc(m.built)}</p>`;
+    h += fold('a-use', t('a_use'), '', li('a_use_li'), true) + fold('a-how', t('a_how'), '', li('a_how_li') + `<p>${esc(t('a_grades'))}</p><dl>${['A', 'B', 'C', 'D'].map(k => `<dt>${k}</dt><dd>${esc(lab('grade', k))}</dd>`).join('')}</dl>`, true);
+    h += fold('a-gap', t('a_gap'), (P.gaps || []).length, `<ul>${(P.gaps || []).map(x => `<li>${esc(L() ? x.en : x.zh)}</li>`).join('')}</ul>`);
+    h += fold('a-open', t('src_open'), '', `<p><a href="https://github.com/Digitaste-PTE-LTD/global-ecology-atlas" target="_blank" rel="noopener">global-ecology-atlas</a></p><p>${esc(t('src_open_note'))}</p>`) + '</div>';
+    h += `<div class="lead" style="margin-top:20px"><b>${esc(t('tab_src'))}</b>${esc(t('src_hint'))}</div>`;
+    let q = 0; for (const [k, ss] of by) { const f = /^(\S+)\s+(.*)$/.exec(k) || [k, k, k]; h += fold('s' + q++, f[L() + 1], ss.length, ss.map(x => `<div class="srcrow">${x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>` : esc(x.title)}<div class="lic">${esc(x.org || '')} · ${esc(x.licence || '')}</div></div>`).join('')); }
+    $('#pane-about').innerHTML = h;
   }
-  function renderProj() {
-    const P = D.project || {}, z = L();
-    let h = `<div class="note">${esc(pick(P.note_zh, P.note_en))}</div>`;
-    if (P.doc) h += `<p><a href="${esc(P.doc)}" target="_blank" rel="noopener">${esc(t('plan_doc'))}</a></p>`;
-    h += `<div class="sec"><h3>${esc(t('phases'))}</h3>` + (P.phases || []).map(x => `<div class="ev"><span class="verdict ${x.status === 'done' ? 'hit' : ''}">${esc(lab('pstatus', x.status))}</span> <b>${esc(z ? x.en : x.zh)}</b><div class="note">${esc(z ? x.note_en : x.note_zh)}</div></div>`).join('') + '</div>';
-    h += `<div class="sec"><h3>${esc(t('lanes'))}</h3>` + (P.lanes || []).map(x => `<div class="ev"><span class="cp"><b>${esc(x.id)}</b></span> <b>${esc(z ? x.en : x.zh)}</b> <span class="verdict ${x.gate === 'pass' ? 'hit' : x.gate === 'fail' ? 'miss' : ''}">${esc(lab('gate', x.gate))}</span><div class="note">${esc(z ? x.note_en : x.note_zh)}</div></div>`).join('') + '</div>';
-    h += `<div class="sec"><h3>${esc(t('gaps'))}</h3>` + (P.gaps || []).map(x => `<div class="ev">${esc(z ? x.en : x.zh)}</div>`).join('') + '</div>';
-    if ((P.decisions || []).length) h += `<div class="sec"><h3>${esc(t('decisions'))}</h3>` + (P.decisions || []).map(x => `<div class="ev">${esc(z ? x.en : x.zh)}</div>`).join('') + '</div>';
-    $('#pane-proj').innerHTML = h;
+  function renderPane() {
+    const f = { unit: renderUnit, event: renderEvent, food: renderFood, mic: renderMic, case: renderCase, about: renderAbout }[S.tab]; if (!f) return;
+    const b = $('#cardbody'), y = b.scrollTop; f(); b.scrollTop = y;
+    $('#cardttl').textContent = S.tab === 'unit' || S.tab === 'event' ? YEARS[S.yi] + ' · ' + lab('season', SEAS[S.si]) : t('b_' + S.tab); $('#cardmore').textContent = t('more_detail');
   }
-  function renderPane() { ({ unit: renderUnit, food: renderFood, mic: renderMic, case: renderCase, src: renderSrc, proj: renderProj })[S.tab](); }
   function applyLang() {
     document.documentElement.lang = S.lang === 'zh' ? 'zh-Hans' : 'en';
     document.querySelectorAll('[data-t]').forEach(el => (el.textContent = t(el.dataset.t)));
     $('#lang-zh').setAttribute('aria-pressed', S.lang === 'zh'); $('#lang-en').setAttribute('aria-pressed', S.lang === 'en');
-    document.title = t('title'); $('#ver').textContent = 'v' + D.meta.version + ' · ' + D.meta.built;
+    document.title = t('title'); $('#q').placeholder = t(MOB.matches ? 'q_short' : 'q_hint'); $('#q').setAttribute('aria-label', t('q_hint'));
   }
   function renderAll() { applyLang(); renderRail(); renderLegend(); renderTime(); renderPane(); redraw(); }
   $('#lang-zh').onclick = () => { S.lang = 'zh'; renderAll(); }; $('#lang-en').onclick = () => { S.lang = 'en'; renderAll(); };
-  let rz = 0; new ResizeObserver(() => { clearTimeout(rz); rz = setTimeout(() => { build(); renderTime(); redraw(); }, 80); }).observe(cv);
-  document.body.dataset.tab = S.tab;
-  build(); $('#loading').remove(); renderAll();
-  window.__eco = { doubtful, monStat, streak, latestQuarter, grpMean, GROUPS, S, D, U, triggers, firedRules, caseVerdict, renderAll, setTab, uidx };
+  let rz = 0; new ResizeObserver(() => { clearTimeout(rz); rz = setTimeout(() => { const a = [W, H]; build(); if (Math.abs(a[0] - W) > 40 || Math.abs(a[1] - H) > 120) home(); renderTime(); redraw(); }, 80); }).observe(cv);
+  build(); home(); $('#loading').remove(); renderAll();
+  window.__eco = { doubtful, monStat, streak, latestQuarter, grpMean, GROUPS, S, D, U, triggers, firedRules, caseVerdict, renderAll, openPane, closePane, pickUnit, impact, uidx };
 })();

@@ -120,10 +120,10 @@ def check():
 
 JS = """()=>{const e=window.__eco,Y=e.D.meta.years,S=['ANN','DJF','MAM','JJA','SON'],o={},lq={},top={};
 for(const r of ['T','M']){Y.forEach((y,k)=>S.forEach((s,i)=>{const q=e.monStat(r,k,i);if(q.n)o[r+'|'+y+'|'+s]=q}));
- document.querySelector('[data-tab=mic]').click(); document.querySelector(`[data-mr=${r}]`).click(); document.querySelector('#mlatest').click();
+ e.openPane('mic'); document.querySelector(`[data-mr=${r}]`).click(); document.querySelector('#mlatest').click();
  lq[r]=[Y[e.S.yi],e.S.si]; const b=document.querySelector('[data-ms=big]'); if(b)b.click(); top[r]=[...document.querySelectorAll('.mw')].slice(0,10).map(x=>x.innerText.replace(/\\s*\\n+\\s*/g,' · '));
  for(const m of ['long','food']){const c=document.querySelector(`[data-ms=${m}]`); if(c)c.click()} const w=document.querySelector('.mw'); if(w)w.click()}
-for(const t of ['unit','food','case','src','proj'])document.querySelector(`[data-tab=${t}]`).click();
+e.pickUnit(e.uidx.get('T686')); for(const t of ['food','case','about']){e.openPane(t); if(!document.querySelector('#pane-'+t).innerText.trim())throw new Error('empty pane '+t)} e.closePane();
 return {o,lq,top}}"""
 def browse(folder="map", port=8791):
     from playwright.sync_api import sync_playwright
