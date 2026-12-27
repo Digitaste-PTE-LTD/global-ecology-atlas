@@ -294,7 +294,7 @@ Variables:
 
 ## rules.csv
 
-天气和菌群怎样改变食物品质。How weather and microbes change food quality. 845 rows.
+天气和菌群怎样改变食物品质。How weather and microbes change food quality. 864 rows.
 
 | Column | Meaning |
 |---|---|
@@ -390,7 +390,7 @@ Variables:
 
 ## sources.csv
 
-全部来源和许可。All sources with their licences. 826 rows.
+全部来源和许可。All sources with their licences. 837 rows.
 
 | Column | Meaning |
 |---|---|

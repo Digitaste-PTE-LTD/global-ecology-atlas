@@ -27,10 +27,10 @@ All tables are in `dataset/`, UTF-8 CSV. The two large ones are gzipped, and pan
 | `teleconnections.csv` | 遥相关：哪种气候模态影响哪里 · Which climate mode affects which region | 192 |
 | `commodities.csv` | 200 种作物、牲畜和水产 · 200 crops, animals and seafoods | 200 |
 | `places.csv` | 产地、渔场和地理标志 · Growing places, fishing grounds and geographical indications | 580 |
-| `rules.csv` | 天气和菌群怎样改变食物品质 · How weather and microbes change food quality | 845 |
+| `rules.csv` | 天气和菌群怎样改变食物品质 · How weather and microbes change food quality | 864 |
 | `ferment_microbiota.csv` | 发酵食品里的菌群和产地 · Microbes of fermented foods and their places | 233 |
 | `cases.csv` | 回测案例：某年某地的食物真的变了 · Cases: years and places where food quality or yield changed | 127 |
-| `sources.csv` | 全部来源和许可 · All sources with their licences | 826 |
+| `sources.csv` | 全部来源和许可 · All sources with their licences | 837 |
 
 `unit_id` 把所有表连起来：T 开头是陆地，M 开头是海洋。`source_id` 对应 `sources.csv`。
 

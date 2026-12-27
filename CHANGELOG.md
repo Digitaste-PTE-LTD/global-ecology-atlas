@@ -2,7 +2,13 @@
 
 ## 0.4 (2026-12-27)
 
-只改界面，数据没有变。Interface only, data unchanged.
+界面重做，规则更正和补充。New interface, rules corrected and added.
+
+**更正 · Correction.** 10 条讲低温的规则在 0.3 版里被误接到“偏热”，方向反了：F2-0004、F2-0023、F2-0069、F2-0080、F2-0081、F2-0092、F2-0123、F2-0149、F3-0002、F3-0085。现在都由“偏冷”触发，构建脚本加了检查。Ten low-temperature rules were wired to heat in version 0.3 and fired on the opposite weather. They now fire on cold, and the build stops if this happens again.
+
+**新增 · Added.** 19 条肉质规则，来自 11 篇文献，由写规则以外的一方逐条对过摘要。16 条能由天气触发，3 条只作参考。3 条冰冻条件的规则只在最冷月低于 0 度的地方生效。Nineteen meat rules from eleven papers, each compared with its abstract by a second party. Sixteen can be fired by weather, three are kept as reference. Three freezing rules apply only where the coldest month averages below 0 °C.
+
+界面 · Interface:
 
 - 地图铺满屏幕，图层在右边竖栏，时间轴在底部，电脑和手机同一套用法。
 - 打开就是最新一季。点一个地方，先给出这一年对当地食物的影响，原因和数据折叠在下面。

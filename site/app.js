@@ -263,7 +263,7 @@
   // ---------- engine ----------
   const ALLS = [1, 2, 3, 4];
   function triggers(ui, yi, win) {
-    const u = U[ui], out = {}, ss = (win && win.length ? win : ALLS).concat(0), yr = YEARS[yi];
+    const u = U[ui], out = Object.defineProperty({}, 'frosty', { value: !((u.base || {}).t_coldest_month >= 0) }), ss = (win && win.length ? win : ALLS).concat(0), yr = YEARS[yi];
     const scan = (arr, hi, lo) => { let mx = -99, mxs = -1, mn = 99, mns = -1; for (const s of ss) { const z = arr[sx(ui, yi, s)]; if (z === -128) continue; if (z > mx) { mx = z; mxs = s; } if (z < mn) { mn = z; mns = s; } }
       if (mx >= 10) out[hi] = { z: mx / 10, s: mxs }; if (mn <= -10 && mn > -99) out[lo] = { z: mn / 10, s: mns }; return mx; };
     if (u.t === 'T') { scan(z1, 'heat', 'cold'); scan(z2, 'wet', 'drought'); scan(z3, 'mic_high', 'mic_low'); }
@@ -279,8 +279,9 @@
   const GR = { A: 0, B: 1, C: 2, D: 3 }, CF = { high: 0, medium: 1, low: 2 };
   function firedRules(comId, tr) {
     const m = D.rmap[comId] || { s: [], c: [] }, out = [];
-    for (const k of m.s) { const r = D.rules[k]; if (tr[r.tv]) out.push({ k, r, spec: true }); }
-    for (const k of m.c) { const r = D.rules[k]; if (tr[r.tv]) out.push({ k, r, spec: false }); }
+    const on = r => tr[r.tv] && !(r.frost && !tr.frosty); // some cold rules hold only below freezing
+    for (const k of m.s) { const r = D.rules[k]; if (on(r)) out.push({ k, r, spec: true }); }
+    for (const k of m.c) { const r = D.rules[k]; if (on(r)) out.push({ k, r, spec: false }); }
     out.sort((a, b) => (b.spec - a.spec) || ((GR[a.r.grade] ?? 9) - (GR[b.r.grade] ?? 9)) || ((CF[a.r.conf] ?? 9) - (CF[b.r.conf] ?? 9)));
     return out;
   }

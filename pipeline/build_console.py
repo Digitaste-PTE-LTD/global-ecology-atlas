@@ -380,7 +380,7 @@ for lane in ("F1", "F2", "F3", "F4", "M4"):
         if r.get("verified", "").strip().lower() != "yes": continue
         if r.get("trait") not in V["trait"] or r.get("direction") not in V["direction"]: continue
         tv = (r.get("trigger_var") or "none").strip(); td = (r.get("trigger_dir") or "").strip().lower()
-        tv = FLIP.get((tv, td), tv)
+        if not (tv == "cold" and r.get("driver") in ("temp_mean_low", "frost_cold_snap")): tv = FLIP.get((tv, td), tv)   # collectors wrote cold + low for low temperature, which is cold, not heat
         if tv in ("", "none") and r.get("driver") in DRV2TV: tv = DRV2TV[r["driver"]]
         if tv not in V["trigger_var"]: tv = "none"
         if r.get("driver") == "season_time_of_year": tv = "none"   # a season contrast is not a weather anomaly
@@ -435,6 +435,8 @@ rmap = {}
 for c in coms:
     s, cl = match_rules(c["en"], c["id"], c["latin"], c["cat"])
     rmap[c["id"]] = {"s": s, "c": [] if s else cl}
+bad = [r["id"] for r in rules if (r["driver"] in ("temp_mean_low", "frost_cold_snap", "sst_low") and r["tv"] in ("heat", "sst_warm", "mhw")) or (r["driver"] in ("heat_stress", "temp_mean_high", "sst_high") and r["tv"] in ("cold", "sst_cold")) or (r["driver"] == "drought" and r["tv"] == "wet") or (r["driver"] == "water_excess" and r["tv"] == "drought")]
+assert not bad, f"rules that fire on the opposite weather: {bad}"
 log(f"rules {len(rules)} verified; by lane {dict(collections.Counter(r['lane'] for r in rules))}; trigger vars {dict(collections.Counter(r['tv'] for r in rules).most_common())}")
 log(f"commodities with specific rules {sum(1 for c in coms if rmap[c['id']]['s'])}, with only category rules {sum(1 for c in coms if not rmap[c['id']]['s'] and rmap[c['id']]['c'])}, with none {sum(1 for c in coms if not rmap[c['id']]['s'] and not rmap[c['id']]['c'])}")
 
