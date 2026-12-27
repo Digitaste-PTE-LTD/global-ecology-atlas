@@ -20,7 +20,8 @@
     const VAR = { temperature: [E.z1, 1, 'tz'], precipitation: [E.z2, 2, 'pz'], microbes: [E.z3, 3, 'micz'] };
     const seen = new Set(), link = u => { if (/^https?:\/\//.test(u || '')) { u = u.trim().replace(/\(/g, '%28').replace(/\)/g, '%29'); seen.add(u); return u; } return undefined; }; // brackets would end the link early
     const who = i => ({ id: U[i].id, name: en(U[i]) });
-    const trig = tr => Object.keys(tr).map(k => ({ trigger: k, label: lab('trigger', k), sigma: tr[k].z != null ? +tr[k].z.toFixed(1) : undefined, season: tr[k].s != null ? SEAS[tr[k].s] : undefined, enso_or_iod_phase: tr[k].mode || undefined }));
+    const OF = { heat: 1, cold: 1, sst_warm: 1, sst_cold: 1, mhw: 1, wet: 2, drought: 2, mic_high: 3, mic_low: 3, chl_high: 3, chl_low: 3 };
+    const trig = (tr, i, y) => Object.keys(tr).map(k => ({ trigger: k, label: lab('trigger', k), deviation: OF[k] && tr[k].s != null ? E.anomTxt(i, y, tr[k].s, OF[k]) : undefined, sigma: OF[k] && tr[k].s != null ? undefined : tr[k].z != null ? +tr[k].z.toFixed(1) : undefined, season: tr[k].s != null ? SEAS[tr[k].s] : undefined, enso_or_iod_phase: tr[k].mode || undefined }));
     const eff = fr => E.dirsRaw(fr).slice(0, 8).map(([k, d]) => `${lab('trait', k)} ${d}`);
     const rule = x => { const r = x.r; return { food: en({ zh: r.c_zh, en: r.c_en }), evidence_for: x.spec === false ? 'same food category, not this food itself' : undefined, trigger: r.tv, condition: cut(r.cond, 200), quality: lab('trait', r.trait), direction: r.dir, effect_size: r.eff || undefined, mechanism: cut(pick(r.mech_zh, r.mech_en), 220), grade: r.grade, region: r.region || undefined, source: cut(r.cite, 90), url: link(r.url) }; };
     const event = e => ({ id: e.id, name: en(e), type: lab('etype', e.type), start: e.start || e.y0, end: e.end || undefined, magnitude: e.mag || undefined, summary: cut(pick(e.sum_zh, e.sum_en), 240), food_effect: L() ? undefined : cut(e.food_zh, 160), ecoregions: (e.units || []).slice(0, 6), url: link(e.url) });
@@ -43,7 +44,7 @@
         for (const k of ks) if (b[k] != null) { const d = I18N.base[k]; base[d[L()]] = (d[3] < 0 ? b[k] : +(+b[k]).toFixed(d[3])) + (d[2] ? ' ' + d[2] : ''); }
         const evs = E.EV_BY.get(i + '|' + YEARS[y]) || [], hot = fs.filter(f => f.fr.length);
         return { ...who(i), realm: land ? 'land' : 'sea', biome: land ? en(D.biomes[u.biome] || {}) : en({ zh: u.realm_zh, en: u.realm_en }), centre: [u.lon, u.lat], area_km2: Math.round(u.area) || undefined, normals_1991_2020: base, year: YEARS[y],
-          seasons: Object.fromEntries(SEAS.map((q, k) => [q, season(i, y, k)])), triggered: trig(tr), foods_registered: fs.length,
+          seasons: Object.fromEntries(SEAS.map((q, k) => [q, season(i, y, k)])), triggered: trig(tr, i, y), foods_registered: fs.length,
           foods_affected: hot.slice(0, 14).map((f, k) => ({ id: f.c.id, name: en(f.c), places: f.ps.slice(0, 3).map(en), coupling_to_ecology_0_to_3: f.c.coupling, pushed: eff(f.fr), evidence: k < 6 ? f.fr.slice(0, 2).map(rule) : undefined })), more_affected_foods: hot.length > 14 ? hot.slice(14).map(f => en(f.c)) : undefined, foods_near_normal: fs.filter(f => !f.fr.length).map(f => en(f.c)),
           events: evs.slice(0, 6).map(k => event(D.events[k])), teleconnections: D.tele.filter(x => x.act && x.act[y] && x.bbox && inBox(x.bbox)(u.lon, u.lat)).slice(0, 4).map(x => `${x.index} ${x.season || ''}: ${cut(pick(x.sum_zh, x.sum_en), 140)}`) };
       },
@@ -53,7 +54,7 @@
         const st = x => Math.max(0, ...Object.values(x.tr).map(v => Math.abs(v.z || 0))), aff = ps.filter(x => x.fr.length).sort((a, b) => st(b) - st(a)), fired = new Map(); aff.forEach(x => x.fr.forEach(f => fired.set(f.k, f)));
         const m = D.rmap[c.id] || { s: [], c: [] };
         return { id: c.id, name: en(c), latin: c.latin, category: lab('cat', c.cat), coupling_to_ecology_0_to_3: c.coupling, critical_window: pick(c.win_zh, c.win_en), why_ecology_matters: L() ? undefined : c.why_zh, year: YEARS[y], places_checked: ps.length, places_affected: aff.length, pushed_overall: eff([...fired.values()]),
-          most_affected_places: aff.slice(0, 10).map(x => ({ place: en(x.p), country: x.p.iso || undefined, ecoregion: who(x.ui), triggered: trig(x.tr).filter(v => !v.enso_or_iod_phase).slice(0, 4), pushed: eff(x.fr) })), near_normal_places: ps.filter(x => !x.fr.length).slice(0, 12).map(x => en(x.p)),
+          most_affected_places: aff.slice(0, 10).map(x => ({ place: en(x.p), country: x.p.iso || undefined, ecoregion: who(x.ui), triggered: trig(x.tr, x.ui, y).filter(v => !v.enso_or_iod_phase).slice(0, 4), pushed: eff(x.fr) })), near_normal_places: ps.filter(x => !x.fr.length).slice(0, 12).map(x => en(x.p)),
           evidence: [...fired.values()].sort((a, b) => b.spec - a.spec).slice(0, 8).map(rule), rules_total: m.s.length + m.c.length, note: ps.length ? undefined : 'No growing place of this food matches the filter' };
       },
       rank_foods({ year, category, country, bbox, trait, direction, limit }) {
