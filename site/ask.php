@@ -58,7 +58,12 @@ curl_setopt_array($ch, [CURLOPT_POST => true, CURLOPT_POSTFIELDS => json_encode(
       foreach (['in' => 'input_tokens', 'write' => 'cache_creation_input_tokens', 'read' => 'cache_read_input_tokens', 'out' => 'output_tokens'] as $a => $b) if (isset($u[$b])) $use[$a] = max($use[$a], (int) $u[$b]); }
     return connection_aborted() ? 0 : strlen($s);
   }]);
-curl_exec($ch); $bad = curl_errno($ch); curl_close($ch);
+for ($try = 0; ; $try++) { // a dropped connection or a busy service is tried again, as long as nothing has reached the page
+  $err = ''; $status = 0; $t0 = microtime(true); curl_exec($ch); $bad = curl_errno($ch); if (!$status) $status = (int) curl_getinfo($ch, CURLINFO_HTTP_CODE);
+  if ($sent || connection_aborted() || $try >= 2 || !($status >= 500 || (!$status && $bad && microtime(true) - $t0 < 40))) break;
+  usleep(400000 * ($try + 1));
+}
+curl_close($ch);
 $rate = $by['usd']; if ($bad && $sent) $use['out'] = max($use['out'], intdiv($chars, 40)); $usd = 0; foreach ($use as $k => $n) $usd += $n * $rate[$k] / 1e6;
 book("$dir/$day.php", function (&$d) use ($usd) { $d['open'] = max(0, ($d['open'] ?? 1) - 1); $d['usd'] = round(($d['usd'] ?? 0) + $usd, 5); });
-if (!$sent) { if (!is_file("$dir/errors.php")) @file_put_contents("$dir/errors.php", HEAD); @file_put_contents("$dir/errors.php", gmdate('c') . " $status $bad " . substr(preg_replace('/\s+/', ' ', $err), 0, 300) . "\n", FILE_APPEND); stop($status === 429 || $status === 529 ? 429 : 502, $status === 429 || $status === 529 ? 'rate_limited' : ($status === 413 ? 'too_large' : 'upstream_error')); }
+if (!$sent) { if (!is_file("$dir/errors.php")) @file_put_contents("$dir/errors.php", HEAD); @file_put_contents("$dir/errors.php", gmdate('c') . " $status $bad try$try " . substr(preg_replace('/\s+/', ' ', $err), 0, 300) . "\n", FILE_APPEND); stop($status === 429 || $status === 529 ? 429 : 502, $status === 429 || $status === 529 ? 'rate_limited' : ($status === 413 ? 'too_large' : 'upstream_error')); }
