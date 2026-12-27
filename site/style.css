@@ -271,3 +271,20 @@ body.peek #cardmore{display:block} .frow small{display:inline} .frow .chips{marg
 }
 .mleg span{white-space:normal}
 @media (max-width:760px) and (orientation:portrait){body.peek #nav{display:none}}
+/* chat */
+#chatbar{display:none;flex:none;gap:8px;align-items:flex-end;padding:8px 10px;border-top:1px solid var(--line);margin:0;background:#fff}
+body[data-pane=chat] #chatbar{display:flex}
+#chatq{flex:1;min-width:0;resize:none;border:1px solid var(--line2);border-radius:4px;padding:8px 10px;font:inherit;font-size:14px;line-height:1.4;max-height:120px;color:inherit;background:#fff} #chatq::placeholder{color:var(--mute);opacity:1}
+#chatgo{border:0;border-radius:4px;background:var(--ink);color:#fff;height:38px;padding:0 14px;cursor:pointer;flex:none;font-size:14px}
+body[data-pane=chat]:not(.peek) #card{height:calc(100% - 62px - var(--tl) - var(--gap))}
+#pane-chat .me{background:var(--wash);border-radius:4px;padding:8px 12px;margin:14px 0 10px auto;width:fit-content;max-width:88%;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}
+#pane-chat .ai{font-size:14px;line-height:1.65;overflow-wrap:anywhere} #pane-chat .ai p{margin:0 0 9px} #pane-chat .ai ul,#pane-chat .ai ol{margin:0 0 9px;padding-left:18px} #pane-chat .ai li{margin:4px 0}
+#pane-chat .wait{color:var(--mute);font-size:13.5px} #pane-chat .wait::after{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--accent);margin-left:7px;vertical-align:middle;animation:blink 1.1s infinite} @keyframes blink{50%{opacity:.15}}
+.ref{border:0;background:none;padding:0;font:inherit;color:var(--accent);cursor:pointer;border-bottom:1px solid rgba(200,64,78,.35);display:inline;text-align:left}
+#pane-chat .frow{font-size:14px} #pane-chat .foot{border-top:1px solid var(--line);margin-top:14px;padding-top:9px}
+.askbtn{border:1px solid var(--ink);background:#fff;border-radius:4px;padding:6px 12px;font-size:13.5px;cursor:pointer;margin:10px 0 4px} .askbtn:hover{background:var(--ink);color:#fff}
+@media (max-height:720px) and (min-width:761px){#bar button{min-height:43px} #bar button svg{width:18px;height:18px}}
+@media (max-width:760px),(max-height:520px){
+  body.panel[data-pane=chat]:not(.peek) #card{position:fixed;left:0;right:0;top:var(--vvt,0);bottom:auto;width:auto;height:var(--vvh,100dvh);max-height:none;z-index:30;border-radius:0;border:0;padding-top:env(safe-area-inset-top)}
+  body[data-pane=chat] #grip{display:none} #chatq{font-size:16px} #chatgo{height:42px} #chatbar{padding-bottom:max(8px,env(safe-area-inset-bottom))} #pane-chat .ai,#pane-chat .me,#pane-chat .frow{font-size:15.5px} .askbtn{min-height:42px;font-size:15px}
+}

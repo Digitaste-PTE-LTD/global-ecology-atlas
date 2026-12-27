@@ -1,5 +1,12 @@
 # 改动记录 · Changelog
 
+## 0.5 (2026-12-27)
+
+- 加了 AI 对话。提问以后，Claude 决定查什么，查询在页面里用地图自己的数据完成，回答边写边显示。生态区、食物、事件和出处都能点开。
+- 网站版通过 `site/ask.php` 接 Claude 接口。密钥放在网站目录外面的 `ask-config.php`，样例见 `site-config-example.php`。没有密钥时，页面不显示对话。
+
+Chat with the database. Claude decides what to look up, the lookups run in the page on the map's own data, and the answer streams in. Ecoregions, foods, events and sources in an answer can be opened. On the website `site/ask.php` talks to the Claude API; the key stays in `ask-config.php` outside the public folder, see `site-config-example.php`. Without a key the page shows no chat.
+
 ## 0.4 (2026-12-27)
 
 界面重做，规则更正和补充。New interface, rules corrected and added.

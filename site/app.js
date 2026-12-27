@@ -176,9 +176,9 @@
   function openPane(id, full) {
     if (id === 'mic' && S.tab !== 'mic') { if (S.layer !== 'micz') layerBefore = S.layer; S.layer = 'micz'; if (S.ui >= 0) S.mr = U[S.ui].t; }
     if (id !== 'mic' && layerBefore) { if (S.layer === 'micz') S.layer = layerBefore; layerBefore = null; }
-    if (id !== 'event') S.ev = -1; if (id !== 'case') S.cas = -1; if (id !== 'food' && id !== 'unit') S.com = '';
+    if (id !== 'event') S.ev = -1; if (id !== 'case') S.cas = -1; if (id !== 'food' && id !== 'unit' && id !== 'chat') S.com = '';
     S.tab = id; document.body.dataset.pane = id; document.body.classList.toggle('panel', !!id); document.body.classList.toggle('peek', !!id && MOB.matches && !!PEEK[id] && !full);
-    for (const p of ['unit', 'event', 'food', 'mic', 'case', 'about']) $('#pane-' + p).hidden = p !== id;
+    for (const p of ['unit', 'event', 'food', 'mic', 'case', 'about', 'chat']) $('#pane-' + p).hidden = p !== id;
     sheet(false); renderAll(); cardTop();
   }
   function closePane() { S.ui = -1; S.com = ''; S.ev = -1; S.cas = -1; S.pt = null; openPane(''); }
@@ -197,12 +197,13 @@
   U.forEach((u, i) => { if (feats[i]) IDX.push({ k: 'unit', id: i, zh: u.zh, en: u.en, s: norm(u.zh + '|' + u.en) }); });
   let hits = [], hi = -1; const qbox = $('#q'), qres = $('#qres');
   const qclose = () => { qres.hidden = true; qbox.setAttribute('aria-expanded', false); };
-  function qgo(o) { qclose(); qbox.value = ''; $('#qx').hidden = true; qbox.blur(); if (o.k === 'food') { S.com = o.id; S.ui = -1; S.open = {}; openPane('food'); } else pickUnit(o.id, o.pt, true); }
+  function qgo(o) { qclose(); qbox.value = ''; $('#qx').hidden = true; qbox.blur(); if (o.k === 'ask') window.__chat.ask(o.q); else if (o.k === 'food') { S.com = o.id; S.ui = -1; S.open = {}; openPane('food'); } else pickUnit(o.id, o.pt, true); }
   function qrun() {
     const q = norm(qbox.value.trim()); $('#qx').hidden = !qbox.value; if (!q) { hits = []; qclose(); return; }
     const rank = o => { const j = o.s.indexOf(q); return j < 0 ? 99 : o.s.split('|').includes(q) ? 0 : j === 0 || o.s[j - 1] === '|' ? 1 : /[\s(,-]/.test(o.s[j - 1]) ? 2 : 3; };
     hits = []; let h = ''; for (const [k, n] of [['food', 5], ['place', 6], ['unit', 6]]) { const r = IDX.filter(o => o.k === k).map(o => [rank(o), o]).filter(x => x[0] < 99).sort((a, b) => a[0] - b[0] || a[1].s.length - b[1].s.length).slice(0, n); if (!r.length) continue;
       h += `<div class="g">${esc(t('q_' + k))}</div>`; for (const [, o] of r) { h += `<button role="option" data-i="${hits.length}">${esc(pick(o.zh, o.en))}<small>${esc(o.k === 'place' ? pick(U[o.id].zh, U[o.id].en) : L() === 0 ? o.en : '')}</small></button>`; hits.push(o); } }
+    if (S.ai) { h += `<div class="g">AI</div><button role="option" data-i="${hits.length}">${esc(t('ask_this', { q: qbox.value.trim() }))}</button>`; hits.push({ k: 'ask', q: qbox.value.trim() }); }
     hi = hits.length ? 0 : -1; qres.innerHTML = h || `<div class="g">${esc(t('q_none'))}</div>`; qres.hidden = false; qbox.setAttribute('aria-expanded', true); mark();
   }
   const mark = () => qres.querySelectorAll('button').forEach((b, k) => { b.classList.toggle('on', k === hi); if (k === hi) b.scrollIntoView({ block: 'nearest' }); });
@@ -337,14 +338,14 @@
   }
   function setLayer(id) { S.layer = id; layerBefore = null; renderAll(); }
   const ICO = { tz: 'M10 3a2 2 0 0 1 2 2v6.2a3.6 3.6 0 1 1-4 0V5a2 2 0 0 1 2-2zM10 8v5.5', pz: 'M10 3c3 3.8 4.8 6.200 4.800 8.700a4.800 4.800 0 0 1-9.600 0C5.200 9.200 7 6.800 10 3z', micz: 'M7 6.500a2.500 2.500 0 1 0 0 .1M14.500 8a1.800 1.800 0 1 0 0 .1M12.500 14a3 3 0 1 0 0 .1M4.500 14.500a1 1 0 1 0 0 .1', fire: 'M10 2.500c.6 3 4.500 4.800 4.500 9a4.500 4.500 0 0 1-9 0c0-1.800.9-3 1.900-3.900.2 1.300.8 2 1.600 2.400C8.700 7.300 9 4.800 10 2.500z', biome: 'M10 17v-6M10 11 5 7.500M10 9.500l4.500-3M10 11a5.500 5.500 0 1 1 .1 0',
-    layers: 'M10 3 3 7l7 4 7-4zM3 10.500l7 4 7-4M3 13.800l7 4 7-4', food: 'M5 3v5a2 2 0 0 0 4 0V3M7 3v14M14 17v-6c-1.600 0-2-2-2-4s.8-4 2-4z', mic: 'M3 10h3l2-5 3.500 10L14 10h3', case: 'M3.500 10a6.500 6.500 0 1 0 2-4.700M3.500 3v3.500H7M10 6.500V10l2.500 1.500', about: 'M10 17a7 7 0 1 0-.1 0M10 9v5M10 6v.5' };
+    layers: 'M10 3 3 7l7 4 7-4zM3 10.500l7 4 7-4M3 13.800l7 4 7-4', food: 'M5 3v5a2 2 0 0 0 4 0V3M7 3v14M14 17v-6c-1.600 0-2-2-2-4s.8-4 2-4z', mic: 'M3 10h3l2-5 3.500 10L14 10h3', case: 'M3.500 10a6.500 6.500 0 1 0 2-4.700M3.500 3v3.500H7M10 6.500V10l2.500 1.500', chat: 'M3.500 4.500h13v9h-7l-3.500 3v-3H3.500zM7 8h6M7 10.500h4', about: 'M10 17a7 7 0 1 0-.1 0M10 9v5M10 6v.5' };
   const ico = k => `<svg viewBox="0 0 20 20" aria-hidden="true"><path d="${ICO[k]}"/></svg>`;
   function renderBar() {
     const ql = ['tz', 'pz'].concat(HAS_MIC ? ['micz'] : [], FIRE ? ['fire'] : [], ['biome']);
     $('#quick').innerHTML = ql.map(k => `<button data-layer="${k}" aria-pressed="${S.layer === k}">${ico(k)}${esc(t('b_' + k))}</button>`).join('');
     $('#quick').querySelectorAll('button').forEach(b => (b.onclick = () => setLayer(b.dataset.layer)));
     $('#sheetbtn').innerHTML = ico('layers') + esc(t(MOB.matches ? 'b_layers' : 'b_more'));
-    $('#nav').innerHTML = ['food', 'mic', 'case', 'about'].map(k => `<button data-tab="${k}" aria-pressed="${S.tab === k}">${ico(k)}${esc(t('b_' + k))}</button>`).join('');
+    $('#nav').innerHTML = (S.ai ? ['chat'] : []).concat(['food', 'mic', 'case', 'about']).map(k => `<button data-tab="${k}" aria-pressed="${S.tab === k}">${ico(k)}${esc(t('b_' + k))}</button>`).join('');
     $('#nav').querySelectorAll('button').forEach(b => (b.onclick = () => { if (S.tab === b.dataset.tab && !(S.tab === 'food' && S.com)) closePane(); else { if (b.dataset.tab === 'food') { S.com = ''; S.ui = -1; } openPane(b.dataset.tab); } }));
   }
   function hasData(layer, yi, si) { // does this layer have anything to show in this quarter
@@ -431,9 +432,13 @@
   }
   const cpl = n => `<span class="cp" title="${esc(t('coupling'))}">${esc(t('coupling'))} <b>${'●'.repeat(+n || 0)}${'○'.repeat(3 - (+n || 0))}</b></span>`;
   // one line per trait: which way the fired rules point; own rules win over category rules, opposite rules cancel out
-  function dirsOf(rules, max) {
+  function dirsRaw(rules) {
     const by = new Map(); for (const x of rules) { if (x.r.dir === 'no_effect' || x.r.trait === 'other') continue; const o = by.get(x.r.trait) || by.set(x.r.trait, []).get(x.r.trait); o.push(x); }
     const out = [...by].map(([tr, xs]) => { const own = xs.filter(x => x.spec), u = own.length ? own : xs, up = u.some(x => x.r.dir === 'increase'), dn = u.some(x => x.r.dir === 'decrease'); return [tr, up && !dn ? 'increase' : dn && !up ? 'decrease' : up ? 'mixed' : u[0].r.dir]; });
+    return out;
+  }
+  function dirsOf(rules, max) {
+    const out = dirsRaw(rules);
     const h = out.slice(0, max).map(([tr, d]) => `<span class="${d === 'increase' || d === 'decrease' ? d : 'other'}" title="${esc((I.dir[d] || ['', ''])[L()])}">${esc(lab('trait', tr))} ${(I.dir[d] || ['', '', ''])[2]}</span>`).join('');
     return out.length ? `<div class="dirs">${h}${out.length > max ? `<span class="other">${esc(t('n_traits', { n: out.length - max }))}</span>` : ''}</div>` : '';
   }
@@ -445,6 +450,7 @@
     el.querySelectorAll('[data-more]').forEach(bn => (bn.onclick = e => { e.stopPropagation(); S.open[bn.dataset.more] = !S.open[bn.dataset.more]; again(); }));
     el.querySelectorAll('[data-com]').forEach(x => (x.onclick = () => { S.com = x.dataset.com; S.ui = -1; openPane('food'); }));
     el.querySelectorAll('[data-goto]').forEach(x => (x.onclick = () => { const ui = +x.dataset.goto; if (ui >= 0) pickUnit(ui, null, true); }));
+    el.querySelectorAll('[data-ask]').forEach(b => (b.onclick = () => window.__chat.ask(b.dataset.ask)));
     el.querySelectorAll('#strips i').forEach(c => (c.onclick = () => { S.yi = +c.dataset.y; renderAll(); }));
   };
   const evRow = e => `<div class="ev"><b>${esc(pick(e.zh, e.en))}</b> <span class="ty">${esc(lab('etype', e.type))} · ${esc(lab('cause', e.cause))}${e.mag ? ' · ' + esc(e.mag) : ''}</span><div class="note">${esc(pick(e.food_zh || e.sum_zh, e.sum_en))} ${e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(t('source'))}</a>` : ''}</div></div>`;
@@ -461,6 +467,7 @@
     h += `<div style="margin-top:8px">${hot.slice(0, cut1).map((f, k) => (k < 3 ? frow(f) : `<div class="xtra">${frow(f)}</div>`)).join('')}${hot.length > 6 ? `<button class="more xtra" data-more="foods">${esc(S.open.foods ? t('show_less') : t('show_more', { n: hot.length - 6 }))}</button>` : ''}</div>`;
     if (calm.length) h += `<div class="quiet xtra">${esc(t('calm_foods'))} ${esc(calm.map(f => pick(f.c.zh, f.c.en)).join(L() === 0 ? '、' : ', '))}</div>`;
     if (fs.length) h += `<div class="note xtra">${esc(t('caveat'))}</div>`;
+    if (S.ai) h += `<button class="askbtn xtra" data-ask="${esc(t('ask_unit', { n: pick(u.zh, u.en), y: yr }))}">${esc(t('ask_ai'))}</button>`;
     // state this year
     h += fold('state', t('s_state') + ' · ' + yr, t('s_state_sub'), `<div class="st"><span class="h"></span><span class="h">${esc(land ? t('temp') : t('sst'))}</span><span class="h">${esc(land ? t('precip') : '')}</span>` + SEAS.map((q, si) => `<span>${esc(lab('seasonShort', q))}</span>${zbar(i, S.yi, si, 1)}${land ? zbar(i, S.yi, si, 2) : '<span></span>'}`).join('') + '</div>', !fs.length);
     h += fold('hist', t('s_hist'), lab('season', SEAS[S.si]), strips(i), !fs.length);
@@ -493,12 +500,12 @@
   }
   // ---------- foods: ranked by how much this year pushes their places ----------
   const impMemo = new Map();
-  function impact(yi) {
-    if (impMemo.has(yi)) return impMemo.get(yi);
-    const by = d3.group(D.places, p => p.c), out = D.commodities.map(c => { const ps = by.get(c.id) || []; let a = 0, z = 0, n = 0; const seen = new Map();
+  function impact(yi, keep) { // keep: only places that pass this test
+    if (!keep && impMemo.has(yi)) return impMemo.get(yi);
+    const by = d3.group(keep ? D.places.filter(keep) : D.places, p => p.c), out = D.commodities.map(c => { const ps = by.get(c.id) || []; let a = 0, z = 0, n = 0; const seen = new Map();
       for (const p of ps) { const ui = uidx.get(p.unit); if (ui == null || !hasState(ui, yi)) continue; n++; const fr = firedRules(c.id, triggers(ui, yi, p.win)).filter(x => !/^(el_nino|la_nina|iod_)/.test(x.r.tv)); if (!fr.length) continue; a++; const tr = triggers(ui, yi, p.win); z += d3.max(fr, x => Math.abs((tr[x.r.tv] || {}).z || 1.5)); fr.forEach(x => seen.set(x.k, x)); }
       return { c, n, a, z: a ? z / a : 0, score: a / (n + 2) * (a ? z / a : 0), fr: [...seen.values()].sort((p, q) => q.spec - p.spec) }; }).sort((p, q) => q.score - p.score);
-    impMemo.set(yi, out); return out;
+    if (!keep) impMemo.set(yi, out); return out;
   }
   function foodList() {
     const q = norm(S.fq.trim()), all = impact(S.yi).filter(x => (!S.fcat || x.c.cat === S.fcat) && (!q || norm(x.c.zh + '|' + x.c.en + '|' + x.c.latin).includes(q))), free = !q && !S.fcat, show = free && !S.all ? all.filter(x => x.a).slice(0, 12) : all;
@@ -517,7 +524,7 @@
     const m = D.rmap[c.id] || { s: [], c: [] }, im = impact(S.yi).find(x => x.c === c), yr = YEARS[S.yi];
     const pls = D.places.filter(p => p.c === c.id).map(p => { const ui = uidx.get(p.unit), tr = ui != null ? triggers(ui, S.yi, p.win) : {}; return { p, ui, tr, fr: ui != null ? firedRules(c.id, tr) : [] }; }).sort((a, b) => b.fr.length - a.fr.length);
     let h = `<button class="back" id="fback">‹ ${esc(t('f_back'))}</button><p class="uname">${esc(pick(c.zh, c.en))}</p><p class="uname2"><i>${esc(c.latin || '')}</i> · ${esc(lab('cat', c.cat))}</p>`;
-    h += `<div class="lead"><b>${esc(!im.n ? t('f_nostate') : im.a ? t('f_lead', { y: yr, a: im.a, n: im.n }) : t('f_calm', { y: yr, n: im.n }))}</b></div>${dirsOf(im.fr, 6)}`;
+    h += `<div class="lead"><b>${esc(!im.n ? t('f_nostate') : im.a ? t('f_lead', { y: yr, a: im.a, n: im.n }) : t('f_calm', { y: yr, n: im.n }))}</b></div>${dirsOf(im.fr, 6)}${S.ai ? `<button class="askbtn" data-ask="${esc(t('ask_food', { n: pick(c.zh, c.en), y: yr }))}">${esc(t('ask_ai'))}</button>` : ''}`;
     h += `<div class="sec"><h3>${esc(t('places'))} · ${yr}<small>${esc(t('nplaces', { n: pls.length }))}</small></h3>` + listWithMore(pls.map(({ p, ui, tr, fr }) => { const tk = Object.keys(tr); wetLimb = ui != null && !!U[ui].wetlimb; return `<button class="frow" data-goto="${ui ?? -1}"><div class="r1"><b>${esc(pick(p.zh, p.en))}</b><small>${esc(p.iso || '')}</small></div>${dirsOf(fr, 3) || `<small>${esc(t('near_normal'))}</small>`}<div class="chips">${tk.filter(k => !tr[k].mode).slice(0, 3).map(k => trigChip(k, tr[k])).join('')}</div></button>`; }), 'pl', 6) + '</div>';
     const all = m.s.map(k => ({ k, r: D.rules[k], spec: true })).concat(m.c.map(k => ({ k, r: D.rules[k], spec: false }))), fk = FERM.map((f, k) => k).filter(k => FERM[k].c === c.id);
     h += fold('fwhy', t('f_about'), '', `${cpl(c.coupling)}<dl class="kv" style="grid-template-columns:auto 1fr;margin-top:8px"><dt>${esc(t('window'))}</dt><dd style="font-family:var(--sans);text-align:left">${esc(pick(c.win_zh, c.win_en))}</dd>${L() === 0 && c.why_zh ? `<dt>${esc(t('why'))}</dt><dd style="font-family:var(--sans);text-align:left">${esc(c.why_zh)}</dd>` : ''}</dl>`);
@@ -650,7 +657,7 @@
     $('#pane-about').innerHTML = h;
   }
   function renderPane() {
-    const f = { unit: renderUnit, event: renderEvent, food: renderFood, mic: renderMic, case: renderCase, about: renderAbout }[S.tab]; if (!f) return;
+    const f = { unit: renderUnit, event: renderEvent, food: renderFood, mic: renderMic, case: renderCase, about: renderAbout, chat: () => window.__chat && window.__chat.render() }[S.tab]; if (!f) return;
     const b = $('#cardbody'), y = b.scrollTop; f(); b.scrollTop = y;
     $('#cardttl').textContent = S.tab === 'unit' || S.tab === 'event' ? YEARS[S.yi] + ' · ' + lab('season', SEAS[S.si]) : t('b_' + S.tab); $('#cardmore').textContent = t('more_detail');
   }
@@ -664,5 +671,6 @@
   $('#lang-zh').onclick = () => { S.lang = 'zh'; renderAll(); }; $('#lang-en').onclick = () => { S.lang = 'en'; renderAll(); };
   let rz = 0; new ResizeObserver(() => { clearTimeout(rz); rz = setTimeout(() => { const a = [W, H]; build(); if (Math.abs(a[0] - W) > 40 || Math.abs(a[1] - H) > 120) home(); renderTime(); redraw(); }, 80); }).observe(cv);
   build(); home(); $('#loading').remove(); renderAll();
-  window.__eco = { doubtful, monStat, streak, latestQuarter, grpMean, GROUPS, S, D, U, triggers, firedRules, caseVerdict, renderAll, openPane, closePane, pickUnit, impact, uidx };
+  window.__eco = { doubtful, monStat, streak, latestQuarter, grpMean, GROUPS, S, D, U, triggers, firedRules, caseVerdict, renderAll, openPane, closePane, pickUnit, impact, uidx, t, lab, pick, esc, norm, IDX, SEAS, YEARS, COM, MOB, sx, z1, z2, z3, anomTxt, dirsRaw, foodsIn, hasState, hasData, lastWith, EV_BY, PL_BY, ensoText, setLayer, sheet, fly };
+  window.dispatchEvent(new Event('eco-ready'));
 })();

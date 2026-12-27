@@ -4,7 +4,7 @@
 
 Default settings for 1,079 land and marine ecoregions, their state season by season since 1982, major events and microbial activity, and sourced rules on how weather shifts food quality. Live map: https://ecology.digitaste.ai
 
-Version 0.4, 2026-12-27. Trial version.
+Version 0.5, 2026-12-27. Trial version.
 
 ## 数据表 · Tables
 
