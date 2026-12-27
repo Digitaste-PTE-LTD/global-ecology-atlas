@@ -114,7 +114,7 @@
       for (let round = 0; round < 8; round++) {
         const r = await fetch('ask.php', { method: 'POST', signal, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: msgs, final: round === 7 }) });
         if (!r.ok || !r.body) { const e = await r.json().catch(() => ({})); throw { code: e.error || 'upstream_error', text: all }; }
-        const blocks = []; let stop = '', buf = '', done = false; const rd = r.body.getReader(), dec = new TextDecoder(), base = all ? all + '\n\n' : '';
+        const blocks = []; let stop = '', buf = '', done = false; const rd = r.body.getReader(), dec = new TextDecoder(), prev = all, base = all ? all + '\n\n' : '';
         const eat = line => {
           if (!line.startsWith('data:')) return; let d; try { d = JSON.parse(line.slice(5)); } catch (e) { return; }
           if (d.type === 'content_block_start') { blocks[d.index] = { ...d.content_block }; if (d.content_block.type === 'tool_use') blocks[d.index].json = ''; }
@@ -126,6 +126,7 @@
         if (stop === 'refusal') throw { code: 'refused' };
         const content = blocks.filter(Boolean).map(({ json, ...b }) => { if (b.type !== 'tool_use') return b; let a = {}; try { a = json ? JSON.parse(json) : {}; } catch (e) { a = {}; } return { type: 'tool_use', id: b.id, name: b.name, input: a }; }).filter(b => b.type !== 'text' || b.text);
         const use = content.filter(b => b.type === 'tool_use'); if (stop !== 'tool_use' || !use.length) { if (!all.trim()) throw { code: 'empty_completion' }; return { text: all, truncated: stop === 'max_tokens' }; }
+        if (all !== prev && all.length - base.length < 160) { all = prev; onText(all); } // a passing "let me look that up" is not part of the answer
         msgs.push({ role: 'assistant', content });
         msgs.push({ role: 'user', content: await Promise.all(use.map(async b => { onTool(b.name, b.input); try { return { type: 'tool_result', tool_use_id: b.id, content: await run(b.name, b.input) }; } catch (e) { return { type: 'tool_result', tool_use_id: b.id, is_error: true, content: 'Error: ' + String(e.message || e).slice(0, 600) }; } })) });
       }
